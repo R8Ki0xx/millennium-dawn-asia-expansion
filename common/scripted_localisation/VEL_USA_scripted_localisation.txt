@@ -1237,313 +1237,538 @@ defined_text = {
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
+	name = VEL_USA_progtxt
+	text = { trigger = { check_variable = { VEL_USA_phase = 1 } } localization_key = VEL_USA_prog_camp }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } } localization_key = VEL_USA_prog_count }
+	text = { trigger = { check_variable = { VEL_USA_phase = 3 } } localization_key = VEL_USA_prog_done }
+	text = { localization_key = VEL_USA_prog_idle }
+}
+defined_text = {
 	name = VEL_USA_lm_1
 	text = { trigger = { check_variable = { VEL_USA_occf^0 = 1 } } localization_key = VEL_USA_lmo_1 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^0 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^0 = 1 } } localization_key = VEL_USA_lmw_1 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_1 }
 	text = { trigger = { check_variable = { VEL_USA_mar^0 < 900 } } localization_key = VEL_USA_lmv_1 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_2
 	text = { trigger = { check_variable = { VEL_USA_occf^1 = 1 } } localization_key = VEL_USA_lmo_2 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^1 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^1 = 1 } } localization_key = VEL_USA_lmw_2 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_2 }
 	text = { trigger = { check_variable = { VEL_USA_mar^1 < 900 } } localization_key = VEL_USA_lmv_2 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_3
 	text = { trigger = { check_variable = { VEL_USA_occf^2 = 1 } } localization_key = VEL_USA_lmo_3 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^2 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^2 = 1 } } localization_key = VEL_USA_lmw_3 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_3 }
 	text = { trigger = { check_variable = { VEL_USA_mar^2 < 900 } } localization_key = VEL_USA_lmv_3 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_4
 	text = { trigger = { check_variable = { VEL_USA_occf^3 = 1 } } localization_key = VEL_USA_lmo_4 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^3 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^3 = 1 } } localization_key = VEL_USA_lmw_4 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_4 }
 	text = { trigger = { check_variable = { VEL_USA_mar^3 < 900 } } localization_key = VEL_USA_lmv_4 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_5
 	text = { trigger = { check_variable = { VEL_USA_occf^4 = 1 } } localization_key = VEL_USA_lmo_5 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^4 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^4 = 1 } } localization_key = VEL_USA_lmw_5 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_5 }
 	text = { trigger = { check_variable = { VEL_USA_mar^4 < 900 } } localization_key = VEL_USA_lmv_5 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_6
 	text = { trigger = { check_variable = { VEL_USA_occf^5 = 1 } } localization_key = VEL_USA_lmo_6 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^5 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^5 = 1 } } localization_key = VEL_USA_lmw_6 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_6 }
 	text = { trigger = { check_variable = { VEL_USA_mar^5 < 900 } } localization_key = VEL_USA_lmv_6 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_7
 	text = { trigger = { check_variable = { VEL_USA_occf^6 = 1 } } localization_key = VEL_USA_lmo_7 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^6 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^6 = 1 } } localization_key = VEL_USA_lmw_7 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_7 }
 	text = { trigger = { check_variable = { VEL_USA_mar^6 < 900 } } localization_key = VEL_USA_lmv_7 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_8
 	text = { trigger = { check_variable = { VEL_USA_occf^7 = 1 } } localization_key = VEL_USA_lmo_8 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^7 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^7 = 1 } } localization_key = VEL_USA_lmw_8 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_8 }
 	text = { trigger = { check_variable = { VEL_USA_mar^7 < 900 } } localization_key = VEL_USA_lmv_8 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_9
 	text = { trigger = { check_variable = { VEL_USA_occf^8 = 1 } } localization_key = VEL_USA_lmo_9 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^8 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^8 = 1 } } localization_key = VEL_USA_lmw_9 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_9 }
 	text = { trigger = { check_variable = { VEL_USA_mar^8 < 900 } } localization_key = VEL_USA_lmv_9 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_10
 	text = { trigger = { check_variable = { VEL_USA_occf^9 = 1 } } localization_key = VEL_USA_lmo_10 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^9 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^9 = 1 } } localization_key = VEL_USA_lmw_10 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_10 }
 	text = { trigger = { check_variable = { VEL_USA_mar^9 < 900 } } localization_key = VEL_USA_lmv_10 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_11
 	text = { trigger = { check_variable = { VEL_USA_occf^10 = 1 } } localization_key = VEL_USA_lmo_11 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^10 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^10 = 1 } } localization_key = VEL_USA_lmw_11 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_11 }
 	text = { trigger = { check_variable = { VEL_USA_mar^10 < 900 } } localization_key = VEL_USA_lmv_11 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_12
 	text = { trigger = { check_variable = { VEL_USA_occf^11 = 1 } } localization_key = VEL_USA_lmo_12 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^11 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^11 = 1 } } localization_key = VEL_USA_lmw_12 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_12 }
 	text = { trigger = { check_variable = { VEL_USA_mar^11 < 900 } } localization_key = VEL_USA_lmv_12 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_13
 	text = { trigger = { check_variable = { VEL_USA_occf^12 = 1 } } localization_key = VEL_USA_lmo_13 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^12 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^12 = 1 } } localization_key = VEL_USA_lmw_13 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_13 }
 	text = { trigger = { check_variable = { VEL_USA_mar^12 < 900 } } localization_key = VEL_USA_lmv_13 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_14
 	text = { trigger = { check_variable = { VEL_USA_occf^13 = 1 } } localization_key = VEL_USA_lmo_14 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^13 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^13 = 1 } } localization_key = VEL_USA_lmw_14 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_14 }
 	text = { trigger = { check_variable = { VEL_USA_mar^13 < 900 } } localization_key = VEL_USA_lmv_14 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_15
 	text = { trigger = { check_variable = { VEL_USA_occf^14 = 1 } } localization_key = VEL_USA_lmo_15 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^14 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^14 = 1 } } localization_key = VEL_USA_lmw_15 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_15 }
 	text = { trigger = { check_variable = { VEL_USA_mar^14 < 900 } } localization_key = VEL_USA_lmv_15 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_16
 	text = { trigger = { check_variable = { VEL_USA_occf^15 = 1 } } localization_key = VEL_USA_lmo_16 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^15 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^15 = 1 } } localization_key = VEL_USA_lmw_16 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_16 }
 	text = { trigger = { check_variable = { VEL_USA_mar^15 < 900 } } localization_key = VEL_USA_lmv_16 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_17
 	text = { trigger = { check_variable = { VEL_USA_occf^16 = 1 } } localization_key = VEL_USA_lmo_17 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^16 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^16 = 1 } } localization_key = VEL_USA_lmw_17 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_17 }
 	text = { trigger = { check_variable = { VEL_USA_mar^16 < 900 } } localization_key = VEL_USA_lmv_17 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_18
 	text = { trigger = { check_variable = { VEL_USA_occf^17 = 1 } } localization_key = VEL_USA_lmo_18 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^17 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^17 = 1 } } localization_key = VEL_USA_lmw_18 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_18 }
 	text = { trigger = { check_variable = { VEL_USA_mar^17 < 900 } } localization_key = VEL_USA_lmv_18 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_19
 	text = { trigger = { check_variable = { VEL_USA_occf^18 = 1 } } localization_key = VEL_USA_lmo_19 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^18 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^18 = 1 } } localization_key = VEL_USA_lmw_19 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_19 }
 	text = { trigger = { check_variable = { VEL_USA_mar^18 < 900 } } localization_key = VEL_USA_lmv_19 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_20
 	text = { trigger = { check_variable = { VEL_USA_occf^19 = 1 } } localization_key = VEL_USA_lmo_20 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^19 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^19 = 1 } } localization_key = VEL_USA_lmw_20 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_20 }
 	text = { trigger = { check_variable = { VEL_USA_mar^19 < 900 } } localization_key = VEL_USA_lmv_20 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_21
 	text = { trigger = { check_variable = { VEL_USA_occf^20 = 1 } } localization_key = VEL_USA_lmo_21 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^20 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^20 = 1 } } localization_key = VEL_USA_lmw_21 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_21 }
 	text = { trigger = { check_variable = { VEL_USA_mar^20 < 900 } } localization_key = VEL_USA_lmv_21 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_22
 	text = { trigger = { check_variable = { VEL_USA_occf^21 = 1 } } localization_key = VEL_USA_lmo_22 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^21 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^21 = 1 } } localization_key = VEL_USA_lmw_22 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_22 }
 	text = { trigger = { check_variable = { VEL_USA_mar^21 < 900 } } localization_key = VEL_USA_lmv_22 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_23
 	text = { trigger = { check_variable = { VEL_USA_occf^22 = 1 } } localization_key = VEL_USA_lmo_23 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^22 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^22 = 1 } } localization_key = VEL_USA_lmw_23 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_23 }
 	text = { trigger = { check_variable = { VEL_USA_mar^22 < 900 } } localization_key = VEL_USA_lmv_23 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_24
 	text = { trigger = { check_variable = { VEL_USA_occf^23 = 1 } } localization_key = VEL_USA_lmo_24 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^23 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^23 = 1 } } localization_key = VEL_USA_lmw_24 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_24 }
 	text = { trigger = { check_variable = { VEL_USA_mar^23 < 900 } } localization_key = VEL_USA_lmv_24 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_25
 	text = { trigger = { check_variable = { VEL_USA_occf^24 = 1 } } localization_key = VEL_USA_lmo_25 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^24 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^24 = 1 } } localization_key = VEL_USA_lmw_25 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_25 }
 	text = { trigger = { check_variable = { VEL_USA_mar^24 < 900 } } localization_key = VEL_USA_lmv_25 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_26
 	text = { trigger = { check_variable = { VEL_USA_occf^25 = 1 } } localization_key = VEL_USA_lmo_26 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^25 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^25 = 1 } } localization_key = VEL_USA_lmw_26 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_26 }
 	text = { trigger = { check_variable = { VEL_USA_mar^25 < 900 } } localization_key = VEL_USA_lmv_26 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_27
 	text = { trigger = { check_variable = { VEL_USA_occf^26 = 1 } } localization_key = VEL_USA_lmo_27 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^26 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^26 = 1 } } localization_key = VEL_USA_lmw_27 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_27 }
 	text = { trigger = { check_variable = { VEL_USA_mar^26 < 900 } } localization_key = VEL_USA_lmv_27 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_28
 	text = { trigger = { check_variable = { VEL_USA_occf^27 = 1 } } localization_key = VEL_USA_lmo_28 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^27 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^27 = 1 } } localization_key = VEL_USA_lmw_28 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_28 }
 	text = { trigger = { check_variable = { VEL_USA_mar^27 < 900 } } localization_key = VEL_USA_lmv_28 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_29
 	text = { trigger = { check_variable = { VEL_USA_occf^28 = 1 } } localization_key = VEL_USA_lmo_29 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^28 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^28 = 1 } } localization_key = VEL_USA_lmw_29 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_29 }
 	text = { trigger = { check_variable = { VEL_USA_mar^28 < 900 } } localization_key = VEL_USA_lmv_29 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_30
 	text = { trigger = { check_variable = { VEL_USA_occf^29 = 1 } } localization_key = VEL_USA_lmo_30 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^29 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^29 = 1 } } localization_key = VEL_USA_lmw_30 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_30 }
 	text = { trigger = { check_variable = { VEL_USA_mar^29 < 900 } } localization_key = VEL_USA_lmv_30 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_31
 	text = { trigger = { check_variable = { VEL_USA_occf^30 = 1 } } localization_key = VEL_USA_lmo_31 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^30 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^30 = 1 } } localization_key = VEL_USA_lmw_31 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_31 }
 	text = { trigger = { check_variable = { VEL_USA_mar^30 < 900 } } localization_key = VEL_USA_lmv_31 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_32
 	text = { trigger = { check_variable = { VEL_USA_occf^31 = 1 } } localization_key = VEL_USA_lmo_32 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^31 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^31 = 1 } } localization_key = VEL_USA_lmw_32 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_32 }
 	text = { trigger = { check_variable = { VEL_USA_mar^31 < 900 } } localization_key = VEL_USA_lmv_32 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_33
 	text = { trigger = { check_variable = { VEL_USA_occf^32 = 1 } } localization_key = VEL_USA_lmo_33 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^32 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^32 = 1 } } localization_key = VEL_USA_lmw_33 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_33 }
 	text = { trigger = { check_variable = { VEL_USA_mar^32 < 900 } } localization_key = VEL_USA_lmv_33 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_34
 	text = { trigger = { check_variable = { VEL_USA_occf^33 = 1 } } localization_key = VEL_USA_lmo_34 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^33 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^33 = 1 } } localization_key = VEL_USA_lmw_34 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_34 }
 	text = { trigger = { check_variable = { VEL_USA_mar^33 < 900 } } localization_key = VEL_USA_lmv_34 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_35
 	text = { trigger = { check_variable = { VEL_USA_occf^34 = 1 } } localization_key = VEL_USA_lmo_35 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^34 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^34 = 1 } } localization_key = VEL_USA_lmw_35 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_35 }
 	text = { trigger = { check_variable = { VEL_USA_mar^34 < 900 } } localization_key = VEL_USA_lmv_35 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_36
 	text = { trigger = { check_variable = { VEL_USA_occf^35 = 1 } } localization_key = VEL_USA_lmo_36 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^35 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^35 = 1 } } localization_key = VEL_USA_lmw_36 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_36 }
 	text = { trigger = { check_variable = { VEL_USA_mar^35 < 900 } } localization_key = VEL_USA_lmv_36 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_37
 	text = { trigger = { check_variable = { VEL_USA_occf^36 = 1 } } localization_key = VEL_USA_lmo_37 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^36 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^36 = 1 } } localization_key = VEL_USA_lmw_37 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_37 }
 	text = { trigger = { check_variable = { VEL_USA_mar^36 < 900 } } localization_key = VEL_USA_lmv_37 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_38
 	text = { trigger = { check_variable = { VEL_USA_occf^37 = 1 } } localization_key = VEL_USA_lmo_38 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^37 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^37 = 1 } } localization_key = VEL_USA_lmw_38 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_38 }
 	text = { trigger = { check_variable = { VEL_USA_mar^37 < 900 } } localization_key = VEL_USA_lmv_38 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_39
 	text = { trigger = { check_variable = { VEL_USA_occf^38 = 1 } } localization_key = VEL_USA_lmo_39 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^38 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^38 = 1 } } localization_key = VEL_USA_lmw_39 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_39 }
 	text = { trigger = { check_variable = { VEL_USA_mar^38 < 900 } } localization_key = VEL_USA_lmv_39 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_40
 	text = { trigger = { check_variable = { VEL_USA_occf^39 = 1 } } localization_key = VEL_USA_lmo_40 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^39 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^39 = 1 } } localization_key = VEL_USA_lmw_40 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_40 }
 	text = { trigger = { check_variable = { VEL_USA_mar^39 < 900 } } localization_key = VEL_USA_lmv_40 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_41
 	text = { trigger = { check_variable = { VEL_USA_occf^40 = 1 } } localization_key = VEL_USA_lmo_41 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^40 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^40 = 1 } } localization_key = VEL_USA_lmw_41 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_41 }
 	text = { trigger = { check_variable = { VEL_USA_mar^40 < 900 } } localization_key = VEL_USA_lmv_41 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_42
 	text = { trigger = { check_variable = { VEL_USA_occf^41 = 1 } } localization_key = VEL_USA_lmo_42 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^41 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^41 = 1 } } localization_key = VEL_USA_lmw_42 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_42 }
 	text = { trigger = { check_variable = { VEL_USA_mar^41 < 900 } } localization_key = VEL_USA_lmv_42 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_43
 	text = { trigger = { check_variable = { VEL_USA_occf^42 = 1 } } localization_key = VEL_USA_lmo_43 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^42 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^42 = 1 } } localization_key = VEL_USA_lmw_43 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_43 }
 	text = { trigger = { check_variable = { VEL_USA_mar^42 < 900 } } localization_key = VEL_USA_lmv_43 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_44
 	text = { trigger = { check_variable = { VEL_USA_occf^43 = 1 } } localization_key = VEL_USA_lmo_44 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^43 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^43 = 1 } } localization_key = VEL_USA_lmw_44 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_44 }
 	text = { trigger = { check_variable = { VEL_USA_mar^43 < 900 } } localization_key = VEL_USA_lmv_44 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_45
 	text = { trigger = { check_variable = { VEL_USA_occf^44 = 1 } } localization_key = VEL_USA_lmo_45 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^44 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^44 = 1 } } localization_key = VEL_USA_lmw_45 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_45 }
 	text = { trigger = { check_variable = { VEL_USA_mar^44 < 900 } } localization_key = VEL_USA_lmv_45 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_46
 	text = { trigger = { check_variable = { VEL_USA_occf^45 = 1 } } localization_key = VEL_USA_lmo_46 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^45 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^45 = 1 } } localization_key = VEL_USA_lmw_46 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_46 }
 	text = { trigger = { check_variable = { VEL_USA_mar^45 < 900 } } localization_key = VEL_USA_lmv_46 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_47
 	text = { trigger = { check_variable = { VEL_USA_occf^46 = 1 } } localization_key = VEL_USA_lmo_47 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^46 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^46 = 1 } } localization_key = VEL_USA_lmw_47 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_47 }
 	text = { trigger = { check_variable = { VEL_USA_mar^46 < 900 } } localization_key = VEL_USA_lmv_47 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_48
 	text = { trigger = { check_variable = { VEL_USA_occf^47 = 1 } } localization_key = VEL_USA_lmo_48 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^47 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^47 = 1 } } localization_key = VEL_USA_lmw_48 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_48 }
 	text = { trigger = { check_variable = { VEL_USA_mar^47 < 900 } } localization_key = VEL_USA_lmv_48 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_49
 	text = { trigger = { check_variable = { VEL_USA_occf^48 = 1 } } localization_key = VEL_USA_lmo_49 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^48 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^48 = 1 } } localization_key = VEL_USA_lmw_49 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_49 }
 	text = { trigger = { check_variable = { VEL_USA_mar^48 < 900 } } localization_key = VEL_USA_lmv_49 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_50
 	text = { trigger = { check_variable = { VEL_USA_occf^49 = 1 } } localization_key = VEL_USA_lmo_50 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^49 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^49 = 1 } } localization_key = VEL_USA_lmw_50 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_50 }
 	text = { trigger = { check_variable = { VEL_USA_mar^49 < 900 } } localization_key = VEL_USA_lmv_50 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
 	name = VEL_USA_lm_51
 	text = { trigger = { check_variable = { VEL_USA_occf^50 = 1 } } localization_key = VEL_USA_lmo_51 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^50 = 0 } } localization_key = VEL_USA_lm_wait }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_called^50 = 1 } } localization_key = VEL_USA_lmw_51 }
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_lmc_51 }
 	text = { trigger = { check_variable = { VEL_USA_mar^50 < 900 } } localization_key = VEL_USA_lmv_51 }
 	text = { localization_key = VEL_USA_name_blank }
 }
 defined_text = {
+	name = VEL_USA_flashname
+	text = { trigger = { check_variable = { VEL_USA_flash = 1 } } localization_key = VEL_USA_name_1 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 2 } } localization_key = VEL_USA_name_2 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 3 } } localization_key = VEL_USA_name_3 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 4 } } localization_key = VEL_USA_name_4 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 5 } } localization_key = VEL_USA_name_5 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 6 } } localization_key = VEL_USA_name_6 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 7 } } localization_key = VEL_USA_name_7 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 8 } } localization_key = VEL_USA_name_8 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 9 } } localization_key = VEL_USA_name_9 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 10 } } localization_key = VEL_USA_name_10 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 11 } } localization_key = VEL_USA_name_11 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 12 } } localization_key = VEL_USA_name_12 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 13 } } localization_key = VEL_USA_name_13 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 14 } } localization_key = VEL_USA_name_14 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 15 } } localization_key = VEL_USA_name_15 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 16 } } localization_key = VEL_USA_name_16 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 17 } } localization_key = VEL_USA_name_17 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 18 } } localization_key = VEL_USA_name_18 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 19 } } localization_key = VEL_USA_name_19 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 20 } } localization_key = VEL_USA_name_20 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 21 } } localization_key = VEL_USA_name_21 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 22 } } localization_key = VEL_USA_name_22 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 23 } } localization_key = VEL_USA_name_23 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 24 } } localization_key = VEL_USA_name_24 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 25 } } localization_key = VEL_USA_name_25 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 26 } } localization_key = VEL_USA_name_26 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 27 } } localization_key = VEL_USA_name_27 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 28 } } localization_key = VEL_USA_name_28 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 29 } } localization_key = VEL_USA_name_29 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 30 } } localization_key = VEL_USA_name_30 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 31 } } localization_key = VEL_USA_name_31 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 32 } } localization_key = VEL_USA_name_32 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 33 } } localization_key = VEL_USA_name_33 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 34 } } localization_key = VEL_USA_name_34 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 35 } } localization_key = VEL_USA_name_35 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 36 } } localization_key = VEL_USA_name_36 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 37 } } localization_key = VEL_USA_name_37 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 38 } } localization_key = VEL_USA_name_38 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 39 } } localization_key = VEL_USA_name_39 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 40 } } localization_key = VEL_USA_name_40 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 41 } } localization_key = VEL_USA_name_41 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 42 } } localization_key = VEL_USA_name_42 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 43 } } localization_key = VEL_USA_name_43 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 44 } } localization_key = VEL_USA_name_44 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 45 } } localization_key = VEL_USA_name_45 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 46 } } localization_key = VEL_USA_name_46 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 47 } } localization_key = VEL_USA_name_47 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 48 } } localization_key = VEL_USA_name_48 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 49 } } localization_key = VEL_USA_name_49 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 50 } } localization_key = VEL_USA_name_50 }
+	text = { trigger = { check_variable = { VEL_USA_flash = 51 } } localization_key = VEL_USA_name_51 }
+	text = { localization_key = VEL_USA_name_blank }
+}
+defined_text = {
+	name = VEL_USA_flashparty
+	text = { trigger = { check_variable = { VEL_USA_flash_p = 1 } } localization_key = VEL_USA_pnlk_1 }
+	text = { trigger = { check_variable = { VEL_USA_flash_p = 2 } } localization_key = VEL_USA_pnlk_2 }
+	text = { trigger = { check_variable = { VEL_USA_flash_p = 3 } } localization_key = VEL_USA_pnlk_3 }
+	text = { trigger = { check_variable = { VEL_USA_flash_p = 4 } } localization_key = VEL_USA_pnlk_4 }
+	text = { trigger = { check_variable = { VEL_USA_flash_p = 5 } } localization_key = VEL_USA_pnlk_5 }
+	text = { localization_key = VEL_USA_name_blank }
+}
+defined_text = {
 	name = VEL_USA_ticker
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_flash_t > 0 } } localization_key = VEL_USA_tk_flash }
 	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_live_state = 2 } } localization_key = VEL_USA_tk_called }
 	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_live_state = 1 } } localization_key = VEL_USA_tk_live }
 	text = { trigger = { check_variable = { VEL_USA_phase = 2 } } localization_key = VEL_USA_tk_live0 }
@@ -1554,6 +1779,11 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_USA_news_i = 2 } } localization_key = VEL_USA_tk_n2 }
 	text = { trigger = { check_variable = { VEL_USA_news_i = 3 } } localization_key = VEL_USA_tk_n3 }
 	text = { localization_key = VEL_USA_tk_n0 }
+}
+defined_text = {
+	name = VEL_USA_selinfo
+	text = { trigger = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_view = 2 } } localization_key = VEL_USA_selinfo_count }
+	text = { localization_key = VEL_USA_selinfo_base }
 }
 defined_text = {
 	name = VELP_USA_a_status

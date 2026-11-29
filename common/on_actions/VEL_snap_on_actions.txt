@@ -1,0 +1,33 @@
+# MD ROC Return v3.47 —— 千禧政治界面的“提前大选”按钮：停用通用选举的三套国家改走可视化选举（当天结算时弹出）
+on_actions = {
+	on_daily_CHI = {
+		effect = {
+			if = {
+				limit = { has_country_flag = hold_reelections_flag NOT = { has_country_flag = VEL_CHI_snap_done } has_country_flag = VEL_CHI_on has_country_flag = VEL_CHI_inited }
+				set_country_flag = VEL_CHI_snap_done
+				if = { limit = { NOT = { has_country_flag = VEL_CHI_campaign } NOT = { check_variable = { VEL_CHI_phase = 2 } } } country_event = { id = VEL_SNAP.1 } }
+			}
+			if = { limit = { has_country_flag = VEL_CHI_snap_done NOT = { has_country_flag = hold_reelections_flag } } clr_country_flag = VEL_CHI_snap_done }
+		}
+	}
+	on_daily_USA = {
+		effect = {
+			if = {
+				limit = { has_country_flag = hold_reelections_flag NOT = { has_country_flag = VEL_USA_snap_done } has_country_flag = VEL_USA_on has_country_flag = VEL_USA_inited }
+				set_country_flag = VEL_USA_snap_done
+				if = { limit = { NOT = { has_country_flag = VEL_USA_campaign } NOT = { check_variable = { VEL_USA_phase = 2 } } } country_event = { id = VEL_SNAP.2 } }
+			}
+			if = { limit = { has_country_flag = VEL_USA_snap_done NOT = { has_country_flag = hold_reelections_flag } } clr_country_flag = VEL_USA_snap_done }
+		}
+	}
+	on_daily_TAI = {
+		effect = {
+			if = {
+				limit = { has_country_flag = hold_reelections_flag NOT = { has_country_flag = VEL_TAI_snap_done } has_country_flag = VEL_TAI_on has_country_flag = VEL_TAI_inited NOT = { has_country_flag = ROC_new_chi } }
+				set_country_flag = VEL_TAI_snap_done
+				if = { limit = { NOT = { has_country_flag = VEL_TAI_campaign } NOT = { check_variable = { VEL_TAI_phase = 2 } } } country_event = { id = VEL_SNAP.3 } }
+			}
+			if = { limit = { has_country_flag = VEL_TAI_snap_done NOT = { has_country_flag = hold_reelections_flag } } clr_country_flag = VEL_TAI_snap_done }
+		}
+	}
+}

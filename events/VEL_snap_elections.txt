@@ -1,0 +1,56 @@
+# MD ROC Return v3.47 —— 手动提前大选
+add_namespace = VEL_SNAP
+
+country_event = {
+	id = VEL_SNAP.1
+	title = VEL_SNAP.1.t
+	desc = VEL_SNAP.1.d
+	picture = GFX_report_event_election_vote
+	is_triggered_only = yes
+	immediate = {
+		VEL_CHI_init = yes
+		VEL_CHI_reset = yes
+		set_country_flag = VEL_CHI_campaign
+		set_temp_variable = { vel_clen = 14 }
+		VEL_CHI_set_eday = yes
+		country_event = { id = VEL_CHI.2 days = 3 }
+		country_event = { id = VEL_CHI.3 days = 14 }
+	}
+	option = { name = VEL_SNAP.1.a ai_chance = { base = 1 } }
+}
+
+country_event = {
+	id = VEL_SNAP.2
+	title = VEL_SNAP.2.t
+	desc = VEL_SNAP.2.d
+	picture = GFX_report_event_election_vote
+	is_triggered_only = yes
+	immediate = {
+		VEL_USA_init = yes
+		VEL_USA_reset = yes
+		set_country_flag = VEL_USA_campaign
+		set_temp_variable = { vel_clen = 14 }
+		VEL_USA_set_eday = yes
+		country_event = { id = VEL_USA.4 days = 3 }
+		country_event = { id = VEL_USA.5 days = 14 }
+	}
+	option = { name = VEL_SNAP.2.a ai_chance = { base = 1 } }
+}
+
+country_event = {
+	id = VEL_SNAP.3
+	title = VEL_SNAP.3.t
+	desc = VEL_SNAP.3.d
+	picture = GFX_report_event_election_vote
+	is_triggered_only = yes
+	immediate = {
+		VEL_TAI_init = yes
+		VEL_TAI_reset = yes
+		set_country_flag = VEL_TAI_campaign
+		set_temp_variable = { vel_clen = 14 }
+		VEL_TAI_set_eday = yes
+		country_event = { id = VEL_TAI.2 days = 3 }
+		country_event = { id = VEL_TAI.3 days = 14 }
+	}
+	option = { name = VEL_SNAP.3.a ai_chance = { base = 1 } }
+}

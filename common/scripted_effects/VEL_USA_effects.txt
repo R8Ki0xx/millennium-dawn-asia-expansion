@@ -937,6 +937,13 @@ VEL_USA_compute = {
 					add_to_temp_variable = { vel_nr = 0.97 }
 					multiply_temp_variable = { vel_v = vel_nr }
 				}
+				if = {
+					limit = { check_variable = { vel_noise = 2 } }
+					set_temp_variable_to_random = { var = vel_nr min = 0 max = 1 }
+					multiply_temp_variable = { vel_nr = 0.03 }
+					add_to_temp_variable = { vel_nr = 0.985 }
+					multiply_temp_variable = { vel_v = vel_nr }
+				}
 				set_variable = { VEL_USA_res^vel_ir = vel_v }
 				add_to_temp_variable = { vel_tot = vel_v }
 			}
@@ -1700,6 +1707,7 @@ VEL_USA_save_poll = {
 
 VEL_USA_run_poll = {
 	set_temp_variable = { vel_noise = 0 }
+	if = { limit = { check_variable = { VEL_USA_phase = 1 } } set_temp_variable = { vel_noise = 2 } }
 	VEL_USA_pick = yes
 	VEL_USA_set_gov = yes
 	log = "[GetDateText] VEL_USA_run_poll: gov=[?VEL_USA_gov] view=[?VEL_USA_view] phase=[?VEL_USA_phase]"
@@ -1737,29 +1745,110 @@ VEL_USA_run_result = {
 	set_variable = { VEL_USA_done = 0 }
 	set_variable = { VEL_USA_view = 2 }
 	set_variable = { VEL_USA_phase = 2 }
+	clear_array = VEL_USA_live resize_array = { array = VEL_USA_live value = 0 size = 255 }
+	clear_array = VEL_USA_bias resize_array = { array = VEL_USA_bias value = 0 size = 255 }
+	clear_array = VEL_USA_cpct resize_array = { array = VEL_USA_cpct value = 0 size = 51 }
+	clear_array = VEL_USA_called resize_array = { array = VEL_USA_called value = 0 size = 51 }
+	clear_array = VEL_USA_fr_live resize_array = { array = VEL_USA_fr_live value = 1 size = 51 }
+	clear_array = VEL_USA_rstart resize_array = { array = VEL_USA_rstart value = 0 size = 51 }
+	set_variable = { VEL_USA_anim_t = 0 }
+	set_variable = { VEL_USA_count_pct = 0 }
+	set_variable = { VEL_USA_flash = 0 }
+	set_variable = { VEL_USA_flash_p = 0 }
+	set_variable = { VEL_USA_flash_t = 0 }
+	set_variable = { VELP_tab = 0 }
+	for_loop_effect = {
+		start = 0 end = 51 value = vi
+		set_temp_variable = { vel_r = VEL_USA_order^vi }
+		set_temp_variable = { vel_s = vi } multiply_temp_variable = { vel_s = 22 } divide_temp_variable = { vel_s = 50 } subtract_from_temp_variable = { vel_s = 0.499 } round_temp_variable = vel_s
+		if = { limit = { check_variable = { vel_s < 0 } } set_temp_variable = { vel_s = 0 } }
+		set_variable = { VEL_USA_rstart^vel_r = vel_s }
+	}
+	for_loop_effect = {
+		start = 0 end = 255 value = vk
+		set_temp_variable_to_random = { var = vel_nr min = 0 max = 1 }
+		subtract_from_temp_variable = { vel_nr = 0.5 } multiply_temp_variable = { vel_nr = 0.24 }
+		set_variable = { VEL_USA_bias^vk = vel_nr }
+	}
 	VEL_USA_refresh_all = yes
 }
 
+# 开票走一步（事件每 2 小时调用一次）
 VEL_USA_reveal_step = {
 	if = {
-		limit = { check_variable = { VEL_USA_anim_n < 51 } }
+		limit = { check_variable = { VEL_USA_anim_t < 36 } check_variable = { VEL_USA_phase = 2 } }
+		add_to_variable = { VEL_USA_anim_t = 1 }
+		for_loop_effect = { start = 0 end = 5 value = vp set_variable = { VEL_USA_run_seat^vp = 0 } set_variable = { VEL_USA_run_nat^vp = 0 } }
+		set_variable = { VEL_USA_run_w = 0 } set_variable = { VEL_USA_anim_n = 0 }
+		set_temp_variable = { vel_wsum = 0 }
+		if = { limit = { check_variable = { VEL_USA_flash_t > 0 } } subtract_from_variable = { VEL_USA_flash_t = 1 } }
 		for_loop_effect = {
-			start = 0 end = 3 value = vb
+			start = 0 end = 51 value = vr
+			if = { limit = { check_variable = { VEL_USA_occf^vr = 0 } } add_to_temp_variable = { vel_wsum = VEL_USA_wp^vr } }
+			set_temp_variable = { vel_c = VEL_USA_anim_t } subtract_from_temp_variable = { vel_c = VEL_USA_rstart^vr } divide_temp_variable = { vel_c = 14 }
+			if = { limit = { check_variable = { vel_c > 1 } } set_temp_variable = { vel_c = 1 } }
 			if = {
-				limit = { check_variable = { VEL_USA_anim_n < 51 } }
-				set_temp_variable = { vel_r = VEL_USA_order^VEL_USA_anim_n }
-				set_variable = { VEL_USA_rev^vel_r = 1 }
+				limit = { check_variable = { vel_c > 0 } }
+				set_variable = { VEL_USA_rev^vr = 1 }
+				set_variable = { VEL_USA_cpct^vr = vel_c } multiply_variable = { VEL_USA_cpct^vr = 100 } round_variable = VEL_USA_cpct^vr
+				if = { limit = { check_variable = { VEL_USA_occf^vr = 1 } } set_variable = { VEL_USA_fr_live^vr = 1 } set_variable = { VEL_USA_called^vr = 1 } }
+				else = {
+					set_temp_variable = { vel_u = 1 } subtract_from_temp_variable = { vel_u = vel_c }
+					set_temp_variable = { vel_sum = 0 }
+					for_loop_effect = {
+						start = 0 end = 5 value = vp
+						set_temp_variable = { vel_ir = vr } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = vp }
+						set_variable = { VEL_USA_live^vel_ir = 0 }
+						if = {
+							limit = { check_variable = { VEL_USA_res^vel_ir > 0 } }
+							set_temp_variable = { vel_v = VEL_USA_bias^vel_ir } multiply_temp_variable = { vel_v = vel_u } add_to_temp_variable = { vel_v = VEL_USA_res^vel_ir }
+							if = { limit = { check_variable = { vel_v < 0.001 } } set_temp_variable = { vel_v = 0.001 } }
+							set_variable = { VEL_USA_live^vel_ir = vel_v } add_to_temp_variable = { vel_sum = vel_v }
+						}
+					}
+					set_temp_variable = { vel_b = -1 } set_temp_variable = { vel_s2 = -1 } set_temp_variable = { vel_bi = 0 }
+					for_loop_effect = {
+						start = 0 end = 5 value = vp
+						set_temp_variable = { vel_ir = vr } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = vp }
+						if = { limit = { check_variable = { vel_sum > 0 } } divide_variable = { VEL_USA_live^vel_ir = vel_sum } }
+						set_temp_variable = { vel_v = VEL_USA_live^vel_ir }
+						if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = vp } }
+						else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
+						set_temp_variable = { vel_rv = VEL_USA_live^vel_ir } multiply_temp_variable = { vel_rv = VEL_USA_wp^vr } multiply_temp_variable = { vel_rv = 10 } multiply_temp_variable = { vel_rv = vel_c } add_to_variable = { VEL_USA_run_nat^vp = vel_rv }
+					}
+					set_temp_variable = { vel_rw = VEL_USA_wp^vr } multiply_temp_variable = { vel_rw = 10 } multiply_temp_variable = { vel_rw = vel_c } add_to_variable = { VEL_USA_run_w = vel_rw }
+					if = {
+						limit = { check_variable = { VEL_USA_called^vr = 0 } }
+						set_temp_variable = { vel_ok = 0 }
+						if = { limit = { check_variable = { vel_c > 0.999 } } set_temp_variable = { vel_ok = 1 } }
+						set_temp_variable = { vel_gap = vel_b } subtract_from_temp_variable = { vel_gap = vel_s2 }
+						set_temp_variable = { vel_bar = vel_u } multiply_temp_variable = { vel_bar = 0.3 }
+						set_temp_variable = { vel_w1 = vel_bi } add_to_temp_variable = { vel_w1 = 1 }
+						if = { limit = { check_variable = { vel_c > 0.45 } check_variable = { vel_gap > vel_bar } check_variable = { VEL_USA_win^vr = vel_w1 } } set_temp_variable = { vel_ok = 1 } }
+						if = { limit = { check_variable = { vel_ok = 1 } } set_variable = { VEL_USA_called^vr = 1 } set_variable = { VEL_USA_flash = vr } add_to_variable = { VEL_USA_flash = 1 } set_variable = { VEL_USA_flash_p = vel_w1 } set_variable = { VEL_USA_flash_t = 2 } }
+					}
+					set_variable = { VEL_USA_fr_live^vr = vel_bi } multiply_variable = { VEL_USA_fr_live^vr = 3 } add_to_variable = { VEL_USA_fr_live^vr = 2 }
+					if = {
+						limit = { check_variable = { VEL_USA_called^vr = 1 } }
+						if = { limit = { check_variable = { vel_b > 0.51 } } add_to_variable = { VEL_USA_fr_live^vr = 1 } }
+						if = { limit = { check_variable = { vel_b > 0.58 } } add_to_variable = { VEL_USA_fr_live^vr = 1 } }
+					}
+				}
+			}
+			if = {
+				limit = { check_variable = { VEL_USA_called^vr = 1 } }
+				add_to_variable = { VEL_USA_anim_n = 1 }
 				for_loop_effect = {
 					start = 0 end = 5 value = vp
-					set_temp_variable = { vel_ir = vel_r } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = vp }
+					set_temp_variable = { vel_ir = vr } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = vp }
 					add_to_variable = { VEL_USA_run_seat^vp = VEL_USA_sr^vel_ir }
-					set_temp_variable = { vel_rv = VEL_USA_res^vel_ir } multiply_temp_variable = { vel_rv = VEL_USA_w^vel_r } add_to_variable = { VEL_USA_run_nat^vp = vel_rv }
 				}
-				set_temp_variable = { vel_rw = VEL_USA_w^vel_r } if = { limit = { check_variable = { VEL_USA_occf^vel_r = 1 } } set_temp_variable = { vel_rw = 0 } } add_to_variable = { VEL_USA_run_w = vel_rw }
-				add_to_variable = { VEL_USA_anim_n = 1 }
 			}
 		}
-		if = { limit = { check_variable = { VEL_USA_anim_n > 50 } } set_variable = { VEL_USA_done = 1 } set_variable = { VEL_USA_phase = 3 } }
+		set_variable = { VEL_USA_count_pct = 100 }
+		multiply_temp_variable = { vel_wsum = 10 }
+		if = { limit = { check_variable = { vel_wsum > 0 } } set_variable = { VEL_USA_count_pct = VEL_USA_run_w } multiply_variable = { VEL_USA_count_pct = 100 } divide_variable = { VEL_USA_count_pct = vel_wsum } }
+		if = { limit = { check_variable = { VEL_USA_anim_t > 35 } } set_variable = { VEL_USA_done = 1 } set_variable = { VEL_USA_phase = 3 } set_variable = { VEL_USA_count_pct = 100 } set_variable = { VEL_USA_flash_t = 0 } }
 		VEL_USA_refresh_all = yes
 	}
 }
@@ -1769,6 +1858,7 @@ VEL_USA_refresh_all = {
 		start = 0 end = 51 value = vr
 		set_temp_variable = { vel_fr = 1 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_fr = VEL_USA_poll_fr^vr } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_fr = VEL_USA_fr_live^vr } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_fr = VEL_USA_fr_res^vr } }
 		set_variable = { VEL_USA_frame^vr = vel_fr }
 	}
@@ -1778,30 +1868,35 @@ VEL_USA_refresh_all = {
 		set_temp_variable = { vel_ik = vr } multiply_temp_variable = { vel_ik = 5 } add_to_temp_variable = { vel_ik = 0 }
 		set_temp_variable = { vel_v = 0 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_v = VEL_USA_poll_res^vel_ik } set_temp_variable = { vel_has = 1 } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_v = VEL_USA_live^vel_ik } set_temp_variable = { vel_has = 1 } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_v = VEL_USA_res^vel_ik } set_temp_variable = { vel_has = 1 } }
 		if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = 1 } }
 		else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
 		add_to_temp_variable = { vel_ik = 1 }
 		set_temp_variable = { vel_v = 0 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_v = VEL_USA_poll_res^vel_ik } set_temp_variable = { vel_has = 1 } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_v = VEL_USA_live^vel_ik } set_temp_variable = { vel_has = 1 } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_v = VEL_USA_res^vel_ik } set_temp_variable = { vel_has = 1 } }
 		if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = 2 } }
 		else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
 		add_to_temp_variable = { vel_ik = 1 }
 		set_temp_variable = { vel_v = 0 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_v = VEL_USA_poll_res^vel_ik } set_temp_variable = { vel_has = 1 } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_v = VEL_USA_live^vel_ik } set_temp_variable = { vel_has = 1 } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_v = VEL_USA_res^vel_ik } set_temp_variable = { vel_has = 1 } }
 		if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = 3 } }
 		else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
 		add_to_temp_variable = { vel_ik = 1 }
 		set_temp_variable = { vel_v = 0 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_v = VEL_USA_poll_res^vel_ik } set_temp_variable = { vel_has = 1 } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_v = VEL_USA_live^vel_ik } set_temp_variable = { vel_has = 1 } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_v = VEL_USA_res^vel_ik } set_temp_variable = { vel_has = 1 } }
 		if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = 4 } }
 		else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
 		add_to_temp_variable = { vel_ik = 1 }
 		set_temp_variable = { vel_v = 0 }
 		if = { limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } } set_temp_variable = { vel_v = VEL_USA_poll_res^vel_ik } set_temp_variable = { vel_has = 1 } }
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } check_variable = { VEL_USA_done = 0 } } set_temp_variable = { vel_v = VEL_USA_live^vel_ik } set_temp_variable = { vel_has = 1 } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vr = 1 } } set_temp_variable = { vel_v = VEL_USA_res^vel_ik } set_temp_variable = { vel_has = 1 } }
 		if = { limit = { check_variable = { vel_v > vel_b } } set_temp_variable = { vel_s2 = vel_b } set_temp_variable = { vel_b = vel_v } set_temp_variable = { vel_bi = 5 } }
 		else_if = { limit = { check_variable = { vel_v > vel_s2 } } set_temp_variable = { vel_s2 = vel_v } }
@@ -1893,9 +1988,13 @@ VEL_USA_refresh_all = {
 	else = {
 		set_variable = { VEL_USA_sw_6_r = 0 } set_variable = { VEL_USA_sw_6_m = 0 } set_variable = { VEL_USA_sw_6_l = 1 }
 	}
-	set_variable = { VEL_USA_prog = VEL_USA_anim_n }
-	multiply_variable = { VEL_USA_prog = 100 }
-	divide_variable = { VEL_USA_prog = 51 }
+	set_variable = { VEL_USA_prog = 0 }
+	if = {
+		limit = { check_variable = { VEL_USA_phase = 1 } check_variable = { VEL_USA_clen > 0 } }
+		set_variable = { VEL_USA_prog = VEL_USA_clen } subtract_from_variable = { VEL_USA_prog = VEL_USA_left } multiply_variable = { VEL_USA_prog = 100 } divide_variable = { VEL_USA_prog = VEL_USA_clen }
+	}
+	else_if = { limit = { check_variable = { VEL_USA_phase = 2 } } set_variable = { VEL_USA_prog = VEL_USA_count_pct } }
+	else_if = { limit = { check_variable = { VEL_USA_phase = 3 } } set_variable = { VEL_USA_prog = 100 } }
 	clamp_variable = { var = VEL_USA_prog min = 0 max = 100 }
 	round_variable = VEL_USA_prog
 	if = {
@@ -2001,6 +2100,7 @@ VEL_USA_refresh_sel = {
 			limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } }
 			set_variable = { VEL_USA_sp_1 = VEL_USA_poll_res^vel_ir }
 		}
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } check_variable = { VEL_USA_done = 0 } } set_variable = { VEL_USA_sp_1 = VEL_USA_live^vel_ir } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_sp_1 = VEL_USA_res^vel_ir } }
 		multiply_variable = { VEL_USA_sp_1 = 100 }
 		set_temp_variable = { vel_ir = vel_r } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = 1 }
@@ -2009,6 +2109,7 @@ VEL_USA_refresh_sel = {
 			limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } }
 			set_variable = { VEL_USA_sp_2 = VEL_USA_poll_res^vel_ir }
 		}
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } check_variable = { VEL_USA_done = 0 } } set_variable = { VEL_USA_sp_2 = VEL_USA_live^vel_ir } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_sp_2 = VEL_USA_res^vel_ir } }
 		multiply_variable = { VEL_USA_sp_2 = 100 }
 		set_temp_variable = { vel_ir = vel_r } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = 2 }
@@ -2017,6 +2118,7 @@ VEL_USA_refresh_sel = {
 			limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } }
 			set_variable = { VEL_USA_sp_3 = VEL_USA_poll_res^vel_ir }
 		}
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } check_variable = { VEL_USA_done = 0 } } set_variable = { VEL_USA_sp_3 = VEL_USA_live^vel_ir } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_sp_3 = VEL_USA_res^vel_ir } }
 		multiply_variable = { VEL_USA_sp_3 = 100 }
 		set_temp_variable = { vel_ir = vel_r } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = 3 }
@@ -2025,6 +2127,7 @@ VEL_USA_refresh_sel = {
 			limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } }
 			set_variable = { VEL_USA_sp_4 = VEL_USA_poll_res^vel_ir }
 		}
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } check_variable = { VEL_USA_done = 0 } } set_variable = { VEL_USA_sp_4 = VEL_USA_live^vel_ir } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_sp_4 = VEL_USA_res^vel_ir } }
 		multiply_variable = { VEL_USA_sp_4 = 100 }
 		set_temp_variable = { vel_ir = vel_r } multiply_temp_variable = { vel_ir = 5 } add_to_temp_variable = { vel_ir = 4 }
@@ -2033,6 +2136,7 @@ VEL_USA_refresh_sel = {
 			limit = { check_variable = { VEL_USA_view = 1 } check_variable = { VEL_USA_poll_ready = 1 } }
 			set_variable = { VEL_USA_sp_5 = VEL_USA_poll_res^vel_ir }
 		}
+		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } check_variable = { VEL_USA_done = 0 } } set_variable = { VEL_USA_sp_5 = VEL_USA_live^vel_ir } }
 		else_if = { limit = { check_variable = { VEL_USA_view = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_sp_5 = VEL_USA_res^vel_ir } }
 		multiply_variable = { VEL_USA_sp_5 = 100 }
 		set_temp_variable = { vel_ig = vel_r } multiply_temp_variable = { vel_ig = 8 } add_to_temp_variable = { vel_ig = 0 }
@@ -2133,6 +2237,8 @@ VEL_USA_refresh_sel = {
 		set_variable = { VEL_USA_s_occf = VEL_USA_occf^vel_r } set_variable = { VEL_USA_s_occ = VEL_USA_occ^vel_r }
 		if = { limit = { check_variable = { VEL_USA_s_occf = 1 } } set_variable = { VEL_USA_s_seats = 0 } }
 		set_variable = { VEL_USA_s_camp = VEL_USA_camp^vel_r }
+		if = { limit = { check_variable = { VEL_USA_phase = 2 } check_variable = { VEL_USA_rev^vel_r = 1 } } set_variable = { VEL_USA_s_cpct = VEL_USA_cpct^vel_r } }
+		else = { set_variable = { VEL_USA_s_cpct = 0 } }
 	}
 }
 
@@ -2167,6 +2273,12 @@ VEL_USA_reset = {
 	set_variable = { VEL_USA_anim_n = 0 }
 	set_variable = { VEL_USA_view = 1 }
 	set_variable = { VEL_USA_phase = 1 }
+	set_variable = { VEL_USA_clen = 0 }
+	set_variable = { VEL_USA_left = 0 }
+	set_variable = { VEL_USA_anim_t = 0 }
+	set_variable = { VEL_USA_count_pct = 0 }
+	set_variable = { VEL_USA_flash_t = 0 }
+	set_variable = { VELP_tab = 0 }
 	VEL_USA_run_poll = yes
 }
 
@@ -2179,4 +2291,33 @@ VEL_USA_poll_tick = {
 		add_to_variable = { VEL_USA_poll_due = 30 }
 		VEL_USA_run_poll = yes
 	}
+	if = {
+		limit = { has_country_flag = VEL_USA_inited check_variable = { VEL_USA_phase = 1 } check_variable = { VEL_USA_clen > 0 } }
+		set_variable = { VEL_USA_left = VEL_USA_eday } subtract_from_variable = { VEL_USA_left = global.num_days }
+		if = { limit = { check_variable = { VEL_USA_left < 0 } } set_variable = { VEL_USA_left = 0 } }
+		if = {
+			limit = { check_variable = { global.num_days > VEL_USA_camp_due } }
+			set_variable = { VEL_USA_camp_due = global.num_days } add_to_variable = { VEL_USA_camp_due = 2.5 }
+			VEL_USA_run_poll = yes
+		}
+		else = {
+			set_variable = { VEL_USA_prog = 0 }
+			if = {
+				limit = { check_variable = { VEL_USA_phase = 1 } check_variable = { VEL_USA_clen > 0 } }
+				set_variable = { VEL_USA_prog = VEL_USA_clen } subtract_from_variable = { VEL_USA_prog = VEL_USA_left } multiply_variable = { VEL_USA_prog = 100 } divide_variable = { VEL_USA_prog = VEL_USA_clen }
+			}
+			else_if = { limit = { check_variable = { VEL_USA_phase = 2 } } set_variable = { VEL_USA_prog = VEL_USA_count_pct } }
+			else_if = { limit = { check_variable = { VEL_USA_phase = 3 } } set_variable = { VEL_USA_prog = 100 } }
+			clamp_variable = { var = VEL_USA_prog min = 0 max = 100 }
+			round_variable = VEL_USA_prog
+		}
+	}
+}
+
+# 竞选期开始：输入 temp vel_clen（距投票日的天数）
+VEL_USA_set_eday = {
+	set_variable = { VEL_USA_clen = vel_clen } set_variable = { VEL_USA_left = vel_clen }
+	set_variable = { VEL_USA_eday = global.num_days } add_to_variable = { VEL_USA_eday = vel_clen }
+	set_variable = { VEL_USA_camp_due = global.num_days } add_to_variable = { VEL_USA_camp_due = 3 }
+	VEL_USA_refresh_all = yes
 }

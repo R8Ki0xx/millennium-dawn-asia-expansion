@@ -13,6 +13,8 @@ country_event = {
 		VEL_CHI_init = yes
 		VEL_CHI_reset = yes
 		set_country_flag = VEL_CHI_campaign
+		set_temp_variable = { vel_clen = 60 }
+		VEL_CHI_set_eday = yes
 		country_event = { id = VEL_CHI.2 days = 30 }
 		country_event = { id = VEL_CHI.3 days = 60 }
 	}
@@ -58,7 +60,7 @@ country_event = {
 	immediate = {
 		clr_country_flag = VEL_CHI_campaign
 		VEL_CHI_run_result = yes
-		country_event = { id = VEL_CHI.4 hours = 6 }
+		country_event = { id = VEL_CHI.4 hours = 2 }
 	}
 	option = {
 		name = VEL_CHI.3.a
@@ -73,7 +75,7 @@ country_event = {
 	immediate = {
 		VEL_CHI_reveal_step = yes
 		if = { limit = { check_variable = { VEL_CHI_done = 1 } } country_event = { id = VEL_CHI.5 days = 1 } }
-		else = { country_event = { id = VEL_CHI.4 hours = 6 } }
+		else = { country_event = { id = VEL_CHI.4 hours = 2 } }
 	}
 	option = { name = VEL_hidden_option }
 }
@@ -97,10 +99,13 @@ country_event = {
 	desc = VEL_USA.1.d
 	picture = GFX_report_event_election_vote
 	is_triggered_only = yes
+	trigger = { NOT = { has_country_flag = VEL_USA_campaign } }
 	immediate = {
 		VEL_USA_init = yes
 		VEL_USA_reset = yes
 		set_country_flag = VEL_USA_campaign
+		set_temp_variable = { vel_clen = 125 }
+		VEL_USA_set_eday = yes
 		country_event = { id = VEL_USA.2 days = 25 }
 		country_event = { id = VEL_USA.3 days = 40 }
 		country_event = { id = VEL_USA.4 days = 80 }
@@ -242,7 +247,7 @@ country_event = {
 	immediate = {
 		clr_country_flag = VEL_USA_campaign
 		VEL_USA_run_result = yes
-		country_event = { id = VEL_USA.6 hours = 6 }
+		country_event = { id = VEL_USA.6 hours = 2 }
 	}
 	option = {
 		name = VEL_USA.5.a
@@ -257,7 +262,7 @@ country_event = {
 	immediate = {
 		VEL_USA_reveal_step = yes
 		if = { limit = { check_variable = { VEL_USA_done = 1 } } country_event = { id = VEL_USA.7 days = 1 } }
-		else = { country_event = { id = VEL_USA.6 hours = 6 } }
+		else = { country_event = { id = VEL_USA.6 hours = 2 } }
 	}
 	option = { name = VEL_hidden_option }
 }

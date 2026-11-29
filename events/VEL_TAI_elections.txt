@@ -12,6 +12,8 @@ country_event = {
 		VEL_TAI_init = yes
 		VEL_TAI_reset = yes
 		set_country_flag = VEL_TAI_campaign
+		set_temp_variable = { vel_clen = 60 }
+		VEL_TAI_set_eday = yes
 		country_event = { id = VEL_TAI.2 days = 30 }
 		country_event = { id = VEL_TAI.3 days = 60 }
 	}
@@ -69,7 +71,7 @@ country_event = {
 	immediate = {
 		clr_country_flag = VEL_TAI_campaign
 		VEL_TAI_run_result = yes
-		country_event = { id = VEL_TAI.4 hours = 6 }
+		country_event = { id = VEL_TAI.4 hours = 2 }
 	}
 	option = {
 		name = VEL_TAI.3.a
@@ -84,7 +86,7 @@ country_event = {
 	immediate = {
 		VEL_TAI_reveal_step = yes
 		if = { limit = { check_variable = { VEL_TAI_done = 1 } } country_event = { id = VEL_TAI.5 days = 1 } }
-		else = { country_event = { id = VEL_TAI.4 hours = 6 } }
+		else = { country_event = { id = VEL_TAI.4 hours = 2 } }
 	}
 	option = { name = VEL_hidden_option }
 }

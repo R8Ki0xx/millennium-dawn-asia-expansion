@@ -837,139 +837,250 @@ defined_text = {
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
+	name = VEL_TAI_progtxt
+	text = { trigger = { check_variable = { VEL_TAI_phase = 1 } } localization_key = VEL_TAI_prog_camp }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } } localization_key = VEL_TAI_prog_count }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 3 } } localization_key = VEL_TAI_prog_done }
+	text = { localization_key = VEL_TAI_prog_idle }
+}
+defined_text = {
 	name = VEL_TAI_lm_1
 	text = { trigger = { check_variable = { VEL_TAI_occf^0 = 1 } } localization_key = VEL_TAI_lmo_1 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^0 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^0 = 1 } } localization_key = VEL_TAI_lmw_1 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_1 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^0 < 900 } } localization_key = VEL_TAI_lmv_1 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_2
 	text = { trigger = { check_variable = { VEL_TAI_occf^1 = 1 } } localization_key = VEL_TAI_lmo_2 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^1 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^1 = 1 } } localization_key = VEL_TAI_lmw_2 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_2 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^1 < 900 } } localization_key = VEL_TAI_lmv_2 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_3
 	text = { trigger = { check_variable = { VEL_TAI_occf^2 = 1 } } localization_key = VEL_TAI_lmo_3 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^2 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^2 = 1 } } localization_key = VEL_TAI_lmw_3 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_3 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^2 < 900 } } localization_key = VEL_TAI_lmv_3 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_4
 	text = { trigger = { check_variable = { VEL_TAI_occf^3 = 1 } } localization_key = VEL_TAI_lmo_4 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^3 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^3 = 1 } } localization_key = VEL_TAI_lmw_4 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_4 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^3 < 900 } } localization_key = VEL_TAI_lmv_4 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_5
 	text = { trigger = { check_variable = { VEL_TAI_occf^4 = 1 } } localization_key = VEL_TAI_lmo_5 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^4 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^4 = 1 } } localization_key = VEL_TAI_lmw_5 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_5 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^4 < 900 } } localization_key = VEL_TAI_lmv_5 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_6
 	text = { trigger = { check_variable = { VEL_TAI_occf^5 = 1 } } localization_key = VEL_TAI_lmo_6 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^5 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^5 = 1 } } localization_key = VEL_TAI_lmw_6 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_6 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^5 < 900 } } localization_key = VEL_TAI_lmv_6 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_7
 	text = { trigger = { check_variable = { VEL_TAI_occf^6 = 1 } } localization_key = VEL_TAI_lmo_7 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^6 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^6 = 1 } } localization_key = VEL_TAI_lmw_7 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_7 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^6 < 900 } } localization_key = VEL_TAI_lmv_7 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_8
 	text = { trigger = { check_variable = { VEL_TAI_occf^7 = 1 } } localization_key = VEL_TAI_lmo_8 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^7 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^7 = 1 } } localization_key = VEL_TAI_lmw_8 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_8 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^7 < 900 } } localization_key = VEL_TAI_lmv_8 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_9
 	text = { trigger = { check_variable = { VEL_TAI_occf^8 = 1 } } localization_key = VEL_TAI_lmo_9 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^8 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^8 = 1 } } localization_key = VEL_TAI_lmw_9 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_9 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^8 < 900 } } localization_key = VEL_TAI_lmv_9 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_10
 	text = { trigger = { check_variable = { VEL_TAI_occf^9 = 1 } } localization_key = VEL_TAI_lmo_10 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^9 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^9 = 1 } } localization_key = VEL_TAI_lmw_10 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_10 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^9 < 900 } } localization_key = VEL_TAI_lmv_10 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_11
 	text = { trigger = { check_variable = { VEL_TAI_occf^10 = 1 } } localization_key = VEL_TAI_lmo_11 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^10 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^10 = 1 } } localization_key = VEL_TAI_lmw_11 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_11 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^10 < 900 } } localization_key = VEL_TAI_lmv_11 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_12
 	text = { trigger = { check_variable = { VEL_TAI_occf^11 = 1 } } localization_key = VEL_TAI_lmo_12 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^11 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^11 = 1 } } localization_key = VEL_TAI_lmw_12 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_12 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^11 < 900 } } localization_key = VEL_TAI_lmv_12 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_13
 	text = { trigger = { check_variable = { VEL_TAI_occf^12 = 1 } } localization_key = VEL_TAI_lmo_13 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^12 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^12 = 1 } } localization_key = VEL_TAI_lmw_13 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_13 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^12 < 900 } } localization_key = VEL_TAI_lmv_13 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_14
 	text = { trigger = { check_variable = { VEL_TAI_occf^13 = 1 } } localization_key = VEL_TAI_lmo_14 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^13 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^13 = 1 } } localization_key = VEL_TAI_lmw_14 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_14 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^13 < 900 } } localization_key = VEL_TAI_lmv_14 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_15
 	text = { trigger = { check_variable = { VEL_TAI_occf^14 = 1 } } localization_key = VEL_TAI_lmo_15 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^14 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^14 = 1 } } localization_key = VEL_TAI_lmw_15 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_15 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^14 < 900 } } localization_key = VEL_TAI_lmv_15 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_16
 	text = { trigger = { check_variable = { VEL_TAI_occf^15 = 1 } } localization_key = VEL_TAI_lmo_16 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^15 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^15 = 1 } } localization_key = VEL_TAI_lmw_16 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_16 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^15 < 900 } } localization_key = VEL_TAI_lmv_16 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_17
 	text = { trigger = { check_variable = { VEL_TAI_occf^16 = 1 } } localization_key = VEL_TAI_lmo_17 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^16 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^16 = 1 } } localization_key = VEL_TAI_lmw_17 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_17 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^16 < 900 } } localization_key = VEL_TAI_lmv_17 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_18
 	text = { trigger = { check_variable = { VEL_TAI_occf^17 = 1 } } localization_key = VEL_TAI_lmo_18 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^17 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^17 = 1 } } localization_key = VEL_TAI_lmw_18 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_18 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^17 < 900 } } localization_key = VEL_TAI_lmv_18 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_19
 	text = { trigger = { check_variable = { VEL_TAI_occf^18 = 1 } } localization_key = VEL_TAI_lmo_19 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^18 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^18 = 1 } } localization_key = VEL_TAI_lmw_19 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_19 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^18 < 900 } } localization_key = VEL_TAI_lmv_19 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_20
 	text = { trigger = { check_variable = { VEL_TAI_occf^19 = 1 } } localization_key = VEL_TAI_lmo_20 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^19 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^19 = 1 } } localization_key = VEL_TAI_lmw_20 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_20 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^19 < 900 } } localization_key = VEL_TAI_lmv_20 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_21
 	text = { trigger = { check_variable = { VEL_TAI_occf^20 = 1 } } localization_key = VEL_TAI_lmo_21 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^20 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^20 = 1 } } localization_key = VEL_TAI_lmw_21 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_21 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^20 < 900 } } localization_key = VEL_TAI_lmv_21 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
 	name = VEL_TAI_lm_22
 	text = { trigger = { check_variable = { VEL_TAI_occf^21 = 1 } } localization_key = VEL_TAI_lmo_22 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_rev^21 = 0 } } localization_key = VEL_TAI_lm_wait }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } check_variable = { VEL_TAI_called^21 = 1 } } localization_key = VEL_TAI_lmw_22 }
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_lmc_22 }
 	text = { trigger = { check_variable = { VEL_TAI_mar^21 < 900 } } localization_key = VEL_TAI_lmv_22 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
+	name = VEL_TAI_flashname
+	text = { trigger = { check_variable = { VEL_TAI_flash = 1 } } localization_key = VEL_TAI_name_1 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 2 } } localization_key = VEL_TAI_name_2 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 3 } } localization_key = VEL_TAI_name_3 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 4 } } localization_key = VEL_TAI_name_4 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 5 } } localization_key = VEL_TAI_name_5 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 6 } } localization_key = VEL_TAI_name_6 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 7 } } localization_key = VEL_TAI_name_7 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 8 } } localization_key = VEL_TAI_name_8 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 9 } } localization_key = VEL_TAI_name_9 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 10 } } localization_key = VEL_TAI_name_10 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 11 } } localization_key = VEL_TAI_name_11 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 12 } } localization_key = VEL_TAI_name_12 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 13 } } localization_key = VEL_TAI_name_13 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 14 } } localization_key = VEL_TAI_name_14 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 15 } } localization_key = VEL_TAI_name_15 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 16 } } localization_key = VEL_TAI_name_16 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 17 } } localization_key = VEL_TAI_name_17 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 18 } } localization_key = VEL_TAI_name_18 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 19 } } localization_key = VEL_TAI_name_19 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 20 } } localization_key = VEL_TAI_name_20 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 21 } } localization_key = VEL_TAI_name_21 }
+	text = { trigger = { check_variable = { VEL_TAI_flash = 22 } } localization_key = VEL_TAI_name_22 }
+	text = { localization_key = VEL_TAI_name_blank }
+}
+defined_text = {
+	name = VEL_TAI_flashparty
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 1 } } localization_key = VEL_TAI_pnlk_1 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 2 } } localization_key = VEL_TAI_pnlk_2 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 3 } } localization_key = VEL_TAI_pnlk_3 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 4 } } localization_key = VEL_TAI_pnlk_4 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 5 } } localization_key = VEL_TAI_pnlk_5 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 6 } } localization_key = VEL_TAI_pnlk_6 }
+	text = { trigger = { check_variable = { VEL_TAI_flash_p = 7 } } localization_key = VEL_TAI_pnlk_7 }
+	text = { localization_key = VEL_TAI_name_blank }
+}
+defined_text = {
 	name = VEL_TAI_ticker
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_flash_t > 0 } } localization_key = VEL_TAI_tk_flash }
 	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_live_state = 2 } } localization_key = VEL_TAI_tk_called }
 	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_live_state = 1 } } localization_key = VEL_TAI_tk_live }
 	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } } localization_key = VEL_TAI_tk_live0 }
@@ -980,6 +1091,11 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_TAI_news_i = 2 } } localization_key = VEL_TAI_tk_n2 }
 	text = { trigger = { check_variable = { VEL_TAI_news_i = 3 } } localization_key = VEL_TAI_tk_n3 }
 	text = { localization_key = VEL_TAI_tk_n0 }
+}
+defined_text = {
+	name = VEL_TAI_selinfo
+	text = { trigger = { check_variable = { VEL_TAI_phase = 2 } check_variable = { VEL_TAI_view = 2 } } localization_key = VEL_TAI_selinfo_count }
+	text = { localization_key = VEL_TAI_selinfo_base }
 }
 defined_text = {
 	name = VELP_TAI_a_status
