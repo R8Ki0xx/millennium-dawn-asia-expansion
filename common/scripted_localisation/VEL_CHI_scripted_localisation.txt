@@ -1,6 +1,7 @@
 # MD ROC Return v3.36 —— CHI 选举界面的动态文字（由 _tools/v336/gen_vel_gui.py 生成）
 defined_text = {
 	name = VEL_CHI_sel_name
+	text = { trigger = { check_variable = { VEL_CHI_sel_sid > 0 } } localization_key = VEL_CHI_xsel }
 	text = { trigger = { check_variable = { VEL_CHI_sel = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sel = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sel = 3 } } localization_key = VEL_CHI_name_3 }
@@ -59,161 +60,193 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_occtt_1
+	text = { trigger = { check_variable = { VEL_CHI_occf^0 = 1 } check_variable = { VEL_CHI_occ^0 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^0 = 1 } } localization_key = VEL_CHI_occtt_txt_1 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_2
+	text = { trigger = { check_variable = { VEL_CHI_occf^1 = 1 } check_variable = { VEL_CHI_occ^1 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^1 = 1 } } localization_key = VEL_CHI_occtt_txt_2 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_3
+	text = { trigger = { check_variable = { VEL_CHI_occf^2 = 1 } check_variable = { VEL_CHI_occ^2 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^2 = 1 } } localization_key = VEL_CHI_occtt_txt_3 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_4
+	text = { trigger = { check_variable = { VEL_CHI_occf^3 = 1 } check_variable = { VEL_CHI_occ^3 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^3 = 1 } } localization_key = VEL_CHI_occtt_txt_4 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_5
+	text = { trigger = { check_variable = { VEL_CHI_occf^4 = 1 } check_variable = { VEL_CHI_occ^4 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^4 = 1 } } localization_key = VEL_CHI_occtt_txt_5 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_6
+	text = { trigger = { check_variable = { VEL_CHI_occf^5 = 1 } check_variable = { VEL_CHI_occ^5 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^5 = 1 } } localization_key = VEL_CHI_occtt_txt_6 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_7
+	text = { trigger = { check_variable = { VEL_CHI_occf^6 = 1 } check_variable = { VEL_CHI_occ^6 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^6 = 1 } } localization_key = VEL_CHI_occtt_txt_7 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_8
+	text = { trigger = { check_variable = { VEL_CHI_occf^7 = 1 } check_variable = { VEL_CHI_occ^7 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^7 = 1 } } localization_key = VEL_CHI_occtt_txt_8 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_9
+	text = { trigger = { check_variable = { VEL_CHI_occf^8 = 1 } check_variable = { VEL_CHI_occ^8 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^8 = 1 } } localization_key = VEL_CHI_occtt_txt_9 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_10
+	text = { trigger = { check_variable = { VEL_CHI_occf^9 = 1 } check_variable = { VEL_CHI_occ^9 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^9 = 1 } } localization_key = VEL_CHI_occtt_txt_10 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_11
+	text = { trigger = { check_variable = { VEL_CHI_occf^10 = 1 } check_variable = { VEL_CHI_occ^10 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^10 = 1 } } localization_key = VEL_CHI_occtt_txt_11 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_12
+	text = { trigger = { check_variable = { VEL_CHI_occf^11 = 1 } check_variable = { VEL_CHI_occ^11 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^11 = 1 } } localization_key = VEL_CHI_occtt_txt_12 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_13
+	text = { trigger = { check_variable = { VEL_CHI_occf^12 = 1 } check_variable = { VEL_CHI_occ^12 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^12 = 1 } } localization_key = VEL_CHI_occtt_txt_13 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_14
+	text = { trigger = { check_variable = { VEL_CHI_occf^13 = 1 } check_variable = { VEL_CHI_occ^13 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^13 = 1 } } localization_key = VEL_CHI_occtt_txt_14 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_15
+	text = { trigger = { check_variable = { VEL_CHI_occf^14 = 1 } check_variable = { VEL_CHI_occ^14 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^14 = 1 } } localization_key = VEL_CHI_occtt_txt_15 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_16
+	text = { trigger = { check_variable = { VEL_CHI_occf^15 = 1 } check_variable = { VEL_CHI_occ^15 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^15 = 1 } } localization_key = VEL_CHI_occtt_txt_16 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_17
+	text = { trigger = { check_variable = { VEL_CHI_occf^16 = 1 } check_variable = { VEL_CHI_occ^16 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^16 = 1 } } localization_key = VEL_CHI_occtt_txt_17 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_18
+	text = { trigger = { check_variable = { VEL_CHI_occf^17 = 1 } check_variable = { VEL_CHI_occ^17 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^17 = 1 } } localization_key = VEL_CHI_occtt_txt_18 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_19
+	text = { trigger = { check_variable = { VEL_CHI_occf^18 = 1 } check_variable = { VEL_CHI_occ^18 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^18 = 1 } } localization_key = VEL_CHI_occtt_txt_19 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_20
+	text = { trigger = { check_variable = { VEL_CHI_occf^19 = 1 } check_variable = { VEL_CHI_occ^19 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^19 = 1 } } localization_key = VEL_CHI_occtt_txt_20 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_21
+	text = { trigger = { check_variable = { VEL_CHI_occf^20 = 1 } check_variable = { VEL_CHI_occ^20 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^20 = 1 } } localization_key = VEL_CHI_occtt_txt_21 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_22
+	text = { trigger = { check_variable = { VEL_CHI_occf^21 = 1 } check_variable = { VEL_CHI_occ^21 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^21 = 1 } } localization_key = VEL_CHI_occtt_txt_22 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_23
+	text = { trigger = { check_variable = { VEL_CHI_occf^22 = 1 } check_variable = { VEL_CHI_occ^22 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^22 = 1 } } localization_key = VEL_CHI_occtt_txt_23 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_24
+	text = { trigger = { check_variable = { VEL_CHI_occf^23 = 1 } check_variable = { VEL_CHI_occ^23 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^23 = 1 } } localization_key = VEL_CHI_occtt_txt_24 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_25
+	text = { trigger = { check_variable = { VEL_CHI_occf^24 = 1 } check_variable = { VEL_CHI_occ^24 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^24 = 1 } } localization_key = VEL_CHI_occtt_txt_25 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_26
+	text = { trigger = { check_variable = { VEL_CHI_occf^25 = 1 } check_variable = { VEL_CHI_occ^25 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^25 = 1 } } localization_key = VEL_CHI_occtt_txt_26 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_27
+	text = { trigger = { check_variable = { VEL_CHI_occf^26 = 1 } check_variable = { VEL_CHI_occ^26 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^26 = 1 } } localization_key = VEL_CHI_occtt_txt_27 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_28
+	text = { trigger = { check_variable = { VEL_CHI_occf^27 = 1 } check_variable = { VEL_CHI_occ^27 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^27 = 1 } } localization_key = VEL_CHI_occtt_txt_28 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_29
+	text = { trigger = { check_variable = { VEL_CHI_occf^28 = 1 } check_variable = { VEL_CHI_occ^28 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^28 = 1 } } localization_key = VEL_CHI_occtt_txt_29 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_30
+	text = { trigger = { check_variable = { VEL_CHI_occf^29 = 1 } check_variable = { VEL_CHI_occ^29 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^29 = 1 } } localization_key = VEL_CHI_occtt_txt_30 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_31
+	text = { trigger = { check_variable = { VEL_CHI_occf^30 = 1 } check_variable = { VEL_CHI_occ^30 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^30 = 1 } } localization_key = VEL_CHI_occtt_txt_31 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
 defined_text = {
 	name = VEL_CHI_occtt_32
+	text = { trigger = { check_variable = { VEL_CHI_occf^31 = 1 } check_variable = { VEL_CHI_occ^31 < 0 } } localization_key = VEL_CHI_occtt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^31 = 1 } } localization_key = VEL_CHI_occtt_txt_32 }
 	text = { localization_key = VEL_CHI_occtt_none }
 }
@@ -786,6 +819,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lead_text
+	text = { trigger = { check_variable = { VEL_CHI_s_occf = 1 } check_variable = { VEL_CHI_s_occ < 0 } } localization_key = VEL_CHI_leadtxt_nc }
 	text = { trigger = { check_variable = { VEL_CHI_s_occf = 1 } } localization_key = VEL_CHI_leadtxt_occ }
 	text = { trigger = { check_variable = { VEL_CHI_s_lead = 1 } } localization_key = VEL_CHI_leadtxt_1 }
 	text = { trigger = { check_variable = { VEL_CHI_s_lead = 2 } } localization_key = VEL_CHI_leadtxt_2 }
@@ -798,6 +832,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_1
+	text = { trigger = { check_variable = { VEL_CHI_sw_1_sid > 0 } } localization_key = VEL_CHI_xsw_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_1_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_1_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_1_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -834,6 +869,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_2
+	text = { trigger = { check_variable = { VEL_CHI_sw_2_sid > 0 } } localization_key = VEL_CHI_xsw_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_2_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_2_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_2_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -870,6 +906,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_3
+	text = { trigger = { check_variable = { VEL_CHI_sw_3_sid > 0 } } localization_key = VEL_CHI_xsw_3 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_3_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_3_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_3_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -906,6 +943,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_4
+	text = { trigger = { check_variable = { VEL_CHI_sw_4_sid > 0 } } localization_key = VEL_CHI_xsw_4 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_4_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_4_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_4_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -942,6 +980,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_5
+	text = { trigger = { check_variable = { VEL_CHI_sw_5_sid > 0 } } localization_key = VEL_CHI_xsw_5 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_5_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_5_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_5_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -978,6 +1017,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_swname_6
+	text = { trigger = { check_variable = { VEL_CHI_sw_6_sid > 0 } } localization_key = VEL_CHI_xsw_6 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_6_r = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_6_r = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_sw_6_r = 3 } } localization_key = VEL_CHI_name_3 }
@@ -1021,6 +1061,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_1
+	text = { trigger = { check_variable = { VEL_CHI_occf^0 = 1 } check_variable = { VEL_CHI_occ^0 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^0 = 1 } } localization_key = VEL_CHI_lmo_1 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^0 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^0 = 1 } } localization_key = VEL_CHI_lmw_1 }
@@ -1030,6 +1071,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_2
+	text = { trigger = { check_variable = { VEL_CHI_occf^1 = 1 } check_variable = { VEL_CHI_occ^1 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^1 = 1 } } localization_key = VEL_CHI_lmo_2 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^1 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^1 = 1 } } localization_key = VEL_CHI_lmw_2 }
@@ -1039,6 +1081,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_3
+	text = { trigger = { check_variable = { VEL_CHI_occf^2 = 1 } check_variable = { VEL_CHI_occ^2 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^2 = 1 } } localization_key = VEL_CHI_lmo_3 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^2 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^2 = 1 } } localization_key = VEL_CHI_lmw_3 }
@@ -1048,6 +1091,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_4
+	text = { trigger = { check_variable = { VEL_CHI_occf^3 = 1 } check_variable = { VEL_CHI_occ^3 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^3 = 1 } } localization_key = VEL_CHI_lmo_4 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^3 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^3 = 1 } } localization_key = VEL_CHI_lmw_4 }
@@ -1057,6 +1101,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_5
+	text = { trigger = { check_variable = { VEL_CHI_occf^4 = 1 } check_variable = { VEL_CHI_occ^4 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^4 = 1 } } localization_key = VEL_CHI_lmo_5 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^4 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^4 = 1 } } localization_key = VEL_CHI_lmw_5 }
@@ -1066,6 +1111,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_6
+	text = { trigger = { check_variable = { VEL_CHI_occf^5 = 1 } check_variable = { VEL_CHI_occ^5 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^5 = 1 } } localization_key = VEL_CHI_lmo_6 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^5 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^5 = 1 } } localization_key = VEL_CHI_lmw_6 }
@@ -1075,6 +1121,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_7
+	text = { trigger = { check_variable = { VEL_CHI_occf^6 = 1 } check_variable = { VEL_CHI_occ^6 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^6 = 1 } } localization_key = VEL_CHI_lmo_7 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^6 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^6 = 1 } } localization_key = VEL_CHI_lmw_7 }
@@ -1084,6 +1131,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_8
+	text = { trigger = { check_variable = { VEL_CHI_occf^7 = 1 } check_variable = { VEL_CHI_occ^7 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^7 = 1 } } localization_key = VEL_CHI_lmo_8 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^7 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^7 = 1 } } localization_key = VEL_CHI_lmw_8 }
@@ -1093,6 +1141,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_9
+	text = { trigger = { check_variable = { VEL_CHI_occf^8 = 1 } check_variable = { VEL_CHI_occ^8 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^8 = 1 } } localization_key = VEL_CHI_lmo_9 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^8 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^8 = 1 } } localization_key = VEL_CHI_lmw_9 }
@@ -1102,6 +1151,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_10
+	text = { trigger = { check_variable = { VEL_CHI_occf^9 = 1 } check_variable = { VEL_CHI_occ^9 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^9 = 1 } } localization_key = VEL_CHI_lmo_10 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^9 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^9 = 1 } } localization_key = VEL_CHI_lmw_10 }
@@ -1111,6 +1161,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_11
+	text = { trigger = { check_variable = { VEL_CHI_occf^10 = 1 } check_variable = { VEL_CHI_occ^10 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^10 = 1 } } localization_key = VEL_CHI_lmo_11 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^10 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^10 = 1 } } localization_key = VEL_CHI_lmw_11 }
@@ -1120,6 +1171,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_12
+	text = { trigger = { check_variable = { VEL_CHI_occf^11 = 1 } check_variable = { VEL_CHI_occ^11 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^11 = 1 } } localization_key = VEL_CHI_lmo_12 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^11 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^11 = 1 } } localization_key = VEL_CHI_lmw_12 }
@@ -1129,6 +1181,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_13
+	text = { trigger = { check_variable = { VEL_CHI_occf^12 = 1 } check_variable = { VEL_CHI_occ^12 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^12 = 1 } } localization_key = VEL_CHI_lmo_13 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^12 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^12 = 1 } } localization_key = VEL_CHI_lmw_13 }
@@ -1138,6 +1191,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_14
+	text = { trigger = { check_variable = { VEL_CHI_occf^13 = 1 } check_variable = { VEL_CHI_occ^13 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^13 = 1 } } localization_key = VEL_CHI_lmo_14 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^13 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^13 = 1 } } localization_key = VEL_CHI_lmw_14 }
@@ -1147,6 +1201,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_15
+	text = { trigger = { check_variable = { VEL_CHI_occf^14 = 1 } check_variable = { VEL_CHI_occ^14 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^14 = 1 } } localization_key = VEL_CHI_lmo_15 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^14 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^14 = 1 } } localization_key = VEL_CHI_lmw_15 }
@@ -1156,6 +1211,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_16
+	text = { trigger = { check_variable = { VEL_CHI_occf^15 = 1 } check_variable = { VEL_CHI_occ^15 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^15 = 1 } } localization_key = VEL_CHI_lmo_16 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^15 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^15 = 1 } } localization_key = VEL_CHI_lmw_16 }
@@ -1165,6 +1221,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_17
+	text = { trigger = { check_variable = { VEL_CHI_occf^16 = 1 } check_variable = { VEL_CHI_occ^16 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^16 = 1 } } localization_key = VEL_CHI_lmo_17 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^16 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^16 = 1 } } localization_key = VEL_CHI_lmw_17 }
@@ -1174,6 +1231,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_18
+	text = { trigger = { check_variable = { VEL_CHI_occf^17 = 1 } check_variable = { VEL_CHI_occ^17 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^17 = 1 } } localization_key = VEL_CHI_lmo_18 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^17 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^17 = 1 } } localization_key = VEL_CHI_lmw_18 }
@@ -1183,6 +1241,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_19
+	text = { trigger = { check_variable = { VEL_CHI_occf^18 = 1 } check_variable = { VEL_CHI_occ^18 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^18 = 1 } } localization_key = VEL_CHI_lmo_19 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^18 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^18 = 1 } } localization_key = VEL_CHI_lmw_19 }
@@ -1192,6 +1251,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_20
+	text = { trigger = { check_variable = { VEL_CHI_occf^19 = 1 } check_variable = { VEL_CHI_occ^19 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^19 = 1 } } localization_key = VEL_CHI_lmo_20 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^19 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^19 = 1 } } localization_key = VEL_CHI_lmw_20 }
@@ -1201,6 +1261,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_21
+	text = { trigger = { check_variable = { VEL_CHI_occf^20 = 1 } check_variable = { VEL_CHI_occ^20 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^20 = 1 } } localization_key = VEL_CHI_lmo_21 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^20 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^20 = 1 } } localization_key = VEL_CHI_lmw_21 }
@@ -1210,6 +1271,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_22
+	text = { trigger = { check_variable = { VEL_CHI_occf^21 = 1 } check_variable = { VEL_CHI_occ^21 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^21 = 1 } } localization_key = VEL_CHI_lmo_22 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^21 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^21 = 1 } } localization_key = VEL_CHI_lmw_22 }
@@ -1219,6 +1281,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_23
+	text = { trigger = { check_variable = { VEL_CHI_occf^22 = 1 } check_variable = { VEL_CHI_occ^22 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^22 = 1 } } localization_key = VEL_CHI_lmo_23 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^22 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^22 = 1 } } localization_key = VEL_CHI_lmw_23 }
@@ -1228,6 +1291,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_24
+	text = { trigger = { check_variable = { VEL_CHI_occf^23 = 1 } check_variable = { VEL_CHI_occ^23 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^23 = 1 } } localization_key = VEL_CHI_lmo_24 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^23 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^23 = 1 } } localization_key = VEL_CHI_lmw_24 }
@@ -1237,6 +1301,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_25
+	text = { trigger = { check_variable = { VEL_CHI_occf^24 = 1 } check_variable = { VEL_CHI_occ^24 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^24 = 1 } } localization_key = VEL_CHI_lmo_25 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^24 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^24 = 1 } } localization_key = VEL_CHI_lmw_25 }
@@ -1246,6 +1311,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_26
+	text = { trigger = { check_variable = { VEL_CHI_occf^25 = 1 } check_variable = { VEL_CHI_occ^25 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^25 = 1 } } localization_key = VEL_CHI_lmo_26 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^25 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^25 = 1 } } localization_key = VEL_CHI_lmw_26 }
@@ -1255,6 +1321,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_27
+	text = { trigger = { check_variable = { VEL_CHI_occf^26 = 1 } check_variable = { VEL_CHI_occ^26 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^26 = 1 } } localization_key = VEL_CHI_lmo_27 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^26 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^26 = 1 } } localization_key = VEL_CHI_lmw_27 }
@@ -1264,6 +1331,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_28
+	text = { trigger = { check_variable = { VEL_CHI_occf^27 = 1 } check_variable = { VEL_CHI_occ^27 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^27 = 1 } } localization_key = VEL_CHI_lmo_28 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^27 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^27 = 1 } } localization_key = VEL_CHI_lmw_28 }
@@ -1273,6 +1341,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_29
+	text = { trigger = { check_variable = { VEL_CHI_occf^28 = 1 } check_variable = { VEL_CHI_occ^28 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^28 = 1 } } localization_key = VEL_CHI_lmo_29 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^28 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^28 = 1 } } localization_key = VEL_CHI_lmw_29 }
@@ -1282,6 +1351,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_30
+	text = { trigger = { check_variable = { VEL_CHI_occf^29 = 1 } check_variable = { VEL_CHI_occ^29 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^29 = 1 } } localization_key = VEL_CHI_lmo_30 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^29 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^29 = 1 } } localization_key = VEL_CHI_lmw_30 }
@@ -1291,6 +1361,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_31
+	text = { trigger = { check_variable = { VEL_CHI_occf^30 = 1 } check_variable = { VEL_CHI_occ^30 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^30 = 1 } } localization_key = VEL_CHI_lmo_31 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^30 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^30 = 1 } } localization_key = VEL_CHI_lmw_31 }
@@ -1300,6 +1371,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_lm_32
+	text = { trigger = { check_variable = { VEL_CHI_occf^31 = 1 } check_variable = { VEL_CHI_occ^31 < 0 } } localization_key = VEL_CHI_lm_nc }
 	text = { trigger = { check_variable = { VEL_CHI_occf^31 = 1 } } localization_key = VEL_CHI_lmo_32 }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_rev^31 = 0 } } localization_key = VEL_CHI_lm_wait }
 	text = { trigger = { check_variable = { VEL_CHI_phase = 2 } check_variable = { VEL_CHI_view = 2 } check_variable = { VEL_CHI_called^31 = 1 } } localization_key = VEL_CHI_lmw_32 }
@@ -1309,6 +1381,7 @@ defined_text = {
 }
 defined_text = {
 	name = VEL_CHI_flashname
+	text = { trigger = { check_variable = { VEL_CHI_flash_sid > 0 } } localization_key = VEL_CHI_xflash }
 	text = { trigger = { check_variable = { VEL_CHI_flash = 1 } } localization_key = VEL_CHI_name_1 }
 	text = { trigger = { check_variable = { VEL_CHI_flash = 2 } } localization_key = VEL_CHI_name_2 }
 	text = { trigger = { check_variable = { VEL_CHI_flash = 3 } } localization_key = VEL_CHI_name_3 }
@@ -1367,6 +1440,108 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_CHI_news_i = 2 } } localization_key = VEL_CHI_tk_n2 }
 	text = { trigger = { check_variable = { VEL_CHI_news_i = 3 } } localization_key = VEL_CHI_tk_n3 }
 	text = { localization_key = VEL_CHI_tk_n0 }
+}
+defined_text = {
+	name = VEL_CHI_xp1
+	text = { trigger = { check_variable = { vpxx_vs_1 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_1 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xp2
+	text = { trigger = { check_variable = { vpxx_vs_2 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_2 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xp3
+	text = { trigger = { check_variable = { vpxx_vs_3 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_3 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xp4
+	text = { trigger = { check_variable = { vpxx_vs_4 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_4 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xp5
+	text = { trigger = { check_variable = { vpxx_vs_5 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_5 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xp6
+	text = { trigger = { check_variable = { vpxx_vs_6 = 1 } } localization_key = VEL_CHI_pnlk_1 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 2 } } localization_key = VEL_CHI_pnlk_2 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 3 } } localization_key = VEL_CHI_pnlk_3 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 4 } } localization_key = VEL_CHI_pnlk_4 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 5 } } localization_key = VEL_CHI_pnlk_5 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 6 } } localization_key = VEL_CHI_pnlk_6 }
+	text = { trigger = { check_variable = { vpxx_vs_6 = 7 } } localization_key = VEL_CHI_pnlk_7 }
+	text = { localization_key = VEL_CHI_name_blank }
+}
+defined_text = {
+	name = VEL_CHI_xselname
+	text = { trigger = { check_variable = { VEL_CHI_sel = 1 } } localization_key = VEL_CHI_name_1 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 2 } } localization_key = VEL_CHI_name_2 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 3 } } localization_key = VEL_CHI_name_3 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 4 } } localization_key = VEL_CHI_name_4 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 5 } } localization_key = VEL_CHI_name_5 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 6 } } localization_key = VEL_CHI_name_6 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 7 } } localization_key = VEL_CHI_name_7 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 8 } } localization_key = VEL_CHI_name_8 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 9 } } localization_key = VEL_CHI_name_9 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 10 } } localization_key = VEL_CHI_name_10 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 11 } } localization_key = VEL_CHI_name_11 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 12 } } localization_key = VEL_CHI_name_12 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 13 } } localization_key = VEL_CHI_name_13 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 14 } } localization_key = VEL_CHI_name_14 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 15 } } localization_key = VEL_CHI_name_15 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 16 } } localization_key = VEL_CHI_name_16 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 17 } } localization_key = VEL_CHI_name_17 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 18 } } localization_key = VEL_CHI_name_18 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 19 } } localization_key = VEL_CHI_name_19 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 20 } } localization_key = VEL_CHI_name_20 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 21 } } localization_key = VEL_CHI_name_21 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 22 } } localization_key = VEL_CHI_name_22 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 23 } } localization_key = VEL_CHI_name_23 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 24 } } localization_key = VEL_CHI_name_24 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 25 } } localization_key = VEL_CHI_name_25 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 26 } } localization_key = VEL_CHI_name_26 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 27 } } localization_key = VEL_CHI_name_27 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 28 } } localization_key = VEL_CHI_name_28 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 29 } } localization_key = VEL_CHI_name_29 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 30 } } localization_key = VEL_CHI_name_30 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 31 } } localization_key = VEL_CHI_name_31 }
+	text = { trigger = { check_variable = { VEL_CHI_sel = 32 } } localization_key = VEL_CHI_name_32 }
+	text = { localization_key = VEL_CHI_name_blank }
 }
 defined_text = {
 	name = VEL_CHI_selinfo

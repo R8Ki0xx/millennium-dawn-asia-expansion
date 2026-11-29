@@ -1,0 +1,666 @@
+# MD ROC Return v3.46 —— 新核心领土地图的动态文字（gen_ext.py 生成）
+defined_text = {
+	name = vpxx_tabn_0
+	text = { trigger = { check_variable = { vpxx_cur = 0 } } localization_key = VPXX_tabsel_0 }
+	text = { localization_key = VPXX_tabun_0 }
+}
+defined_text = {
+	name = vpxx_tabn_1
+	text = { trigger = { check_variable = { vpxx_cur = 1 } } localization_key = VPXX_tabsel_1 }
+	text = { localization_key = VPXX_tabun_1 }
+}
+defined_text = {
+	name = vpxx_tabn_2
+	text = { trigger = { check_variable = { vpxx_cur = 2 } } localization_key = VPXX_tabsel_2 }
+	text = { localization_key = VPXX_tabun_2 }
+}
+defined_text = {
+	name = vpxx_tabn_3
+	text = { trigger = { check_variable = { vpxx_cur = 3 } } localization_key = VPXX_tabsel_3 }
+	text = { localization_key = VPXX_tabun_3 }
+}
+defined_text = {
+	name = vpxx_tabn_4
+	text = { trigger = { check_variable = { vpxx_cur = 4 } } localization_key = VPXX_tabsel_4 }
+	text = { localization_key = VPXX_tabun_4 }
+}
+defined_text = {
+	name = vpxx_tabn_5
+	text = { trigger = { check_variable = { vpxx_cur = 5 } } localization_key = VPXX_tabsel_5 }
+	text = { localization_key = VPXX_tabun_5 }
+}
+defined_text = {
+	name = vpxx_tabn_6
+	text = { trigger = { check_variable = { vpxx_cur = 6 } } localization_key = VPXX_tabsel_6 }
+	text = { localization_key = VPXX_tabun_6 }
+}
+defined_text = {
+	name = vpxx_tabn_7
+	text = { trigger = { check_variable = { vpxx_cur = 7 } } localization_key = VPXX_tabsel_7 }
+	text = { localization_key = VPXX_tabun_7 }
+}
+defined_text = {
+	name = vpxx_tabn_8
+	text = { trigger = { check_variable = { vpxx_cur = 8 } } localization_key = VPXX_tabsel_8 }
+	text = { localization_key = VPXX_tabun_8 }
+}
+defined_text = {
+	name = vpxx_tabn_9
+	text = { trigger = { check_variable = { vpxx_cur = 9 } } localization_key = VPXX_tabsel_9 }
+	text = { localization_key = VPXX_tabun_9 }
+}
+defined_text = {
+	name = vpxx_tabn_10
+	text = { trigger = { check_variable = { vpxx_cur = 10 } } localization_key = VPXX_tabsel_10 }
+	text = { localization_key = VPXX_tabun_10 }
+}
+defined_text = {
+	name = vpxx_tabn_11
+	text = { trigger = { check_variable = { vpxx_cur = 11 } } localization_key = VPXX_tabsel_11 }
+	text = { localization_key = VPXX_tabun_11 }
+}
+defined_text = {
+	name = vpxx_tabn_12
+	text = { trigger = { check_variable = { vpxx_cur = 12 } } localization_key = VPXX_tabsel_12 }
+	text = { localization_key = VPXX_tabun_12 }
+}
+defined_text = {
+	name = vpxx_tabn_13
+	text = { trigger = { check_variable = { vpxx_cur = 13 } } localization_key = VPXX_tabsel_13 }
+	text = { localization_key = VPXX_tabun_13 }
+}
+defined_text = {
+	name = vpxx_tabn_14
+	text = { trigger = { check_variable = { vpxx_cur = 14 } } localization_key = VPXX_tabsel_14 }
+	text = { localization_key = VPXX_tabun_14 }
+}
+defined_text = {
+	name = vpxx_statusline
+	text = { trigger = { has_country_flag = vpx_on check_variable = { vpx_phase = 2 } } localization_key = VPXX_st_count }
+	text = { trigger = { has_country_flag = vpx_on check_variable = { vpx_phase = 1 } } localization_key = VPXX_st_camp }
+	text = { trigger = { has_country_flag = VEL_CHI_on check_variable = { VEL_CHI_phase = 2 } } localization_key = VPXX_st_count_CHI }
+	text = { trigger = { has_country_flag = VEL_CHI_on check_variable = { VEL_CHI_phase = 1 } } localization_key = VPXX_st_camp_CHI }
+	text = { trigger = { has_country_flag = VEL_USA_on check_variable = { VEL_USA_phase = 2 } } localization_key = VPXX_st_count_USA }
+	text = { trigger = { has_country_flag = VEL_USA_on check_variable = { VEL_USA_phase = 1 } } localization_key = VPXX_st_camp_USA }
+	text = { trigger = { has_country_flag = VEL_TAI_on check_variable = { VEL_TAI_phase = 2 } } localization_key = VPXX_st_count_TAI }
+	text = { trigger = { has_country_flag = VEL_TAI_on check_variable = { VEL_TAI_phase = 1 } } localization_key = VPXX_st_camp_TAI }
+	text = { localization_key = VPXX_st_idle }
+}
+defined_text = {
+	name = vpxx_seltitle
+	text = { trigger = { check_variable = { vpxx_sid > 0 } } localization_key = VPXX_sel_state }
+	text = { trigger = { check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sel_home }
+	text = { localization_key = VPXX_sel_none }
+}
+defined_text = {
+	name = vpxx_selsub
+	text = { trigger = { check_variable = { vpxx_sid > 0 } } localization_key = VPXX_sub_new }
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_ENG }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_FRA }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_GER }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_ITA }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_POL }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_UKR }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_BRA }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_CAN }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_AST }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_KOR }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_JAP }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_RAJ }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_TUR }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SPR }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_POR }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_HOL }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_BEL }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_DEN }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_NRY }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SWE }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_FIN }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_CZE }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SLO }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_HUN }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SER }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_GRE }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_GEO }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_AZE }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_PER }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SYR }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_IRQ }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_PAK }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_BRM }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SIA }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_IND }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_MAY }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_PHI }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_ARG }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_MEX }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_KAZ }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_EST }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_LAT }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_LIT }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_AUS }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_BUL }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SAF }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_ETH }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_EGY }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_ALG }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_MOR }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_TUN }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_NIG }
+	text = { trigger = { has_country_flag = VEL_CHI_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_CHI }
+	text = { trigger = { has_country_flag = VEL_USA_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_USA }
+	text = { trigger = { has_country_flag = VEL_TAI_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_TAI }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_selinfo
+	text = { trigger = { check_variable = { vpxx_d_sel = 0 } } localization_key = VPXX_blank }
+	text = { trigger = { check_variable = { vpxx_d_occf = 1 } check_variable = { vpxx_d_occ < 0 } } localization_key = VPX_sel_nc }
+	text = { trigger = { check_variable = { vpxx_d_occf = 1 } } localization_key = VPXX_occ }
+	text = { trigger = { check_variable = { vpxx_d_has = 0 } } localization_key = VPX_sel_wait }
+	text = { trigger = { check_variable = { vpxx_d_cpct > 0 } check_variable = { vpxx_d_cpct < 100 } } localization_key = VPXX_info_count }
+	text = { localization_key = VPXX_info }
+}
+defined_text = {
+	name = vpxx_pn_1
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_1 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_1 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_1 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_1 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_1 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_1 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_1 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_1 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_1 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_1 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_1 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_1 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_1 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_1 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_1 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_1 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_1 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_1 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_1 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_1 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_1 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_1 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_1 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_1 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_1 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_1 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_1 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_1 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_1 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_1 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_1 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_1 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_1 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_1 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_1 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_1 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_1 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_1 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_1 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_1 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_1 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_1 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_1 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_1 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_1 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_1 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_1 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_1 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_1 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_1 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_1 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_1 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_1 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_1 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_1 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_1
+	text = { trigger = { check_variable = { vpxx_d_v_1 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_1 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pn_2
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_2 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_2 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_2 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_2 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_2 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_2 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_2 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_2 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_2 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_2 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_2 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_2 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_2 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_2 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_2 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_2 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_2 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_2 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_2 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_2 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_2 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_2 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_2 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_2 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_2 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_2 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_2 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_2 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_2 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_2 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_2 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_2 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_2 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_2 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_2 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_2 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_2 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_2 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_2 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_2 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_2 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_2 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_2 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_2 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_2 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_2 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_2 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_2 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_2 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_2 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_2 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_2 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_2 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_2 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_2 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_2
+	text = { trigger = { check_variable = { vpxx_d_v_2 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_2 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pn_3
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_3 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_3 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_3 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_3 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_3 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_3 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_3 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_3 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_3 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_3 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_3 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_3 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_3 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_3 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_3 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_3 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_3 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_3 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_3 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_3 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_3 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_3 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_3 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_3 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_3 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_3 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_3 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_3 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_3 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_3 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_3 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_3 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_3 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_3 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_3 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_3 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_3 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_3 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_3 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_3 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_3 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_3 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_3 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_3 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_3 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_3 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_3 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_3 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_3 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_3 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_3 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_3 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_3 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_3 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_3 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_3
+	text = { trigger = { check_variable = { vpxx_d_v_3 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_3 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pn_4
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_4 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_4 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_4 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_4 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_4 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_4 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_4 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_4 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_4 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_4 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_4 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_4 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_4 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_4 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_4 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_4 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_4 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_4 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_4 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_4 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_4 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_4 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_4 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_4 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_4 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_4 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_4 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_4 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_4 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_4 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_4 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_4 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_4 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_4 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_4 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_4 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_4 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_4 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_4 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_4 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_4 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_4 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_4 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_4 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_4 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_4 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_4 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_4 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_4 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_4 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_4 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_4 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_4 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_4 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_4 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_4
+	text = { trigger = { check_variable = { vpxx_d_v_4 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_4 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pn_5
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_5 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_5 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_5 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_5 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_5 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_5 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_5 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_5 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_5 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_5 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_5 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_5 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_5 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_5 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_5 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_5 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_5 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_5 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_5 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_5 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_5 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_5 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_5 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_5 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_5 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_5 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_5 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_5 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_5 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_5 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_5 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_5 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_5 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_5 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_5 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_5 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_5 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_5 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_5 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_5 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_5 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_5 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_5 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_5 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_5 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_5 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_5 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_5 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_5 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_5 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_5 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_5 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_5 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_5 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_5 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_5
+	text = { trigger = { check_variable = { vpxx_d_v_5 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_5 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pn_6
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_pn_ENG_6 }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_pn_FRA_6 }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_pn_GER_6 }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_pn_ITA_6 }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_pn_POL_6 }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_pn_UKR_6 }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_pn_BRA_6 }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_pn_CAN_6 }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_pn_AST_6 }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_pn_KOR_6 }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_pn_JAP_6 }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_pn_RAJ_6 }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_pn_TUR_6 }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_pn_SPR_6 }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_pn_POR_6 }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_pn_HOL_6 }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_pn_BEL_6 }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_pn_DEN_6 }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_pn_NRY_6 }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_pn_SWE_6 }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_pn_FIN_6 }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_pn_CZE_6 }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_pn_SLO_6 }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_pn_HUN_6 }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_pn_SER_6 }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_pn_GRE_6 }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_pn_GEO_6 }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_pn_AZE_6 }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_pn_PER_6 }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_6 }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_6 }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_6 }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_6 }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_6 }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_6 }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_pn_MAY_6 }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_pn_PHI_6 }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_pn_ARG_6 }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_pn_MEX_6 }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_pn_KAZ_6 }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_pn_EST_6 }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_pn_LAT_6 }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_pn_LIT_6 }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_pn_AUS_6 }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_pn_BUL_6 }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_pn_SAF_6 }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_pn_ETH_6 }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_pn_EGY_6 }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_pn_ALG_6 }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_pn_MOR_6 }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_pn_TUN_6 }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_pn_NIG_6 }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_pn_CHI_6 }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_pn_USA_6 }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_pn_TAI_6 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_pct_6
+	text = { trigger = { check_variable = { vpxx_d_v_6 > 0 } check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_pctv_6 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = GetVPXXEmb
+	text = { trigger = { original_tag = ENG has_country_flag = vpx_on } localization_key = VPXX_emb_ENG }
+	text = { trigger = { original_tag = FRA has_country_flag = vpx_on } localization_key = VPXX_emb_FRA }
+	text = { trigger = { original_tag = GER has_country_flag = vpx_on } localization_key = VPXX_emb_GER }
+	text = { trigger = { original_tag = ITA has_country_flag = vpx_on } localization_key = VPXX_emb_ITA }
+	text = { trigger = { original_tag = POL has_country_flag = vpx_on } localization_key = VPXX_emb_POL }
+	text = { trigger = { original_tag = UKR has_country_flag = vpx_on } localization_key = VPXX_emb_UKR }
+	text = { trigger = { original_tag = BRA has_country_flag = vpx_on } localization_key = VPXX_emb_BRA }
+	text = { trigger = { original_tag = CAN has_country_flag = vpx_on } localization_key = VPXX_emb_CAN }
+	text = { trigger = { original_tag = AST has_country_flag = vpx_on } localization_key = VPXX_emb_AST }
+	text = { trigger = { original_tag = KOR has_country_flag = vpx_on } localization_key = VPXX_emb_KOR }
+	text = { trigger = { original_tag = JAP has_country_flag = vpx_on } localization_key = VPXX_emb_JAP }
+	text = { trigger = { original_tag = RAJ has_country_flag = vpx_on } localization_key = VPXX_emb_RAJ }
+	text = { trigger = { original_tag = TUR has_country_flag = vpx_on } localization_key = VPXX_emb_TUR }
+	text = { trigger = { original_tag = SPR has_country_flag = vpx_on } localization_key = VPXX_emb_SPR }
+	text = { trigger = { original_tag = POR has_country_flag = vpx_on } localization_key = VPXX_emb_POR }
+	text = { trigger = { original_tag = HOL has_country_flag = vpx_on } localization_key = VPXX_emb_HOL }
+	text = { trigger = { original_tag = BEL has_country_flag = vpx_on } localization_key = VPXX_emb_BEL }
+	text = { trigger = { original_tag = DEN has_country_flag = vpx_on } localization_key = VPXX_emb_DEN }
+	text = { trigger = { original_tag = NRY has_country_flag = vpx_on } localization_key = VPXX_emb_NRY }
+	text = { trigger = { original_tag = SWE has_country_flag = vpx_on } localization_key = VPXX_emb_SWE }
+	text = { trigger = { original_tag = FIN has_country_flag = vpx_on } localization_key = VPXX_emb_FIN }
+	text = { trigger = { original_tag = CZE has_country_flag = vpx_on } localization_key = VPXX_emb_CZE }
+	text = { trigger = { original_tag = SLO has_country_flag = vpx_on } localization_key = VPXX_emb_SLO }
+	text = { trigger = { original_tag = HUN has_country_flag = vpx_on } localization_key = VPXX_emb_HUN }
+	text = { trigger = { original_tag = SER has_country_flag = vpx_on } localization_key = VPXX_emb_SER }
+	text = { trigger = { original_tag = GRE has_country_flag = vpx_on } localization_key = VPXX_emb_GRE }
+	text = { trigger = { original_tag = GEO has_country_flag = vpx_on } localization_key = VPXX_emb_GEO }
+	text = { trigger = { original_tag = AZE has_country_flag = vpx_on } localization_key = VPXX_emb_AZE }
+	text = { trigger = { original_tag = PER has_country_flag = vpx_on } localization_key = VPXX_emb_PER }
+	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_emb_SYR }
+	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_emb_IRQ }
+	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_emb_PAK }
+	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_emb_BRM }
+	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_emb_SIA }
+	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_emb_IND }
+	text = { trigger = { original_tag = MAY has_country_flag = vpx_on } localization_key = VPXX_emb_MAY }
+	text = { trigger = { original_tag = PHI has_country_flag = vpx_on } localization_key = VPXX_emb_PHI }
+	text = { trigger = { original_tag = ARG has_country_flag = vpx_on } localization_key = VPXX_emb_ARG }
+	text = { trigger = { original_tag = MEX has_country_flag = vpx_on } localization_key = VPXX_emb_MEX }
+	text = { trigger = { original_tag = KAZ has_country_flag = vpx_on } localization_key = VPXX_emb_KAZ }
+	text = { trigger = { original_tag = EST has_country_flag = vpx_on } localization_key = VPXX_emb_EST }
+	text = { trigger = { original_tag = LAT has_country_flag = vpx_on } localization_key = VPXX_emb_LAT }
+	text = { trigger = { original_tag = LIT has_country_flag = vpx_on } localization_key = VPXX_emb_LIT }
+	text = { trigger = { original_tag = AUS has_country_flag = vpx_on } localization_key = VPXX_emb_AUS }
+	text = { trigger = { original_tag = BUL has_country_flag = vpx_on } localization_key = VPXX_emb_BUL }
+	text = { trigger = { original_tag = SAF has_country_flag = vpx_on } localization_key = VPXX_emb_SAF }
+	text = { trigger = { original_tag = ETH has_country_flag = vpx_on } localization_key = VPXX_emb_ETH }
+	text = { trigger = { original_tag = EGY has_country_flag = vpx_on } localization_key = VPXX_emb_EGY }
+	text = { trigger = { original_tag = ALG has_country_flag = vpx_on } localization_key = VPXX_emb_ALG }
+	text = { trigger = { original_tag = MOR has_country_flag = vpx_on } localization_key = VPXX_emb_MOR }
+	text = { trigger = { original_tag = TUN has_country_flag = vpx_on } localization_key = VPXX_emb_TUN }
+	text = { trigger = { original_tag = NIG has_country_flag = vpx_on } localization_key = VPXX_emb_NIG }
+	text = { trigger = { has_country_flag = VEL_CHI_on } localization_key = VPXX_emb_CHI }
+	text = { trigger = { has_country_flag = VEL_USA_on } localization_key = VPXX_emb_USA }
+	text = { trigger = { has_country_flag = VEL_TAI_on } localization_key = VPXX_emb_TAI }
+	text = { localization_key = VPXX_emb_ENG }
+}
+defined_text = {
+	name = vpxx_ltn_0
+	text = { trigger = { check_variable = { vpxx_l_sid^0 > 0 } } localization_key = VPXX_ltv_0 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_1
+	text = { trigger = { check_variable = { vpxx_l_sid^1 > 0 } } localization_key = VPXX_ltv_1 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_2
+	text = { trigger = { check_variable = { vpxx_l_sid^2 > 0 } } localization_key = VPXX_ltv_2 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_3
+	text = { trigger = { check_variable = { vpxx_l_sid^3 > 0 } } localization_key = VPXX_ltv_3 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_4
+	text = { trigger = { check_variable = { vpxx_l_sid^4 > 0 } } localization_key = VPXX_ltv_4 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_5
+	text = { trigger = { check_variable = { vpxx_l_sid^5 > 0 } } localization_key = VPXX_ltv_5 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_6
+	text = { trigger = { check_variable = { vpxx_l_sid^6 > 0 } } localization_key = VPXX_ltv_6 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_7
+	text = { trigger = { check_variable = { vpxx_l_sid^7 > 0 } } localization_key = VPXX_ltv_7 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_8
+	text = { trigger = { check_variable = { vpxx_l_sid^8 > 0 } } localization_key = VPXX_ltv_8 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_9
+	text = { trigger = { check_variable = { vpxx_l_sid^9 > 0 } } localization_key = VPXX_ltv_9 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_10
+	text = { trigger = { check_variable = { vpxx_l_sid^10 > 0 } } localization_key = VPXX_ltv_10 }
+	text = { localization_key = VPXX_blank }
+}
+defined_text = {
+	name = vpxx_ltn_11
+	text = { trigger = { check_variable = { vpxx_l_sid^11 > 0 } } localization_key = VPXX_ltv_11 }
+	text = { localization_key = VPXX_blank }
+}

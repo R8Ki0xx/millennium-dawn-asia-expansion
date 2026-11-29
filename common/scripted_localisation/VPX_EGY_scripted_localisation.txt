@@ -874,6 +874,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_flashr
+	text = { trigger = { check_variable = { vpx_flash_sid > 0 } } localization_key = VPX_EGY_flr_x }
 	text = { trigger = { check_variable = { vpx_flash = 1 } } localization_key = VPX_EGY_flr_1 }
 	text = { trigger = { check_variable = { vpx_flash = 2 } } localization_key = VPX_EGY_flr_2 }
 	text = { trigger = { check_variable = { vpx_flash = 3 } } localization_key = VPX_EGY_flr_3 }
@@ -932,6 +933,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_selname
+	text = { trigger = { check_variable = { vpx_sel_sid > 0 } } localization_key = VPX_EGY_rn_x }
 	text = { trigger = { check_variable = { vpx_sel = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sel = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sel = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -962,6 +964,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn1
+	text = { trigger = { check_variable = { vpx_sw_sid^0 > 0 } } localization_key = VPX_EGY_swx_0 }
 	text = { trigger = { check_variable = { vpx_sw_r^0 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^0 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^0 = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -992,6 +995,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn2
+	text = { trigger = { check_variable = { vpx_sw_sid^1 > 0 } } localization_key = VPX_EGY_swx_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^1 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^1 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^1 = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -1022,6 +1026,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn3
+	text = { trigger = { check_variable = { vpx_sw_sid^2 > 0 } } localization_key = VPX_EGY_swx_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^2 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^2 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^2 = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -1052,6 +1057,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn4
+	text = { trigger = { check_variable = { vpx_sw_sid^3 > 0 } } localization_key = VPX_EGY_swx_3 }
 	text = { trigger = { check_variable = { vpx_sw_r^3 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^3 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^3 = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -1082,6 +1088,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn5
+	text = { trigger = { check_variable = { vpx_sw_sid^4 > 0 } } localization_key = VPX_EGY_swx_4 }
 	text = { trigger = { check_variable = { vpx_sw_r^4 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^4 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^4 = 3 } } localization_key = VPX_EGY_rn_3 }
@@ -1112,6 +1119,7 @@ defined_text = {
 }
 defined_text = {
 	name = VPX_EGY_swn6
+	text = { trigger = { check_variable = { vpx_sw_sid^5 > 0 } } localization_key = VPX_EGY_swx_5 }
 	text = { trigger = { check_variable = { vpx_sw_r^5 = 1 } } localization_key = VPX_EGY_rn_1 }
 	text = { trigger = { check_variable = { vpx_sw_r^5 = 2 } } localization_key = VPX_EGY_rn_2 }
 	text = { trigger = { check_variable = { vpx_sw_r^5 = 3 } } localization_key = VPX_EGY_rn_3 }

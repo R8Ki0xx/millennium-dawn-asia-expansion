@@ -135,7 +135,36 @@ vpx_init_SWE = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_SWE = yes
 	vpx_setup = yes
+}
+
+# 瑞典：新核心领土机制的本土原值
+vpx_ext_data_SWE = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 21 }
+	set_variable = { vpx_S0 = 349 }
+	set_variable = { vpx_P0 = 349 }
+	set_variable = { vpx_D0 = 0 }
+	set_variable = { vpx_nst0 = 21 }
+	set_variable = { vpx_nbs = 8 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 3.295 } add_to_array = { vpx_rw0 = 1.841 } add_to_array = { vpx_rw0 = 3.652 } add_to_array = { vpx_rw0 = 1.559 } add_to_array = { vpx_rw0 = 4.921 } add_to_array = { vpx_rw0 = 1.325 } add_to_array = { vpx_rw0 = 3.589 } add_to_array = { vpx_rw0 = 1.134 }
+	add_to_array = { vpx_rw0 = 2.002 } add_to_array = { vpx_rw0 = 1.588 } add_to_array = { vpx_rw0 = 2.001 } add_to_array = { vpx_rw0 = 25.332 } add_to_array = { vpx_rw0 = 16.709 } add_to_array = { vpx_rw0 = 3.195 } add_to_array = { vpx_rw0 = 3.409 } add_to_array = { vpx_rw0 = 0.566 }
+	add_to_array = { vpx_rw0 = 1.941 } add_to_array = { vpx_rw0 = 15.137 } add_to_array = { vpx_rw0 = 2.673 } add_to_array = { vpx_rw0 = 0.996 } add_to_array = { vpx_rw0 = 3.133 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 33 } add_to_array = { vpx_bs = 34 } add_to_array = { vpx_bs = 35 } add_to_array = { vpx_bs = 36 } add_to_array = { vpx_bs = 439 } add_to_array = { vpx_bs = 442 } add_to_array = { vpx_bs = 550 } add_to_array = { vpx_bs = 881 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 21 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 21 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -144,6 +173,11 @@ vpx_enable_SWE = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_SWE = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_SWE = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_SWE = yes set_variable = { vpx_xsig = -1 } }
 }

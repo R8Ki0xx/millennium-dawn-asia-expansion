@@ -108,7 +108,35 @@ vpx_init_GEO = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_GEO = yes
 	vpx_setup = yes
+}
+
+# 格鲁吉亚：新核心领土机制的本土原值
+vpx_ext_data_GEO = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 11 }
+	set_variable = { vpx_S0 = 235 }
+	set_variable = { vpx_P0 = 150 }
+	set_variable = { vpx_D0 = 85 }
+	set_variable = { vpx_nst0 = 11 }
+	set_variable = { vpx_nbs = 4 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 17.944 } add_to_array = { vpx_rw0 = 12.234 } add_to_array = { vpx_rw0 = 1.924 } add_to_array = { vpx_rw0 = 4.098 } add_to_array = { vpx_rw0 = 3.816 } add_to_array = { vpx_rw0 = 13.599 } add_to_array = { vpx_rw0 = 6.594 } add_to_array = { vpx_rw0 = 5.856 }
+	add_to_array = { vpx_rw0 = 16.696 } add_to_array = { vpx_rw0 = 2.021 } add_to_array = { vpx_rw0 = 15.217 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 466 } add_to_array = { vpx_bs = 707 } add_to_array = { vpx_bs = 708 } add_to_array = { vpx_bs = 1033 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 11 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 11 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -117,6 +145,11 @@ vpx_enable_GEO = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_GEO = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_GEO = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_GEO = yes set_variable = { vpx_xsig = -1 } }
 }

@@ -40,6 +40,7 @@ scripted_gui = {
 			vb_chi_swb_4_click_enabled = { check_variable = { VEL_CHI_sw_4_r > 0 } }
 			vb_chi_swb_5_click_enabled = { check_variable = { VEL_CHI_sw_5_r > 0 } }
 			vb_chi_swb_6_click_enabled = { check_variable = { VEL_CHI_sw_6_r > 0 } }
+			vb_chi_xbtn_visible = { check_variable = { VEL_CHI_xn > 0 } check_variable = { VELP_tab = 0 } }
 			vb_chi_pa_s0_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^0 > 0 } }
 			vb_chi_pa_s1_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^1 > 0 } }
 			vb_chi_pa_s2_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^2 > 0 } }
@@ -964,6 +965,7 @@ scripted_gui = {
 			vb_chi_lb_30_click = { set_variable = { VEL_CHI_sel = 31 } VEL_CHI_refresh_sel = yes }
 			vb_chi_lb_31_click = { set_variable = { VEL_CHI_sel = 32 } VEL_CHI_refresh_sel = yes }
 			vb_chi_rally_click = { add_political_power = -25 VEL_CHI_rally = yes }
+			vb_chi_xbtn_click = { vpxx_open_window = yes }
 			vb_chi_issue_1_click = { set_temp_variable = { vel_issue = 1 } VEL_CHI_set_main_issue = yes }
 			vb_chi_issue_2_click = { set_temp_variable = { vel_issue = 2 } VEL_CHI_set_main_issue = yes }
 			vb_chi_issue_3_click = { set_temp_variable = { vel_issue = 3 } VEL_CHI_set_main_issue = yes }

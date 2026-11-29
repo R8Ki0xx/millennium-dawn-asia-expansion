@@ -33,6 +33,8 @@ vpx_setup = {
 	set_variable = { vpx_lsig = vpx_sig }
 	set_variable = { vpx_poll_due = global.num_days } add_to_variable = { vpx_poll_due = 30 }
 	set_country_flag = vpx_inited
+	set_variable = { vpx_xsig = -1 } set_variable = { vpx_uni = 0 } set_variable = { vpx_xn = 0 } set_variable = { vpx_E = 0 }
+	vpx_sync = yes
 	set_temp_variable = { vpx_noise = 0 }
 	vpx_compute = yes
 	vpx_store_poll = yes
@@ -43,22 +45,36 @@ vpx_setup = {
 	vpx_refresh_all = yes
 }
 
-# 占领扫描：地区里受本国控制的州不到一半 = 被占领，不计票；占领国取第一个不受本国控制的州的控制者
+# 参选扫描：地区里“本国控制且为本国核心”的州不到一半 = 不计票。
+# 原因记在 vpx_occ：别国控制占多数 → 占领国 id；否则（非核心领土）→ -2
 vpx_occ_scan = {
 	set_temp_variable = { vme = THIS.id }
-	for_loop_effect = { start = 0 end = vpx_R value = vr set_variable = { vpx_nf^vr = 0 } set_variable = { vpx_nt^vr = 0 } set_variable = { vpx_occ^vr = -1 } }
+	for_loop_effect = { start = 0 end = vpx_R value = vr set_variable = { vpx_nf^vr = 0 } set_variable = { vpx_nt^vr = 0 } set_variable = { vpx_nc^vr = 0 } set_variable = { vpx_occ^vr = -1 } }
 	for_loop_effect = { start = 0 end = vpx_nst value = vi
 		set_temp_variable = { vsid = vpx_st^vi }
 		set_temp_variable = { vrg = vpx_sr^vi }
-		var:vsid = { controller = { set_variable = { global.vpx_ct = THIS.id } } }
+		set_variable = { global.vpx_cc = 0 }
+		var:vsid = {
+			controller = { set_variable = { global.vpx_ct = THIS.id } }
+			if = { limit = { is_core_of = PREV } set_variable = { global.vpx_cc = 1 } }
+		}
 		add_to_variable = { vpx_nt^vrg = 1 }
-		if = { limit = { check_variable = { global.vpx_ct = vme } } add_to_variable = { vpx_nf^vrg = 1 } }
+		if = {
+			limit = { check_variable = { global.vpx_ct = vme } }
+			if = { limit = { check_variable = { global.vpx_cc = 1 } } add_to_variable = { vpx_nf^vrg = 1 } }
+			else = { add_to_variable = { vpx_nc^vrg = 1 } }
+		}
 		else_if = { limit = { check_variable = { vpx_occ^vrg < 0 } } set_variable = { vpx_occ^vrg = global.vpx_ct } }
 	}
 	for_loop_effect = { start = 0 end = vpx_R value = vr
 		set_variable = { vpx_occf^vr = 0 }
 		set_temp_variable = { vhalf = vpx_nt^vr } multiply_temp_variable = { vhalf = 0.5 }
-		if = { limit = { check_variable = { vpx_nf^vr < vhalf } } set_variable = { vpx_occf^vr = 1 } }
+		if = {
+			limit = { check_variable = { vpx_nf^vr < vhalf } }
+			set_variable = { vpx_occf^vr = 1 }
+			set_temp_variable = { ven = vpx_nt^vr } subtract_from_temp_variable = { ven = vpx_nf^vr } subtract_from_temp_variable = { ven = vpx_nc^vr }
+			if = { limit = { OR = { check_variable = { vpx_occ^vr < 0 } NOT = { check_variable = { vpx_nc^vr < ven } } } } set_variable = { vpx_occ^vr = -2 } }
+		}
 		else = { set_variable = { vpx_occ^vr = 0 } }
 	}
 }
@@ -198,6 +214,10 @@ vpx_compute = {
 	}
 	# 比例席位（门槛 vpx_thr%，BONUS 制给第一大党奖励席次）
 	set_temp_variable = { vpeff = vpx_P } multiply_temp_variable = { vpeff = vwsum } divide_temp_variable = { vpeff = 100 } round_temp_variable = vpeff
+	# 地区权重有舍入误差：没有不参选的地区时比例席位就是全部；任何时候都不能超过总数
+	set_temp_variable = { vexc = 0 }
+	for_loop_effect = { start = 0 end = vpx_R value = vr if = { limit = { check_variable = { vpx_occf^vr = 1 } } add_to_temp_variable = { vexc = 1 } } }
+	if = { limit = { OR = { check_variable = { vexc = 0 } check_variable = { vpeff > vpx_P } } } set_temp_variable = { vpeff = vpx_P } }
 	set_temp_variable = { vthr = vpx_thr }
 	set_temp_variable = { vesum = 0 } set_temp_variable = { vemax = -1 } set_temp_variable = { vebest = 0 }
 	for_each_loop = {
@@ -221,7 +241,7 @@ vpx_compute = {
 		array = vpx_a value = vm index = vj
 		if = {
 			limit = { NOT = { check_variable = { vpx_nat^vm < vthr } } check_variable = { vesum > 0.01 } }
-			set_temp_variable = { vq = vpx_nat^vm } divide_temp_variable = { vq = vesum } multiply_temp_variable = { vq = vpd }
+			set_temp_variable = { vq = vpx_nat^vm } multiply_temp_variable = { vq = vpd } divide_temp_variable = { vq = vesum }
 			add_to_variable = { vpx_f^vm = vq }
 		}
 	}
@@ -351,6 +371,7 @@ vpx_run_result = {
 # 开票核心：计票，各地区自东向西逐批揭晓
 vpx_run_result_core = {
 	set_temp_variable = { vwas = vpx_phase }
+	if = { limit = { NOT = { check_variable = { vwas = 2 } } } vpx_sync = yes }
 	set_temp_variable = { vpx_noise = 1 }
 	vpx_compute = yes
 	for_loop_effect = { start = 0 end = vpx_R value = vr
@@ -451,7 +472,7 @@ vpx_reveal_step = {
 						set_temp_variable = { vbar = vu } multiply_temp_variable = { vbar = 25 }
 						set_temp_variable = { vw1 = vbi } add_to_temp_variable = { vw1 = 1 }
 						if = { limit = { check_variable = { vc > 0.45 } check_variable = { vgap > vbar } check_variable = { vpx_cwin^vr = vw1 } } set_temp_variable = { vok = 1 } }
-						if = { limit = { check_variable = { vok = 1 } } set_variable = { vpx_called^vr = 1 } set_variable = { vpx_flash = vr } add_to_variable = { vpx_flash = 1 } set_variable = { vpx_flash_p = vw1 } set_variable = { vpx_flash_t = 2 } }
+						if = { limit = { check_variable = { vok = 1 } } set_variable = { vpx_called^vr = 1 } set_variable = { vpx_flash = vr } add_to_variable = { vpx_flash = 1 } set_variable = { vpx_flash_p = vw1 } set_variable = { vpx_flash_t = 2 } set_variable = { vpx_flash_sid = vpx_xsid^vr } }
 					}
 					# 地图帧：未确定用浅色（颜色族帧 + 10）
 					set_variable = { vpx_lfr^vr = vpx_fam^vbi } add_to_variable = { vpx_lfr^vr = 1 }
@@ -528,6 +549,7 @@ vpx_update_gov = {
 		force_update_dynamic_modifier = yes
 	}
 	vpx_dots = yes
+	set_variable = { vpx_perdot = vpx_S } divide_variable = { vpx_perdot = vpx_D }
 	set_variable = { vpx_rpfam = 8 } set_variable = { vpx_rpe = 1 }
 	if = { limit = { check_variable = { ruling_party > -0.5 } check_variable = { ruling_party < 24 } } set_temp_variable = { vrp = ruling_party } set_variable = { vpx_rpfam = vpx_fam^vrp } set_variable = { vpx_rpe = vrp } add_to_variable = { vpx_rpe = 2 } }
 	set_variable = { vpx_banner = vpx_rpfam } add_to_variable = { vpx_banner = 1 }
@@ -592,11 +614,11 @@ vpx_refresh_all = {
 	for_loop_effect = { start = 0 end = 6 value = vk
 		set_temp_variable = { vbm = 998 } set_temp_variable = { vbj = -1 }
 		for_loop_effect = { start = 0 end = vpx_R value = vr if = { limit = { check_variable = { vpx_mar2^vr < vbm } } set_temp_variable = { vbm = vpx_mar2^vr } set_temp_variable = { vbj = vr } } }
-		set_variable = { vpx_sw_r^vk = 0 } set_variable = { vpx_sw_m^vk = 0 } set_variable = { vpx_sw_l^vk = 1 }
+		set_variable = { vpx_sw_r^vk = 0 } set_variable = { vpx_sw_m^vk = 0 } set_variable = { vpx_sw_l^vk = 1 } set_variable = { vpx_sw_sid^vk = 0 }
 		if = {
 			limit = { check_variable = { vbj > -0.5 } }
 			set_variable = { vpx_sw_r^vk = vbj } add_to_variable = { vpx_sw_r^vk = 1 }
-			set_variable = { vpx_sw_m^vk = vbm } set_variable = { vpx_sw_l^vk = vpx_lead^vbj }
+			set_variable = { vpx_sw_m^vk = vbm } set_variable = { vpx_sw_l^vk = vpx_lead^vbj } set_variable = { vpx_sw_sid^vk = vpx_xsid^vbj }
 			set_variable = { vpx_mar2^vbj = 1000 }
 		}
 	}
@@ -781,6 +803,11 @@ vpx_progress = {
 vpx_daily = {
 	if = { limit = { has_country_flag = vpx_waiting NOT = { has_country_flag = elections_in_progress } } clr_country_flag = vpx_waiting }
 	if = {
+		limit = { NOT = { check_variable = { vpx_phase = 2 } } }
+		vpx_sync = yes
+		if = { limit = { check_variable = { vsync = 1 } } vpx_run_poll = yes }
+	}
+	if = {
 		limit = { has_country_flag = elections_in_progress NOT = { has_country_flag = vpx_campaign } NOT = { has_country_flag = vpx_waiting } }
 		set_country_flag = vpx_campaign
 		clr_country_flag = vpx_pending
@@ -857,7 +884,258 @@ vpx_shutdown = {
 	clr_country_flag = vpx_campaign
 	clr_country_flag = vpx_pending
 	clr_country_flag = vpx_waiting
+	clr_country_flag = vpxx_open
 	if = { limit = { has_dynamic_modifier = { modifier = vpx_parliament_modifier } } remove_dynamic_modifier = { modifier = vpx_parliament_modifier } }
+}
+
+# ---------------- 新核心领土：本国“拥有且为核心”、又不在本土地图里的州，各自成为一个选区 ----------------
+# vpx_bs：本土地图里的州；vpx_pkt：合并地图（韩国：朝鲜半岛）的州。vpx_R0 / S0 / P0 / nst0 是本土原值。
+# 席位：本土席位不变，扩展地区按人口比例另加席位（叙利亚人民议会固定 250 席，不加）。开票中途不重建。
+# 输出 temp vsync（1 = 地区表重建过）
+vpx_sync = {
+	set_temp_variable = { vsync = 0 }
+	# 合并地图：触发州全部拥有且为核心
+	set_temp_variable = { vuni = 0 }
+	if = {
+		limit = { check_variable = { vpx_pkR > 0 } }
+		set_temp_variable = { vuni = 1 }
+		for_loop_effect = { start = 0 end = vpx_pkn value = vk
+			set_temp_variable = { vsid = vpx_pkt^vk }
+			set_variable = { global.vpx_cc = 0 }
+			var:vsid = { if = { limit = { is_owned_by = PREV is_core_of = PREV } set_variable = { global.vpx_cc = 1 } } }
+			if = { limit = { check_variable = { global.vpx_cc = 0 } } set_temp_variable = { vuni = 0 } }
+		}
+	}
+	clear_temp_array = vxs
+	set_temp_variable = { vxn = 0 }
+	set_temp_variable = { vsig = vuni } multiply_temp_variable = { vsig = 1000000 }
+	# 按州编号逐个扫（1~1250，单个循环最多 1000 次所以分两层）。
+	# 不能用游戏数组 owned_states：里面存的是“州引用”，当数组下标或记下来显示都会失效（实测出过错）
+	for_loop_effect = { start = 0 end = 2 value = vhi
+		for_loop_effect = { start = 1 end = 626 value = vlo
+			set_temp_variable = { vsid = vhi } multiply_temp_variable = { vsid = 625 } add_to_temp_variable = { vsid = vlo }
+			set_variable = { global.vpx_cc = 0 }
+			var:vsid = { if = { limit = { is_owned_by = PREV is_core_of = PREV } set_variable = { global.vpx_cc = 1 } } }
+			if = {
+				limit = { check_variable = { global.vpx_cc = 1 } }
+				# 不算扩展：本土地图里的州；韩国统一后还有合并地图里的州
+				if = {
+					limit = { check_variable = { vxn < 150 } NOT = { is_in_array = { vpx_bs = vsid } } OR = { check_variable = { vuni = 0 } NOT = { is_in_array = { vpx_pkt = vsid } } } }
+					add_to_temp_array = { vxs = vsid }
+					add_to_temp_variable = { vxn = 1 }
+					add_to_temp_variable = { vsig = vsid }
+					add_to_temp_variable = { vsig = 2000 }
+				}
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { check_variable = { vpx_xsig = vsig } } }
+		set_variable = { vpx_xsig = vsig }
+		set_variable = { vpx_uni = vuni }
+		set_variable = { vpx_xn = vxn }
+		vpx_rebuild = yes
+		set_temp_variable = { vsync = 1 }
+	}
+}
+
+# 输入：temp vxs（扩展州）、vxn、vuni
+vpx_rebuild = {
+	# ---- 先截回本土
+	set_variable = { vpx_nst = vpx_nst0 }
+	resize_array = { array = vpx_st size = vpx_nst0 }
+	resize_array = { array = vpx_sr size = vpx_nst0 }
+	set_temp_variable = { vn24 = vpx_R0 } multiply_temp_variable = { vn24 = 24 }
+	resize_array = { array = vpx_res size = vn24 }
+	resize_array = { array = vpx_lres size = vn24 }
+	resize_array = { array = vpx_cres size = vn24 }
+	resize_array = { array = vpx_lean size = vn24 }
+	resize_array = { array = vpx_rw size = vpx_R0 }
+	resize_array = { array = vpx_rs size = vpx_R0 }
+	resize_array = { array = vpx_rd size = vpx_R0 }
+	resize_array = { array = vpx_ord size = vpx_R0 }
+	resize_array = { array = vpx_xsid size = vpx_R0 }
+	resize_array = { array = vpx_win size = vpx_R0 }
+	resize_array = { array = vpx_best size = vpx_R0 }
+	resize_array = { array = vpx_camp size = vpx_R0 }
+	resize_array = { array = vpx_occf size = vpx_R0 }
+	resize_array = { array = vpx_occ size = vpx_R0 }
+	resize_array = { array = vpx_nf size = vpx_R0 }
+	resize_array = { array = vpx_nt size = vpx_R0 }
+	resize_array = { array = vpx_nc size = vpx_R0 }
+	resize_array = { array = vpx_lwin size = vpx_R0 }
+	resize_array = { array = vpx_cwin size = vpx_R0 }
+	resize_array = { array = vpx_rev size = vpx_R0 }
+	resize_array = { array = vpx_frame size = vpx_R0 }
+	resize_array = { array = vpx_selfr size = vpx_R0 }
+	resize_array = { array = vpx_mar size = vpx_R0 }
+	resize_array = { array = vpx_lead size = vpx_R0 }
+	resize_array = { array = vpx_mar2 size = vpx_R0 }
+	# ---- 本土人口（单位：百万）
+	set_temp_variable = { vB = 0 }
+	for_loop_effect = { start = 0 end = vpx_nbs value = vi
+		set_temp_variable = { vsid = vpx_bs^vi }
+		var:vsid = { set_variable = { global.vpx_pp = state_population_k } }
+		set_temp_variable = { vp = global.vpx_pp } divide_temp_variable = { vp = 1000 }
+		add_to_temp_variable = { vB = vp }
+	}
+	# ---- 扩展单元：合并地图的地区在前，随后是各扩展州
+	clear_temp_array = vup
+	set_temp_variable = { vX = 0 }
+	set_temp_variable = { vnu = 0 }
+	if = {
+		limit = { check_variable = { vuni = 1 } }
+		set_temp_variable = { vPK = 0 }
+		for_loop_effect = { start = 0 end = vpx_pkn value = vk
+			set_temp_variable = { vsid = vpx_pkt^vk }
+			var:vsid = { set_variable = { global.vpx_pp = state_population_k } }
+			set_temp_variable = { vp = global.vpx_pp } divide_temp_variable = { vp = 1000 }
+			add_to_temp_variable = { vPK = vp }
+		}
+		for_loop_effect = { start = 0 end = vpx_pkR value = vk
+			set_temp_variable = { vp = vPK } multiply_temp_variable = { vp = vpx_pkshare^vk }
+			add_to_temp_array = { vup = vp }
+			add_to_temp_variable = { vX = vp }
+			add_to_temp_variable = { vnu = 1 }
+			add_to_array = { vpx_xsid = 0 }
+			set_temp_variable = { vbase = vk } multiply_temp_variable = { vbase = 24 }
+			for_loop_effect = { start = 0 end = 24 value = vm set_temp_variable = { vix = vbase } add_to_temp_variable = { vix = vm } add_to_array = { vpx_lean = vpx_pklean^vix } }
+		}
+		for_loop_effect = { start = 0 end = vpx_pknp value = vj
+			set_temp_variable = { vr = vpx_pksr^vj } add_to_temp_variable = { vr = vpx_R0 }
+			add_to_array = { vpx_st = vpx_pkst^vj }
+			add_to_array = { vpx_sr = vr }
+			add_to_variable = { vpx_nst = 1 }
+		}
+	}
+	for_loop_effect = { start = 0 end = vxn value = vk
+		set_temp_variable = { vsid = vxs^vk }
+		var:vsid = { set_variable = { global.vpx_pp = state_population_k } }
+		set_temp_variable = { vp = global.vpx_pp } divide_temp_variable = { vp = 1000 }
+		add_to_temp_array = { vup = vp }
+		add_to_temp_variable = { vX = vp }
+		set_temp_variable = { vr = vpx_R0 } add_to_temp_variable = { vr = vnu }
+		add_to_temp_variable = { vnu = 1 }
+		add_to_array = { vpx_xsid = vsid }
+		add_to_array = { vpx_st = vsid }
+		add_to_array = { vpx_sr = vr }
+		add_to_variable = { vpx_nst = 1 }
+		for_loop_effect = { start = 0 end = 24 value = vm
+			# 固定的小幅地区差异（同一个州每次一样），纯地区性政党在外地按 elsewhere 打折
+			set_temp_variable = { vj = vm } add_to_temp_variable = { vj = 7 } multiply_temp_variable = { vj = vsid }
+			modulo_temp_variable = { var = vj value = 101 }
+			divide_temp_variable = { vj = 101 } multiply_temp_variable = { vj = 0.14 } add_to_temp_variable = { vj = 0.93 }
+			multiply_temp_variable = { vj = vpx_xelse^vm }
+			add_to_array = { vpx_lean = vj }
+		}
+	}
+	set_variable = { vpx_R = vpx_R0 } add_to_variable = { vpx_R = vnu }
+	# ---- 席位：E = 本土总席位 × 扩展人口 / 本土人口
+	set_temp_variable = { vE = 0 }
+	if = {
+		limit = { check_variable = { vX > 0 } check_variable = { vB > 0.01 } NOT = { has_country_flag = vpx_bound_syr } }
+		set_temp_variable = { vE = vX } multiply_temp_variable = { vE = vpx_S0 } divide_temp_variable = { vE = vB }
+		if = { limit = { check_variable = { vE > 1500 } } set_temp_variable = { vE = 1500 } }
+		round_temp_variable = vE
+	}
+	set_variable = { vpx_E = vE }
+	clear_temp_array = vseat
+	clear_temp_array = vrem
+	set_temp_variable = { vgiven = 0 }
+	for_loop_effect = { start = 0 end = vnu value = vk
+		set_temp_variable = { vq = 0 }
+		if = { limit = { check_variable = { vX > 0 } } set_temp_variable = { vq = vup^vk } multiply_temp_variable = { vq = vE } divide_temp_variable = { vq = vX } }
+		set_temp_variable = { vfl = vq } round_temp_variable = vfl
+		if = { limit = { check_variable = { vfl > vq } } subtract_from_temp_variable = { vfl = 1 } }
+		if = { limit = { check_variable = { vfl < 0 } } set_temp_variable = { vfl = 0 } }
+		add_to_temp_array = { vseat = vfl }
+		subtract_from_temp_variable = { vq = vfl }
+		add_to_temp_array = { vrem = vq }
+		add_to_temp_variable = { vgiven = vfl }
+	}
+	set_temp_variable = { vleft = vE } subtract_from_temp_variable = { vleft = vgiven }
+	for_loop_effect = { start = 0 end = vleft value = vl
+		set_temp_variable = { vbk = -1 } set_temp_variable = { vbj = -1 }
+		for_loop_effect = { start = 0 end = vnu value = vk if = { limit = { check_variable = { vrem^vk > vbk } } set_temp_variable = { vbk = vrem^vk } set_temp_variable = { vbj = vk } } }
+		if = { limit = { check_variable = { vbj > -0.5 } } add_to_temp_variable = { vseat^vbj = 1 } set_temp_variable = { vrem^vbj = -0.5 } }
+	}
+	# ---- 单一选区份额沿用本土比例
+	set_temp_variable = { vds = 0 }
+	set_temp_variable = { vdt = vpx_D0 } add_to_temp_variable = { vdt = vpx_P0 }
+	if = { limit = { check_variable = { vdt > 0 } } set_temp_variable = { vds = vpx_D0 } divide_temp_variable = { vds = vdt } }
+	set_temp_variable = { vrs_sum = 0 }
+	set_temp_variable = { vtotpop = vB } add_to_temp_variable = { vtotpop = vX }
+	if = { limit = { check_variable = { vtotpop < 0.001 } } set_temp_variable = { vtotpop = 0.001 } }
+	set_temp_variable = { vf = vB } divide_temp_variable = { vf = vtotpop }
+	for_loop_effect = { start = 0 end = vpx_R0 value = vr
+		set_variable = { vpx_rw^vr = vpx_rw0^vr } multiply_variable = { vpx_rw^vr = vf }
+	}
+	for_loop_effect = { start = 0 end = vnu value = vk
+		set_temp_variable = { vq = vup^vk } multiply_temp_variable = { vq = 100 } divide_temp_variable = { vq = vtotpop }
+		add_to_array = { vpx_rw = vq }
+		set_temp_variable = { vq = vseat^vk } multiply_temp_variable = { vq = vds } round_temp_variable = vq
+		if = { limit = { check_variable = { vq > vseat^vk } } set_temp_variable = { vq = vseat^vk } }
+		add_to_array = { vpx_rs = vq }
+		add_to_temp_variable = { vrs_sum = vq }
+		add_to_array = { vpx_rd = vseat^vk }
+		set_temp_variable = { vr = vpx_R0 } add_to_temp_variable = { vr = vk }
+		add_to_array = { vpx_ord = vr }
+	}
+	set_variable = { vpx_S = vpx_S0 } add_to_variable = { vpx_S = vE }
+	set_variable = { vpx_P = vpx_P0 } add_to_variable = { vpx_P = vE } subtract_from_variable = { vpx_P = vrs_sum }
+	# ---- 各地区工作数组补到新长度
+	set_temp_variable = { vn24 = vpx_R } multiply_temp_variable = { vn24 = 24 }
+	resize_array = { array = vpx_res value = 0 size = vn24 }
+	resize_array = { array = vpx_lres value = 0 size = vn24 }
+	resize_array = { array = vpx_cres value = 0 size = vn24 }
+	resize_array = { array = vpx_win value = 0 size = vpx_R }
+	resize_array = { array = vpx_best value = 0 size = vpx_R }
+	resize_array = { array = vpx_camp value = 0 size = vpx_R }
+	resize_array = { array = vpx_occf value = 0 size = vpx_R }
+	resize_array = { array = vpx_occ value = 0 size = vpx_R }
+	resize_array = { array = vpx_nf value = 0 size = vpx_R }
+	resize_array = { array = vpx_nt value = 0 size = vpx_R }
+	resize_array = { array = vpx_nc value = 0 size = vpx_R }
+	resize_array = { array = vpx_lwin value = 0 size = vpx_R }
+	resize_array = { array = vpx_cwin value = 0 size = vpx_R }
+	resize_array = { array = vpx_rev value = 0 size = vpx_R }
+	resize_array = { array = vpx_frame value = 1 size = vpx_R }
+	resize_array = { array = vpx_selfr value = 1 size = vpx_R }
+	resize_array = { array = vpx_mar value = 999 size = vpx_R }
+	resize_array = { array = vpx_lead value = 1 size = vpx_R }
+	resize_array = { array = vpx_mar2 value = 999 size = vpx_R }
+	if = { limit = { check_variable = { vpx_sel > vpx_R } } set_variable = { vpx_sel = 0 } }
+	# ---- 现任议会：席位变少时按党比例缩减，变多时新席位空缺到下次大选
+	set_temp_variable = { vsum = 0 }
+	for_loop_effect = { start = 0 end = 24 value = vm add_to_temp_variable = { vsum = vpx_mseat^vm } }
+	set_temp_variable = { vroom = vpx_S } subtract_from_temp_variable = { vroom = vpx_mres }
+	if = {
+		limit = { check_variable = { vsum > vroom } check_variable = { vsum > 0 } }
+		for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_f^vm = vpx_mseat^vm } multiply_variable = { vpx_f^vm = vroom } divide_variable = { vpx_f^vm = vsum } }
+		set_temp_variable = { vlr_n = 24 } set_temp_variable = { vlr_t = vroom }
+		vpx_lr = yes
+		for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_mseat^vm = vpx_o^vm } }
+		set_temp_variable = { vsum = vroom }
+	}
+	set_variable = { vpx_mvac = vroom } subtract_from_variable = { vpx_mvac = vsum }
+	if = { limit = { check_variable = { vpx_mvac < 0 } } set_variable = { vpx_mvac = 0 } }
+	# 上一次开票结果同样按新的总席位收缩，“开票结果”页才不会超出
+	if = {
+		limit = { check_variable = { vpx_ncount > 0 } }
+		set_temp_variable = { vsum = 0 }
+		for_loop_effect = { start = 0 end = 24 value = vm add_to_temp_variable = { vsum = vpx_cseat^vm } }
+		set_temp_variable = { vroom = vpx_S } subtract_from_temp_variable = { vroom = vpx_cres_n }
+		if = {
+			limit = { check_variable = { vsum > vroom } check_variable = { vsum > 0 } }
+			for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_f^vm = vpx_cseat^vm } multiply_variable = { vpx_f^vm = vroom } divide_variable = { vpx_f^vm = vsum } }
+			set_temp_variable = { vlr_n = 24 } set_temp_variable = { vlr_t = vroom }
+			vpx_lr = yes
+			for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_cseat^vm = vpx_o^vm } }
+			set_temp_variable = { vsum = vroom }
+		}
+		set_variable = { vpx_cvac = vroom } subtract_from_variable = { vpx_cvac = vsum }
+		if = { limit = { check_variable = { vpx_cvac < 0 } } set_variable = { vpx_cvac = 0 } }
+	}
 }
 
 # ---------------- 叙利亚：地图里的议会 = 决议面板的人民议会 ----------------
@@ -956,12 +1234,14 @@ SYR_vpx_push_c = {
 vpx_refresh_sel = {
 	set_variable = { vpx_s_occf = 0 } set_variable = { vpx_s_occ = 0 } set_variable = { vpx_s_seats = 0 } set_variable = { vpx_s_camp = 0 }
 	set_variable = { vpx_s_has = 0 }
+	set_variable = { vpx_sel_sid = 0 }
 	for_loop_effect = { start = 0 end = vpx_R value = vr set_variable = { vpx_selfr^vr = 1 } }
 	for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_key^vm = 0 } }
 	if = {
 		limit = { check_variable = { vpx_sel > 0 } }
 		set_temp_variable = { vsr = vpx_sel } subtract_from_temp_variable = { vsr = 1 }
 		set_variable = { vpx_selfr^vsr = 2 }
+		set_variable = { vpx_sel_sid = vpx_xsid^vsr }
 		set_variable = { vpx_s_occf = vpx_occf^vsr } set_variable = { vpx_s_occ = vpx_occ^vsr }
 		set_variable = { vpx_s_seats = vpx_rd^vsr } set_variable = { vpx_s_camp = vpx_camp^vsr }
 		if = { limit = { check_variable = { vpx_s_occf = 1 } } set_variable = { vpx_s_seats = 0 } }
@@ -1050,6 +1330,7 @@ vpx_refresh_sel = {
 	else = {
 		set_variable = { vpx_s_s_6 = 0 } set_variable = { vpx_s_v_6 = 0 } set_variable = { vpx_s_b_6 = 0 } set_variable = { vpx_s_e_6 = 1 }
 	}
+	if = { limit = { has_country_flag = vpxx_open } vpxx_fill = yes }
 }
 
 # 排名：输入数组 vpx_ks（席位）vpx_kv（得票%）vpx_ku（上院席位）；输出 vpx_k_*_1..4

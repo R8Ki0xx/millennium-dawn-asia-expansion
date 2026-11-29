@@ -341,6 +341,7 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_lm_0
+	text = { trigger = { check_variable = { vpx_occf^0 = 1 } check_variable = { vpx_occ^0 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^0 = 1 } } localization_key = VPX_lmo_0 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^0 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^0 = 1 } } localization_key = VPX_lmw_0 }
@@ -350,11 +351,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_0
+	text = { trigger = { check_variable = { vpx_occf^0 = 1 } check_variable = { vpx_occ^0 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^0 = 1 } } localization_key = VPX_ttov_0 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_1
+	text = { trigger = { check_variable = { vpx_occf^1 = 1 } check_variable = { vpx_occ^1 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^1 = 1 } } localization_key = VPX_lmo_1 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^1 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^1 = 1 } } localization_key = VPX_lmw_1 }
@@ -364,11 +367,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_1
+	text = { trigger = { check_variable = { vpx_occf^1 = 1 } check_variable = { vpx_occ^1 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^1 = 1 } } localization_key = VPX_ttov_1 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_2
+	text = { trigger = { check_variable = { vpx_occf^2 = 1 } check_variable = { vpx_occ^2 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^2 = 1 } } localization_key = VPX_lmo_2 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^2 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^2 = 1 } } localization_key = VPX_lmw_2 }
@@ -378,11 +383,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_2
+	text = { trigger = { check_variable = { vpx_occf^2 = 1 } check_variable = { vpx_occ^2 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^2 = 1 } } localization_key = VPX_ttov_2 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_3
+	text = { trigger = { check_variable = { vpx_occf^3 = 1 } check_variable = { vpx_occ^3 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^3 = 1 } } localization_key = VPX_lmo_3 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^3 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^3 = 1 } } localization_key = VPX_lmw_3 }
@@ -392,11 +399,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_3
+	text = { trigger = { check_variable = { vpx_occf^3 = 1 } check_variable = { vpx_occ^3 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^3 = 1 } } localization_key = VPX_ttov_3 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_4
+	text = { trigger = { check_variable = { vpx_occf^4 = 1 } check_variable = { vpx_occ^4 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^4 = 1 } } localization_key = VPX_lmo_4 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^4 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^4 = 1 } } localization_key = VPX_lmw_4 }
@@ -406,11 +415,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_4
+	text = { trigger = { check_variable = { vpx_occf^4 = 1 } check_variable = { vpx_occ^4 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^4 = 1 } } localization_key = VPX_ttov_4 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_5
+	text = { trigger = { check_variable = { vpx_occf^5 = 1 } check_variable = { vpx_occ^5 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^5 = 1 } } localization_key = VPX_lmo_5 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^5 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^5 = 1 } } localization_key = VPX_lmw_5 }
@@ -420,11 +431,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_5
+	text = { trigger = { check_variable = { vpx_occf^5 = 1 } check_variable = { vpx_occ^5 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^5 = 1 } } localization_key = VPX_ttov_5 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_6
+	text = { trigger = { check_variable = { vpx_occf^6 = 1 } check_variable = { vpx_occ^6 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^6 = 1 } } localization_key = VPX_lmo_6 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^6 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^6 = 1 } } localization_key = VPX_lmw_6 }
@@ -434,11 +447,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_6
+	text = { trigger = { check_variable = { vpx_occf^6 = 1 } check_variable = { vpx_occ^6 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^6 = 1 } } localization_key = VPX_ttov_6 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_7
+	text = { trigger = { check_variable = { vpx_occf^7 = 1 } check_variable = { vpx_occ^7 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^7 = 1 } } localization_key = VPX_lmo_7 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^7 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^7 = 1 } } localization_key = VPX_lmw_7 }
@@ -448,11 +463,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_7
+	text = { trigger = { check_variable = { vpx_occf^7 = 1 } check_variable = { vpx_occ^7 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^7 = 1 } } localization_key = VPX_ttov_7 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_8
+	text = { trigger = { check_variable = { vpx_occf^8 = 1 } check_variable = { vpx_occ^8 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^8 = 1 } } localization_key = VPX_lmo_8 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^8 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^8 = 1 } } localization_key = VPX_lmw_8 }
@@ -462,11 +479,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_8
+	text = { trigger = { check_variable = { vpx_occf^8 = 1 } check_variable = { vpx_occ^8 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^8 = 1 } } localization_key = VPX_ttov_8 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_9
+	text = { trigger = { check_variable = { vpx_occf^9 = 1 } check_variable = { vpx_occ^9 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^9 = 1 } } localization_key = VPX_lmo_9 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^9 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^9 = 1 } } localization_key = VPX_lmw_9 }
@@ -476,11 +495,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_9
+	text = { trigger = { check_variable = { vpx_occf^9 = 1 } check_variable = { vpx_occ^9 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^9 = 1 } } localization_key = VPX_ttov_9 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_10
+	text = { trigger = { check_variable = { vpx_occf^10 = 1 } check_variable = { vpx_occ^10 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^10 = 1 } } localization_key = VPX_lmo_10 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^10 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^10 = 1 } } localization_key = VPX_lmw_10 }
@@ -490,11 +511,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_10
+	text = { trigger = { check_variable = { vpx_occf^10 = 1 } check_variable = { vpx_occ^10 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^10 = 1 } } localization_key = VPX_ttov_10 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_11
+	text = { trigger = { check_variable = { vpx_occf^11 = 1 } check_variable = { vpx_occ^11 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^11 = 1 } } localization_key = VPX_lmo_11 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^11 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^11 = 1 } } localization_key = VPX_lmw_11 }
@@ -504,11 +527,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_11
+	text = { trigger = { check_variable = { vpx_occf^11 = 1 } check_variable = { vpx_occ^11 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^11 = 1 } } localization_key = VPX_ttov_11 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_12
+	text = { trigger = { check_variable = { vpx_occf^12 = 1 } check_variable = { vpx_occ^12 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^12 = 1 } } localization_key = VPX_lmo_12 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^12 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^12 = 1 } } localization_key = VPX_lmw_12 }
@@ -518,11 +543,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_12
+	text = { trigger = { check_variable = { vpx_occf^12 = 1 } check_variable = { vpx_occ^12 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^12 = 1 } } localization_key = VPX_ttov_12 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_13
+	text = { trigger = { check_variable = { vpx_occf^13 = 1 } check_variable = { vpx_occ^13 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^13 = 1 } } localization_key = VPX_lmo_13 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^13 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^13 = 1 } } localization_key = VPX_lmw_13 }
@@ -532,11 +559,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_13
+	text = { trigger = { check_variable = { vpx_occf^13 = 1 } check_variable = { vpx_occ^13 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^13 = 1 } } localization_key = VPX_ttov_13 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_14
+	text = { trigger = { check_variable = { vpx_occf^14 = 1 } check_variable = { vpx_occ^14 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^14 = 1 } } localization_key = VPX_lmo_14 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^14 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^14 = 1 } } localization_key = VPX_lmw_14 }
@@ -546,11 +575,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_14
+	text = { trigger = { check_variable = { vpx_occf^14 = 1 } check_variable = { vpx_occ^14 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^14 = 1 } } localization_key = VPX_ttov_14 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_15
+	text = { trigger = { check_variable = { vpx_occf^15 = 1 } check_variable = { vpx_occ^15 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^15 = 1 } } localization_key = VPX_lmo_15 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^15 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^15 = 1 } } localization_key = VPX_lmw_15 }
@@ -560,11 +591,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_15
+	text = { trigger = { check_variable = { vpx_occf^15 = 1 } check_variable = { vpx_occ^15 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^15 = 1 } } localization_key = VPX_ttov_15 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_16
+	text = { trigger = { check_variable = { vpx_occf^16 = 1 } check_variable = { vpx_occ^16 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^16 = 1 } } localization_key = VPX_lmo_16 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^16 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^16 = 1 } } localization_key = VPX_lmw_16 }
@@ -574,11 +607,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_16
+	text = { trigger = { check_variable = { vpx_occf^16 = 1 } check_variable = { vpx_occ^16 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^16 = 1 } } localization_key = VPX_ttov_16 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_17
+	text = { trigger = { check_variable = { vpx_occf^17 = 1 } check_variable = { vpx_occ^17 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^17 = 1 } } localization_key = VPX_lmo_17 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^17 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^17 = 1 } } localization_key = VPX_lmw_17 }
@@ -588,11 +623,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_17
+	text = { trigger = { check_variable = { vpx_occf^17 = 1 } check_variable = { vpx_occ^17 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^17 = 1 } } localization_key = VPX_ttov_17 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_18
+	text = { trigger = { check_variable = { vpx_occf^18 = 1 } check_variable = { vpx_occ^18 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^18 = 1 } } localization_key = VPX_lmo_18 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^18 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^18 = 1 } } localization_key = VPX_lmw_18 }
@@ -602,11 +639,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_18
+	text = { trigger = { check_variable = { vpx_occf^18 = 1 } check_variable = { vpx_occ^18 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^18 = 1 } } localization_key = VPX_ttov_18 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_19
+	text = { trigger = { check_variable = { vpx_occf^19 = 1 } check_variable = { vpx_occ^19 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^19 = 1 } } localization_key = VPX_lmo_19 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^19 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^19 = 1 } } localization_key = VPX_lmw_19 }
@@ -616,11 +655,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_19
+	text = { trigger = { check_variable = { vpx_occf^19 = 1 } check_variable = { vpx_occ^19 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^19 = 1 } } localization_key = VPX_ttov_19 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_20
+	text = { trigger = { check_variable = { vpx_occf^20 = 1 } check_variable = { vpx_occ^20 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^20 = 1 } } localization_key = VPX_lmo_20 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^20 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^20 = 1 } } localization_key = VPX_lmw_20 }
@@ -630,11 +671,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_20
+	text = { trigger = { check_variable = { vpx_occf^20 = 1 } check_variable = { vpx_occ^20 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^20 = 1 } } localization_key = VPX_ttov_20 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_21
+	text = { trigger = { check_variable = { vpx_occf^21 = 1 } check_variable = { vpx_occ^21 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^21 = 1 } } localization_key = VPX_lmo_21 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^21 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^21 = 1 } } localization_key = VPX_lmw_21 }
@@ -644,11 +687,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_21
+	text = { trigger = { check_variable = { vpx_occf^21 = 1 } check_variable = { vpx_occ^21 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^21 = 1 } } localization_key = VPX_ttov_21 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_22
+	text = { trigger = { check_variable = { vpx_occf^22 = 1 } check_variable = { vpx_occ^22 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^22 = 1 } } localization_key = VPX_lmo_22 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^22 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^22 = 1 } } localization_key = VPX_lmw_22 }
@@ -658,11 +703,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_22
+	text = { trigger = { check_variable = { vpx_occf^22 = 1 } check_variable = { vpx_occ^22 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^22 = 1 } } localization_key = VPX_ttov_22 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_23
+	text = { trigger = { check_variable = { vpx_occf^23 = 1 } check_variable = { vpx_occ^23 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^23 = 1 } } localization_key = VPX_lmo_23 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^23 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^23 = 1 } } localization_key = VPX_lmw_23 }
@@ -672,11 +719,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_23
+	text = { trigger = { check_variable = { vpx_occf^23 = 1 } check_variable = { vpx_occ^23 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^23 = 1 } } localization_key = VPX_ttov_23 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_24
+	text = { trigger = { check_variable = { vpx_occf^24 = 1 } check_variable = { vpx_occ^24 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^24 = 1 } } localization_key = VPX_lmo_24 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^24 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^24 = 1 } } localization_key = VPX_lmw_24 }
@@ -686,11 +735,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_24
+	text = { trigger = { check_variable = { vpx_occf^24 = 1 } check_variable = { vpx_occ^24 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^24 = 1 } } localization_key = VPX_ttov_24 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_25
+	text = { trigger = { check_variable = { vpx_occf^25 = 1 } check_variable = { vpx_occ^25 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^25 = 1 } } localization_key = VPX_lmo_25 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^25 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^25 = 1 } } localization_key = VPX_lmw_25 }
@@ -700,11 +751,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_25
+	text = { trigger = { check_variable = { vpx_occf^25 = 1 } check_variable = { vpx_occ^25 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^25 = 1 } } localization_key = VPX_ttov_25 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_26
+	text = { trigger = { check_variable = { vpx_occf^26 = 1 } check_variable = { vpx_occ^26 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^26 = 1 } } localization_key = VPX_lmo_26 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^26 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^26 = 1 } } localization_key = VPX_lmw_26 }
@@ -714,11 +767,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_26
+	text = { trigger = { check_variable = { vpx_occf^26 = 1 } check_variable = { vpx_occ^26 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^26 = 1 } } localization_key = VPX_ttov_26 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_27
+	text = { trigger = { check_variable = { vpx_occf^27 = 1 } check_variable = { vpx_occ^27 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^27 = 1 } } localization_key = VPX_lmo_27 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^27 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^27 = 1 } } localization_key = VPX_lmw_27 }
@@ -728,11 +783,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_27
+	text = { trigger = { check_variable = { vpx_occf^27 = 1 } check_variable = { vpx_occ^27 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^27 = 1 } } localization_key = VPX_ttov_27 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_28
+	text = { trigger = { check_variable = { vpx_occf^28 = 1 } check_variable = { vpx_occ^28 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^28 = 1 } } localization_key = VPX_lmo_28 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^28 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^28 = 1 } } localization_key = VPX_lmw_28 }
@@ -742,11 +799,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_28
+	text = { trigger = { check_variable = { vpx_occf^28 = 1 } check_variable = { vpx_occ^28 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^28 = 1 } } localization_key = VPX_ttov_28 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_29
+	text = { trigger = { check_variable = { vpx_occf^29 = 1 } check_variable = { vpx_occ^29 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^29 = 1 } } localization_key = VPX_lmo_29 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^29 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^29 = 1 } } localization_key = VPX_lmw_29 }
@@ -756,11 +815,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_29
+	text = { trigger = { check_variable = { vpx_occf^29 = 1 } check_variable = { vpx_occ^29 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^29 = 1 } } localization_key = VPX_ttov_29 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_30
+	text = { trigger = { check_variable = { vpx_occf^30 = 1 } check_variable = { vpx_occ^30 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^30 = 1 } } localization_key = VPX_lmo_30 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^30 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^30 = 1 } } localization_key = VPX_lmw_30 }
@@ -770,11 +831,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_30
+	text = { trigger = { check_variable = { vpx_occf^30 = 1 } check_variable = { vpx_occ^30 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^30 = 1 } } localization_key = VPX_ttov_30 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_31
+	text = { trigger = { check_variable = { vpx_occf^31 = 1 } check_variable = { vpx_occ^31 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^31 = 1 } } localization_key = VPX_lmo_31 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^31 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^31 = 1 } } localization_key = VPX_lmw_31 }
@@ -784,11 +847,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_31
+	text = { trigger = { check_variable = { vpx_occf^31 = 1 } check_variable = { vpx_occ^31 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^31 = 1 } } localization_key = VPX_ttov_31 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_32
+	text = { trigger = { check_variable = { vpx_occf^32 = 1 } check_variable = { vpx_occ^32 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^32 = 1 } } localization_key = VPX_lmo_32 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^32 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^32 = 1 } } localization_key = VPX_lmw_32 }
@@ -798,11 +863,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_32
+	text = { trigger = { check_variable = { vpx_occf^32 = 1 } check_variable = { vpx_occ^32 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^32 = 1 } } localization_key = VPX_ttov_32 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_33
+	text = { trigger = { check_variable = { vpx_occf^33 = 1 } check_variable = { vpx_occ^33 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^33 = 1 } } localization_key = VPX_lmo_33 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^33 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^33 = 1 } } localization_key = VPX_lmw_33 }
@@ -812,11 +879,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_33
+	text = { trigger = { check_variable = { vpx_occf^33 = 1 } check_variable = { vpx_occ^33 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^33 = 1 } } localization_key = VPX_ttov_33 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_34
+	text = { trigger = { check_variable = { vpx_occf^34 = 1 } check_variable = { vpx_occ^34 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^34 = 1 } } localization_key = VPX_lmo_34 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^34 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^34 = 1 } } localization_key = VPX_lmw_34 }
@@ -826,11 +895,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_34
+	text = { trigger = { check_variable = { vpx_occf^34 = 1 } check_variable = { vpx_occ^34 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^34 = 1 } } localization_key = VPX_ttov_34 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_35
+	text = { trigger = { check_variable = { vpx_occf^35 = 1 } check_variable = { vpx_occ^35 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^35 = 1 } } localization_key = VPX_lmo_35 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^35 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^35 = 1 } } localization_key = VPX_lmw_35 }
@@ -840,11 +911,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_35
+	text = { trigger = { check_variable = { vpx_occf^35 = 1 } check_variable = { vpx_occ^35 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^35 = 1 } } localization_key = VPX_ttov_35 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_36
+	text = { trigger = { check_variable = { vpx_occf^36 = 1 } check_variable = { vpx_occ^36 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^36 = 1 } } localization_key = VPX_lmo_36 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^36 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^36 = 1 } } localization_key = VPX_lmw_36 }
@@ -854,11 +927,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_36
+	text = { trigger = { check_variable = { vpx_occf^36 = 1 } check_variable = { vpx_occ^36 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^36 = 1 } } localization_key = VPX_ttov_36 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_37
+	text = { trigger = { check_variable = { vpx_occf^37 = 1 } check_variable = { vpx_occ^37 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^37 = 1 } } localization_key = VPX_lmo_37 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^37 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^37 = 1 } } localization_key = VPX_lmw_37 }
@@ -868,11 +943,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_37
+	text = { trigger = { check_variable = { vpx_occf^37 = 1 } check_variable = { vpx_occ^37 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^37 = 1 } } localization_key = VPX_ttov_37 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_38
+	text = { trigger = { check_variable = { vpx_occf^38 = 1 } check_variable = { vpx_occ^38 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^38 = 1 } } localization_key = VPX_lmo_38 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^38 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^38 = 1 } } localization_key = VPX_lmw_38 }
@@ -882,11 +959,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_38
+	text = { trigger = { check_variable = { vpx_occf^38 = 1 } check_variable = { vpx_occ^38 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^38 = 1 } } localization_key = VPX_ttov_38 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_39
+	text = { trigger = { check_variable = { vpx_occf^39 = 1 } check_variable = { vpx_occ^39 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^39 = 1 } } localization_key = VPX_lmo_39 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^39 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^39 = 1 } } localization_key = VPX_lmw_39 }
@@ -896,11 +975,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_39
+	text = { trigger = { check_variable = { vpx_occf^39 = 1 } check_variable = { vpx_occ^39 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^39 = 1 } } localization_key = VPX_ttov_39 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_40
+	text = { trigger = { check_variable = { vpx_occf^40 = 1 } check_variable = { vpx_occ^40 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^40 = 1 } } localization_key = VPX_lmo_40 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^40 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^40 = 1 } } localization_key = VPX_lmw_40 }
@@ -910,11 +991,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_40
+	text = { trigger = { check_variable = { vpx_occf^40 = 1 } check_variable = { vpx_occ^40 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^40 = 1 } } localization_key = VPX_ttov_40 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_41
+	text = { trigger = { check_variable = { vpx_occf^41 = 1 } check_variable = { vpx_occ^41 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^41 = 1 } } localization_key = VPX_lmo_41 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^41 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^41 = 1 } } localization_key = VPX_lmw_41 }
@@ -924,11 +1007,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_41
+	text = { trigger = { check_variable = { vpx_occf^41 = 1 } check_variable = { vpx_occ^41 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^41 = 1 } } localization_key = VPX_ttov_41 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_42
+	text = { trigger = { check_variable = { vpx_occf^42 = 1 } check_variable = { vpx_occ^42 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^42 = 1 } } localization_key = VPX_lmo_42 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^42 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^42 = 1 } } localization_key = VPX_lmw_42 }
@@ -938,11 +1023,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_42
+	text = { trigger = { check_variable = { vpx_occf^42 = 1 } check_variable = { vpx_occ^42 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^42 = 1 } } localization_key = VPX_ttov_42 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_43
+	text = { trigger = { check_variable = { vpx_occf^43 = 1 } check_variable = { vpx_occ^43 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^43 = 1 } } localization_key = VPX_lmo_43 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^43 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^43 = 1 } } localization_key = VPX_lmw_43 }
@@ -952,11 +1039,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_43
+	text = { trigger = { check_variable = { vpx_occf^43 = 1 } check_variable = { vpx_occ^43 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^43 = 1 } } localization_key = VPX_ttov_43 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_44
+	text = { trigger = { check_variable = { vpx_occf^44 = 1 } check_variable = { vpx_occ^44 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^44 = 1 } } localization_key = VPX_lmo_44 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^44 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^44 = 1 } } localization_key = VPX_lmw_44 }
@@ -966,11 +1055,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_44
+	text = { trigger = { check_variable = { vpx_occf^44 = 1 } check_variable = { vpx_occ^44 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^44 = 1 } } localization_key = VPX_ttov_44 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_45
+	text = { trigger = { check_variable = { vpx_occf^45 = 1 } check_variable = { vpx_occ^45 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^45 = 1 } } localization_key = VPX_lmo_45 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^45 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^45 = 1 } } localization_key = VPX_lmw_45 }
@@ -980,11 +1071,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_45
+	text = { trigger = { check_variable = { vpx_occf^45 = 1 } check_variable = { vpx_occ^45 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^45 = 1 } } localization_key = VPX_ttov_45 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_46
+	text = { trigger = { check_variable = { vpx_occf^46 = 1 } check_variable = { vpx_occ^46 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^46 = 1 } } localization_key = VPX_lmo_46 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^46 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^46 = 1 } } localization_key = VPX_lmw_46 }
@@ -994,11 +1087,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_46
+	text = { trigger = { check_variable = { vpx_occf^46 = 1 } check_variable = { vpx_occ^46 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^46 = 1 } } localization_key = VPX_ttov_46 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_47
+	text = { trigger = { check_variable = { vpx_occf^47 = 1 } check_variable = { vpx_occ^47 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^47 = 1 } } localization_key = VPX_lmo_47 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^47 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^47 = 1 } } localization_key = VPX_lmw_47 }
@@ -1008,11 +1103,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_47
+	text = { trigger = { check_variable = { vpx_occf^47 = 1 } check_variable = { vpx_occ^47 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^47 = 1 } } localization_key = VPX_ttov_47 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_48
+	text = { trigger = { check_variable = { vpx_occf^48 = 1 } check_variable = { vpx_occ^48 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^48 = 1 } } localization_key = VPX_lmo_48 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^48 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^48 = 1 } } localization_key = VPX_lmw_48 }
@@ -1022,11 +1119,13 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_48
+	text = { trigger = { check_variable = { vpx_occf^48 = 1 } check_variable = { vpx_occ^48 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^48 = 1 } } localization_key = VPX_ttov_48 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_lm_49
+	text = { trigger = { check_variable = { vpx_occf^49 = 1 } check_variable = { vpx_occ^49 < 0 } } localization_key = VPX_lmn }
 	text = { trigger = { check_variable = { vpx_occf^49 = 1 } } localization_key = VPX_lmo_49 }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_rev^49 = 0 } } localization_key = VPX_lm_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } check_variable = { vpx_called^49 = 1 } } localization_key = VPX_lmw_49 }
@@ -1036,12 +1135,14 @@ defined_text = {
 }
 defined_text = {
 	name = vpx_tto_49
+	text = { trigger = { check_variable = { vpx_occf^49 = 1 } check_variable = { vpx_occ^49 < 0 } } localization_key = VPX_ttn }
 	text = { trigger = { check_variable = { vpx_occf^49 = 1 } } localization_key = VPX_ttov_49 }
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
 	name = vpx_selinfo
 	text = { trigger = { check_variable = { vpx_sel = 0 } } localization_key = VPX_sel_none }
+	text = { trigger = { check_variable = { vpx_s_occf = 1 } check_variable = { vpx_s_occ < 0 } } localization_key = VPX_sel_nc }
 	text = { trigger = { check_variable = { vpx_s_occf = 1 } } localization_key = VPX_sel_occ }
 	text = { trigger = { check_variable = { vpx_s_has = 0 } } localization_key = VPX_sel_wait }
 	text = { trigger = { check_variable = { vpx_view = 2 } check_variable = { vpx_done = 0 } } localization_key = VPX_sel_count }
@@ -1106,5 +1207,10 @@ defined_text = {
 defined_text = {
 	name = vpx_vacrow
 	text = { trigger = { check_variable = { vpx_mvac > 0.5 } } localization_key = VPX_vacv }
+	text = { localization_key = VPX_blank }
+}
+defined_text = {
+	name = vpx_extrow
+	text = { trigger = { check_variable = { vpx_E > 0.5 } } localization_key = VPX_extv }
 	text = { localization_key = VPX_blank }
 }

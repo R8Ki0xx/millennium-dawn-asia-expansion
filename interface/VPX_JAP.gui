@@ -343,6 +343,7 @@ guiTypes = {
 		buttonType = { name = "vpx_r_31" spriteType = "GFX_VPX_JAP_32_hit" position = { x = 326 y = 497 } pdx_tooltip = "VPX_JAP_tt_32" }
 		buttonType = { name = "vpx_r_37" spriteType = "GFX_VPX_JAP_38_hit" position = { x = 408 y = 476 } pdx_tooltip = "VPX_JAP_tt_38" }
 		buttonType = { name = "vpx_r_40" spriteType = "GFX_VPX_JAP_41_hit" position = { x = 440 y = 466 } pdx_tooltip = "VPX_JAP_tt_41" }
+		buttonType = { name = "vpx_xbtn" spriteType = "GFX_button_221x34" position = { x = 30 y = 192 } buttonFont = "hoi_16mbs" buttonText = "VPXX_btn_open" pdx_tooltip = "VPXX_tt_open" }
 		iconType = { name = "vpx_ls_0" spriteType = "GFX_VPX_sw" position = { x = 24 y = 618 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vpx_lt_0" position = { x = 43 y = 616 } font = "hoi_16mbs" text = "VPX_JAP_li_1" maxWidth = 113 maxHeight = 21 fixedsize = yes }
 		buttonType = { name = "vpx_l_0" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 616 } pdx_tooltip = "VPX_JAP_tt_1" }
@@ -720,6 +721,7 @@ guiTypes = {
 		instantTextBoxType = { name = "vpx_effline" position = { x = 28 y = 570 } font = "hoi_16mbs" text = "VPX_JAP_effect" maxWidth = 800 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_headline" position = { x = 28 y = 594 } font = "hoi_16mbs" text = "VPX_JAP_head" maxWidth = 800 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_termline" position = { x = 28 y = 618 } font = "hoi_16mbs" text = "VPX_JAP_term" maxWidth = 800 maxHeight = 36 fixedsize = yes }
+		instantTextBoxType = { name = "vpx_extline" position = { x = 520 y = 657 } font = "hoi_16mbs" text = "VPX_ext_txt" maxWidth = 300 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_notehdr" position = { x = 32 y = 657 } font = "hoi_18mbs" text = "VPX_h_upper" maxWidth = 300 maxHeight = 22 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_desc" position = { x = 28 y = 684 } font = "hoi_16mbs" text = "VPX_JAP_desc" maxWidth = 800 maxHeight = 82 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_legend" position = { x = 28 y = 770 } font = "hoi_16mbs" text = "VPX_legend" maxWidth = 800 maxHeight = 20 fixedsize = yes }

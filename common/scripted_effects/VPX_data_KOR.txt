@@ -126,7 +126,69 @@ vpx_init_KOR = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_KOR = yes
 	vpx_setup = yes
+}
+
+# 韩国：新核心领土机制的本土原值
+vpx_ext_data_KOR = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 17 }
+	set_variable = { vpx_S0 = 273 }
+	set_variable = { vpx_P0 = 46 }
+	set_variable = { vpx_D0 = 227 }
+	set_variable = { vpx_nst0 = 18 }
+	set_variable = { vpx_nbs = 6 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 1.678 } add_to_array = { vpx_rw0 = 13.081 } add_to_array = { vpx_rw0 = 19.553 } add_to_array = { vpx_rw0 = 17.391 } add_to_array = { vpx_rw0 = 4.647 } add_to_array = { vpx_rw0 = 0.259 } add_to_array = { vpx_rw0 = 1.586 } add_to_array = { vpx_rw0 = 4.747 }
+	add_to_array = { vpx_rw0 = 2.397 } add_to_array = { vpx_rw0 = 12.274 } add_to_array = { vpx_rw0 = 3.984 } add_to_array = { vpx_rw0 = 2.667 } add_to_array = { vpx_rw0 = 5.614 } add_to_array = { vpx_rw0 = 0.45 } add_to_array = { vpx_rw0 = 6.529 } add_to_array = { vpx_rw0 = 1.816 }
+	add_to_array = { vpx_rw0 = 1.325 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 604 } add_to_array = { vpx_bs = 605 } add_to_array = { vpx_bs = 606 } add_to_array = { vpx_bs = 607 } add_to_array = { vpx_bs = 608 } add_to_array = { vpx_bs = 1099 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.45 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 17 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 17 }
+	set_variable = { vpx_pkR = 11 }
+	set_variable = { vpx_pkn = 6 }
+	set_variable = { vpx_pknp = 11 }
+	clear_array = vpx_pkt
+	add_to_array = { vpx_pkt = 601 } add_to_array = { vpx_pkt = 602 } add_to_array = { vpx_pkt = 603 } add_to_array = { vpx_pkt = 1199 } add_to_array = { vpx_pkt = 1200 } add_to_array = { vpx_pkt = 1201 }
+	clear_array = vpx_pkst
+	add_to_array = { vpx_pkst = 601 } add_to_array = { vpx_pkst = 601 } add_to_array = { vpx_pkst = 601 } add_to_array = { vpx_pkst = 1201 } add_to_array = { vpx_pkst = 601 } add_to_array = { vpx_pkst = 1200 } add_to_array = { vpx_pkst = 602 } add_to_array = { vpx_pkst = 602 }
+	add_to_array = { vpx_pkst = 603 } add_to_array = { vpx_pkst = 1199 } add_to_array = { vpx_pkst = 603 }
+	clear_array = vpx_pksr
+	add_to_array = { vpx_pksr = 0 } add_to_array = { vpx_pksr = 1 } add_to_array = { vpx_pksr = 2 } add_to_array = { vpx_pksr = 3 } add_to_array = { vpx_pksr = 4 } add_to_array = { vpx_pksr = 5 } add_to_array = { vpx_pksr = 6 } add_to_array = { vpx_pksr = 7 }
+	add_to_array = { vpx_pksr = 8 } add_to_array = { vpx_pksr = 9 } add_to_array = { vpx_pksr = 10 }
+	clear_array = vpx_pkshare
+	add_to_array = { vpx_pkshare = 0.007 } add_to_array = { vpx_pkshare = 0.103 } add_to_array = { vpx_pkshare = 0.029 } add_to_array = { vpx_pkshare = 0.056 } add_to_array = { vpx_pkshare = 0.133 } add_to_array = { vpx_pkshare = 0.117 } add_to_array = { vpx_pkshare = 0.2 } add_to_array = { vpx_pkshare = 0.102 }
+	add_to_array = { vpx_pkshare = 0.087 } add_to_array = { vpx_pkshare = 0.064 } add_to_array = { vpx_pkshare = 0.103 }
+	clear_array = vpx_pklean
+	add_to_array = { vpx_pklean = 1.022 } add_to_array = { vpx_pklean = 0.956 } add_to_array = { vpx_pklean = 0.958 } add_to_array = { vpx_pklean = 1.034 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 0.939 } add_to_array = { vpx_pklean = 1.013 } add_to_array = { vpx_pklean = 1.047 } add_to_array = { vpx_pklean = 1.004 } add_to_array = { vpx_pklean = 1.055 } add_to_array = { vpx_pklean = 1.009 } add_to_array = { vpx_pklean = 0.991 }
+	add_to_array = { vpx_pklean = 0.989 } add_to_array = { vpx_pklean = 0.987 } add_to_array = { vpx_pklean = 0.48 } add_to_array = { vpx_pklean = 0.938 } add_to_array = { vpx_pklean = 0.99 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 1.04 } add_to_array = { vpx_pklean = 0.979 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 1.027 } add_to_array = { vpx_pklean = 1.055 } add_to_array = { vpx_pklean = 1.022 }
+	add_to_array = { vpx_pklean = 0.941 } add_to_array = { vpx_pklean = 0.999 } add_to_array = { vpx_pklean = 1.001 } add_to_array = { vpx_pklean = 0.988 } add_to_array = { vpx_pklean = 1.022 } add_to_array = { vpx_pklean = 1.059 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 1.036 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 1.064 } add_to_array = { vpx_pklean = 1.068 } add_to_array = { vpx_pklean = 0.996 }
+	add_to_array = { vpx_pklean = 0.934 } add_to_array = { vpx_pklean = 0.974 } add_to_array = { vpx_pklean = 0.444 } add_to_array = { vpx_pklean = 1.009 } add_to_array = { vpx_pklean = 1.041 } add_to_array = { vpx_pklean = 1.062 } add_to_array = { vpx_pklean = 1.041 } add_to_array = { vpx_pklean = 1.061 } add_to_array = { vpx_pklean = 0.972 } add_to_array = { vpx_pklean = 1.032 } add_to_array = { vpx_pklean = 1.029 } add_to_array = { vpx_pklean = 1.008 }
+	add_to_array = { vpx_pklean = 0.964 } add_to_array = { vpx_pklean = 0.961 } add_to_array = { vpx_pklean = 0.94 } add_to_array = { vpx_pklean = 0.973 } add_to_array = { vpx_pklean = 1.065 } add_to_array = { vpx_pklean = 0.951 } add_to_array = { vpx_pklean = 0.984 } add_to_array = { vpx_pklean = 1.019 } add_to_array = { vpx_pklean = 1.029 } add_to_array = { vpx_pklean = 0.931 } add_to_array = { vpx_pklean = 1.058 } add_to_array = { vpx_pklean = 1.053 }
+	add_to_array = { vpx_pklean = 1.013 } add_to_array = { vpx_pklean = 0.981 } add_to_array = { vpx_pklean = 0.471 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 0.988 } add_to_array = { vpx_pklean = 1.054 } add_to_array = { vpx_pklean = 1.052 } add_to_array = { vpx_pklean = 0.947 } add_to_array = { vpx_pklean = 1.018 } add_to_array = { vpx_pklean = 1.007 } add_to_array = { vpx_pklean = 1.026 } add_to_array = { vpx_pklean = 1.038 }
+	add_to_array = { vpx_pklean = 1.022 } add_to_array = { vpx_pklean = 1.062 } add_to_array = { vpx_pklean = 0.964 } add_to_array = { vpx_pklean = 0.944 } add_to_array = { vpx_pklean = 0.98 } add_to_array = { vpx_pklean = 0.953 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 0.949 } add_to_array = { vpx_pklean = 0.964 } add_to_array = { vpx_pklean = 1.065 } add_to_array = { vpx_pklean = 1.012 } add_to_array = { vpx_pklean = 1.054 }
+	add_to_array = { vpx_pklean = 1.011 } add_to_array = { vpx_pklean = 0.989 } add_to_array = { vpx_pklean = 0.464 } add_to_array = { vpx_pklean = 1.031 } add_to_array = { vpx_pklean = 1.009 } add_to_array = { vpx_pklean = 0.972 } add_to_array = { vpx_pklean = 1.016 } add_to_array = { vpx_pklean = 1.068 } add_to_array = { vpx_pklean = 1.051 } add_to_array = { vpx_pklean = 1.05 } add_to_array = { vpx_pklean = 1.001 } add_to_array = { vpx_pklean = 1.013 }
+	add_to_array = { vpx_pklean = 0.956 } add_to_array = { vpx_pklean = 0.95 } add_to_array = { vpx_pklean = 0.972 } add_to_array = { vpx_pklean = 0.939 } add_to_array = { vpx_pklean = 1.068 } add_to_array = { vpx_pklean = 0.939 } add_to_array = { vpx_pklean = 0.983 } add_to_array = { vpx_pklean = 1.029 } add_to_array = { vpx_pklean = 0.986 } add_to_array = { vpx_pklean = 1.013 } add_to_array = { vpx_pklean = 1.042 } add_to_array = { vpx_pklean = 0.957 }
+	add_to_array = { vpx_pklean = 1.021 } add_to_array = { vpx_pklean = 0.981 } add_to_array = { vpx_pklean = 0.458 } add_to_array = { vpx_pklean = 0.994 } add_to_array = { vpx_pklean = 1.012 } add_to_array = { vpx_pklean = 0.973 } add_to_array = { vpx_pklean = 1.027 } add_to_array = { vpx_pklean = 1.061 } add_to_array = { vpx_pklean = 0.944 } add_to_array = { vpx_pklean = 1.044 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 0.935 }
+	add_to_array = { vpx_pklean = 1.019 } add_to_array = { vpx_pklean = 0.993 } add_to_array = { vpx_pklean = 1.0 } add_to_array = { vpx_pklean = 1.025 } add_to_array = { vpx_pklean = 1.021 } add_to_array = { vpx_pklean = 0.979 } add_to_array = { vpx_pklean = 1.043 } add_to_array = { vpx_pklean = 1.049 } add_to_array = { vpx_pklean = 1.046 } add_to_array = { vpx_pklean = 1.03 } add_to_array = { vpx_pklean = 1.048 } add_to_array = { vpx_pklean = 0.958 }
+	add_to_array = { vpx_pklean = 1.039 } add_to_array = { vpx_pklean = 1.065 } add_to_array = { vpx_pklean = 0.43 } add_to_array = { vpx_pklean = 0.96 } add_to_array = { vpx_pklean = 1.005 } add_to_array = { vpx_pklean = 1.023 } add_to_array = { vpx_pklean = 1.007 } add_to_array = { vpx_pklean = 1.065 } add_to_array = { vpx_pklean = 1.06 } add_to_array = { vpx_pklean = 1.011 } add_to_array = { vpx_pklean = 1.052 } add_to_array = { vpx_pklean = 0.95 }
+	add_to_array = { vpx_pklean = 0.983 } add_to_array = { vpx_pklean = 0.971 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 1.017 } add_to_array = { vpx_pklean = 1.004 } add_to_array = { vpx_pklean = 0.997 } add_to_array = { vpx_pklean = 1.05 } add_to_array = { vpx_pklean = 1.007 } add_to_array = { vpx_pklean = 0.935 } add_to_array = { vpx_pklean = 1.066 } add_to_array = { vpx_pklean = 0.934 } add_to_array = { vpx_pklean = 1.023 }
+	add_to_array = { vpx_pklean = 1.04 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 0.437 } add_to_array = { vpx_pklean = 1.043 } add_to_array = { vpx_pklean = 0.941 } add_to_array = { vpx_pklean = 0.944 } add_to_array = { vpx_pklean = 1.022 } add_to_array = { vpx_pklean = 1.024 } add_to_array = { vpx_pklean = 1.023 } add_to_array = { vpx_pklean = 1.029 } add_to_array = { vpx_pklean = 1.068 } add_to_array = { vpx_pklean = 1.035 }
+	add_to_array = { vpx_pklean = 0.999 } add_to_array = { vpx_pklean = 1.011 } add_to_array = { vpx_pklean = 1.053 } add_to_array = { vpx_pklean = 0.99 } add_to_array = { vpx_pklean = 0.956 } add_to_array = { vpx_pklean = 0.978 } add_to_array = { vpx_pklean = 1.016 } add_to_array = { vpx_pklean = 1.01 } add_to_array = { vpx_pklean = 0.933 } add_to_array = { vpx_pklean = 1.037 } add_to_array = { vpx_pklean = 0.969 } add_to_array = { vpx_pklean = 0.961 }
+	add_to_array = { vpx_pklean = 1.05 } add_to_array = { vpx_pklean = 1.004 } add_to_array = { vpx_pklean = 0.46 } add_to_array = { vpx_pklean = 0.963 } add_to_array = { vpx_pklean = 1.026 } add_to_array = { vpx_pklean = 1.066 } add_to_array = { vpx_pklean = 1.043 } add_to_array = { vpx_pklean = 0.934 } add_to_array = { vpx_pklean = 0.933 } add_to_array = { vpx_pklean = 0.999 } add_to_array = { vpx_pklean = 1.0 } add_to_array = { vpx_pklean = 1.062 }
+	add_to_array = { vpx_pklean = 1.006 } add_to_array = { vpx_pklean = 0.989 } add_to_array = { vpx_pklean = 1.024 } add_to_array = { vpx_pklean = 0.991 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 1.07 } add_to_array = { vpx_pklean = 0.932 } add_to_array = { vpx_pklean = 1.003 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 1.055 } add_to_array = { vpx_pklean = 0.942 } add_to_array = { vpx_pklean = 0.999 }
+	add_to_array = { vpx_pklean = 1.009 } add_to_array = { vpx_pklean = 0.97 } add_to_array = { vpx_pklean = 0.431 } add_to_array = { vpx_pklean = 0.946 } add_to_array = { vpx_pklean = 1.009 } add_to_array = { vpx_pklean = 0.973 } add_to_array = { vpx_pklean = 0.961 } add_to_array = { vpx_pklean = 0.95 } add_to_array = { vpx_pklean = 1.05 } add_to_array = { vpx_pklean = 1.064 } add_to_array = { vpx_pklean = 1.03 } add_to_array = { vpx_pklean = 1.058 }
+	add_to_array = { vpx_pklean = 1.001 } add_to_array = { vpx_pklean = 0.955 } add_to_array = { vpx_pklean = 0.97 } add_to_array = { vpx_pklean = 1.011 } add_to_array = { vpx_pklean = 0.978 } add_to_array = { vpx_pklean = 0.938 } add_to_array = { vpx_pklean = 1.043 } add_to_array = { vpx_pklean = 1.023 } add_to_array = { vpx_pklean = 0.976 } add_to_array = { vpx_pklean = 0.962 } add_to_array = { vpx_pklean = 0.956 } add_to_array = { vpx_pklean = 0.961 }
+	add_to_array = { vpx_pklean = 0.941 } add_to_array = { vpx_pklean = 0.963 } add_to_array = { vpx_pklean = 0.434 } add_to_array = { vpx_pklean = 0.97 } add_to_array = { vpx_pklean = 1.023 } add_to_array = { vpx_pklean = 0.957 } add_to_array = { vpx_pklean = 1.026 } add_to_array = { vpx_pklean = 0.977 } add_to_array = { vpx_pklean = 0.943 } add_to_array = { vpx_pklean = 1.058 } add_to_array = { vpx_pklean = 0.973 } add_to_array = { vpx_pklean = 0.978 }
+	add_to_array = { vpx_pklean = 0.946 } add_to_array = { vpx_pklean = 1.024 } add_to_array = { vpx_pklean = 1.041 } add_to_array = { vpx_pklean = 0.943 } add_to_array = { vpx_pklean = 1.016 } add_to_array = { vpx_pklean = 1.067 } add_to_array = { vpx_pklean = 1.015 } add_to_array = { vpx_pklean = 1.023 } add_to_array = { vpx_pklean = 0.988 } add_to_array = { vpx_pklean = 0.939 } add_to_array = { vpx_pklean = 1.045 } add_to_array = { vpx_pklean = 1.029 }
+	add_to_array = { vpx_pklean = 1.041 } add_to_array = { vpx_pklean = 0.942 } add_to_array = { vpx_pklean = 0.442 } add_to_array = { vpx_pklean = 0.994 } add_to_array = { vpx_pklean = 0.959 } add_to_array = { vpx_pklean = 0.972 } add_to_array = { vpx_pklean = 1.062 } add_to_array = { vpx_pklean = 1.063 } add_to_array = { vpx_pklean = 0.981 } add_to_array = { vpx_pklean = 1.069 } add_to_array = { vpx_pklean = 1.052 } add_to_array = { vpx_pklean = 1.005 }
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -135,6 +197,11 @@ vpx_enable_KOR = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_KOR = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_KOR = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_KOR = yes set_variable = { vpx_xsig = -1 } }
 }

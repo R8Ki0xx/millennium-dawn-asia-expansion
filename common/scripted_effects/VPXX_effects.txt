@@ -1,0 +1,337 @@
+# MD ROC Return v3.46 —— 新核心领土地图的脚本（gen_ext.py 生成）
+# 每个州记下自己属于哪个大区（州变量 vpxx_th = 大区号 + 1），只需做一次
+vpxx_th_init = {
+	if = {
+		limit = { NOT = { has_global_flag = vpxx_th_ready3 } }
+		set_global_flag = vpxx_th_ready3
+		1 = { set_variable = { vpxx_th = 1 } } 2 = { set_variable = { vpxx_th = 15 } } 3 = { set_variable = { vpxx_th = 4 } } 4 = { set_variable = { vpxx_th = 4 } } 5 = { set_variable = { vpxx_th = 4 } } 6 = { set_variable = { vpxx_th = 4 } }
+		7 = { set_variable = { vpxx_th = 4 } } 8 = { set_variable = { vpxx_th = 4 } } 9 = { set_variable = { vpxx_th = 4 } } 10 = { set_variable = { vpxx_th = 4 } } 11 = { set_variable = { vpxx_th = 4 } } 12 = { set_variable = { vpxx_th = 4 } }
+		13 = { set_variable = { vpxx_th = 4 } } 14 = { set_variable = { vpxx_th = 4 } } 15 = { set_variable = { vpxx_th = 4 } } 16 = { set_variable = { vpxx_th = 4 } } 17 = { set_variable = { vpxx_th = 4 } } 18 = { set_variable = { vpxx_th = 15 } }
+		19 = { set_variable = { vpxx_th = 4 } } 20 = { set_variable = { vpxx_th = 10 } } 21 = { set_variable = { vpxx_th = 15 } } 22 = { set_variable = { vpxx_th = 15 } } 23 = { set_variable = { vpxx_th = 2 } } 24 = { set_variable = { vpxx_th = 15 } }
+		25 = { set_variable = { vpxx_th = 15 } } 26 = { set_variable = { vpxx_th = 15 } } 27 = { set_variable = { vpxx_th = 4 } } 28 = { set_variable = { vpxx_th = 4 } } 29 = { set_variable = { vpxx_th = 4 } } 30 = { set_variable = { vpxx_th = 4 } }
+		31 = { set_variable = { vpxx_th = 4 } } 32 = { set_variable = { vpxx_th = 4 } } 33 = { set_variable = { vpxx_th = 4 } } 34 = { set_variable = { vpxx_th = 4 } } 35 = { set_variable = { vpxx_th = 4 } } 36 = { set_variable = { vpxx_th = 4 } }
+		37 = { set_variable = { vpxx_th = 4 } } 38 = { set_variable = { vpxx_th = 4 } } 39 = { set_variable = { vpxx_th = 4 } } 40 = { set_variable = { vpxx_th = 4 } } 41 = { set_variable = { vpxx_th = 4 } } 42 = { set_variable = { vpxx_th = 4 } }
+		43 = { set_variable = { vpxx_th = 4 } } 44 = { set_variable = { vpxx_th = 4 } } 45 = { set_variable = { vpxx_th = 4 } } 46 = { set_variable = { vpxx_th = 4 } } 47 = { set_variable = { vpxx_th = 4 } } 48 = { set_variable = { vpxx_th = 4 } }
+		49 = { set_variable = { vpxx_th = 2 } } 50 = { set_variable = { vpxx_th = 4 } } 51 = { set_variable = { vpxx_th = 4 } } 52 = { set_variable = { vpxx_th = 4 } } 53 = { set_variable = { vpxx_th = 4 } } 54 = { set_variable = { vpxx_th = 4 } }
+		55 = { set_variable = { vpxx_th = 4 } } 56 = { set_variable = { vpxx_th = 4 } } 57 = { set_variable = { vpxx_th = 4 } } 58 = { set_variable = { vpxx_th = 4 } } 59 = { set_variable = { vpxx_th = 4 } } 60 = { set_variable = { vpxx_th = 4 } }
+		61 = { set_variable = { vpxx_th = 4 } } 62 = { set_variable = { vpxx_th = 4 } } 63 = { set_variable = { vpxx_th = 4 } } 64 = { set_variable = { vpxx_th = 4 } } 65 = { set_variable = { vpxx_th = 4 } } 66 = { set_variable = { vpxx_th = 15 } }
+		67 = { set_variable = { vpxx_th = 3 } } 68 = { set_variable = { vpxx_th = 15 } } 69 = { set_variable = { vpxx_th = 15 } } 70 = { set_variable = { vpxx_th = 15 } } 71 = { set_variable = { vpxx_th = 15 } } 72 = { set_variable = { vpxx_th = 4 } }
+		73 = { set_variable = { vpxx_th = 4 } } 74 = { set_variable = { vpxx_th = 4 } } 75 = { set_variable = { vpxx_th = 4 } } 76 = { set_variable = { vpxx_th = 4 } } 77 = { set_variable = { vpxx_th = 4 } } 78 = { set_variable = { vpxx_th = 4 } }
+		79 = { set_variable = { vpxx_th = 4 } } 80 = { set_variable = { vpxx_th = 4 } } 81 = { set_variable = { vpxx_th = 4 } } 82 = { set_variable = { vpxx_th = 4 } } 83 = { set_variable = { vpxx_th = 4 } } 84 = { set_variable = { vpxx_th = 4 } }
+		85 = { set_variable = { vpxx_th = 4 } } 86 = { set_variable = { vpxx_th = 4 } } 87 = { set_variable = { vpxx_th = 4 } } 88 = { set_variable = { vpxx_th = 4 } } 89 = { set_variable = { vpxx_th = 4 } } 90 = { set_variable = { vpxx_th = 4 } }
+		91 = { set_variable = { vpxx_th = 4 } } 92 = { set_variable = { vpxx_th = 4 } } 93 = { set_variable = { vpxx_th = 4 } } 94 = { set_variable = { vpxx_th = 4 } } 95 = { set_variable = { vpxx_th = 8 } } 96 = { set_variable = { vpxx_th = 4 } }
+		97 = { set_variable = { vpxx_th = 4 } } 98 = { set_variable = { vpxx_th = 15 } } 99 = { set_variable = { vpxx_th = 15 } } 100 = { set_variable = { vpxx_th = 4 } } 101 = { set_variable = { vpxx_th = 4 } } 102 = { set_variable = { vpxx_th = 4 } }
+		103 = { set_variable = { vpxx_th = 4 } } 104 = { set_variable = { vpxx_th = 4 } } 105 = { set_variable = { vpxx_th = 5 } } 106 = { set_variable = { vpxx_th = 5 } } 107 = { set_variable = { vpxx_th = 5 } } 108 = { set_variable = { vpxx_th = 5 } }
+		109 = { set_variable = { vpxx_th = 5 } } 110 = { set_variable = { vpxx_th = 5 } } 111 = { set_variable = { vpxx_th = 5 } } 112 = { set_variable = { vpxx_th = 5 } } 113 = { set_variable = { vpxx_th = 5 } } 114 = { set_variable = { vpxx_th = 5 } }
+		115 = { set_variable = { vpxx_th = 5 } } 116 = { set_variable = { vpxx_th = 5 } } 117 = { set_variable = { vpxx_th = 5 } } 118 = { set_variable = { vpxx_th = 5 } } 119 = { set_variable = { vpxx_th = 5 } } 120 = { set_variable = { vpxx_th = 5 } }
+		121 = { set_variable = { vpxx_th = 5 } } 122 = { set_variable = { vpxx_th = 5 } } 123 = { set_variable = { vpxx_th = 5 } } 124 = { set_variable = { vpxx_th = 5 } } 125 = { set_variable = { vpxx_th = 5 } } 126 = { set_variable = { vpxx_th = 5 } }
+		127 = { set_variable = { vpxx_th = 5 } } 128 = { set_variable = { vpxx_th = 5 } } 129 = { set_variable = { vpxx_th = 5 } } 130 = { set_variable = { vpxx_th = 5 } } 131 = { set_variable = { vpxx_th = 5 } } 132 = { set_variable = { vpxx_th = 5 } }
+		133 = { set_variable = { vpxx_th = 5 } } 134 = { set_variable = { vpxx_th = 5 } } 135 = { set_variable = { vpxx_th = 5 } } 136 = { set_variable = { vpxx_th = 5 } } 137 = { set_variable = { vpxx_th = 5 } } 138 = { set_variable = { vpxx_th = 5 } }
+		139 = { set_variable = { vpxx_th = 5 } } 140 = { set_variable = { vpxx_th = 5 } } 141 = { set_variable = { vpxx_th = 5 } } 142 = { set_variable = { vpxx_th = 5 } } 143 = { set_variable = { vpxx_th = 5 } } 144 = { set_variable = { vpxx_th = 5 } }
+		145 = { set_variable = { vpxx_th = 7 } } 146 = { set_variable = { vpxx_th = 7 } } 147 = { set_variable = { vpxx_th = 5 } } 148 = { set_variable = { vpxx_th = 5 } } 149 = { set_variable = { vpxx_th = 5 } } 150 = { set_variable = { vpxx_th = 5 } }
+		151 = { set_variable = { vpxx_th = 5 } } 152 = { set_variable = { vpxx_th = 5 } } 153 = { set_variable = { vpxx_th = 5 } } 154 = { set_variable = { vpxx_th = 5 } } 155 = { set_variable = { vpxx_th = 7 } } 156 = { set_variable = { vpxx_th = 7 } }
+		157 = { set_variable = { vpxx_th = 7 } } 158 = { set_variable = { vpxx_th = 7 } } 159 = { set_variable = { vpxx_th = 7 } } 160 = { set_variable = { vpxx_th = 7 } } 161 = { set_variable = { vpxx_th = 7 } } 162 = { set_variable = { vpxx_th = 7 } }
+		163 = { set_variable = { vpxx_th = 7 } } 164 = { set_variable = { vpxx_th = 7 } } 165 = { set_variable = { vpxx_th = 7 } } 166 = { set_variable = { vpxx_th = 7 } } 167 = { set_variable = { vpxx_th = 7 } } 168 = { set_variable = { vpxx_th = 7 } }
+		169 = { set_variable = { vpxx_th = 7 } } 170 = { set_variable = { vpxx_th = 7 } } 171 = { set_variable = { vpxx_th = 7 } } 172 = { set_variable = { vpxx_th = 7 } } 173 = { set_variable = { vpxx_th = 7 } } 174 = { set_variable = { vpxx_th = 7 } }
+		175 = { set_variable = { vpxx_th = 7 } } 176 = { set_variable = { vpxx_th = 7 } } 177 = { set_variable = { vpxx_th = 7 } } 178 = { set_variable = { vpxx_th = 7 } } 179 = { set_variable = { vpxx_th = 7 } } 180 = { set_variable = { vpxx_th = 7 } }
+		181 = { set_variable = { vpxx_th = 7 } } 182 = { set_variable = { vpxx_th = 7 } } 183 = { set_variable = { vpxx_th = 7 } } 184 = { set_variable = { vpxx_th = 7 } } 185 = { set_variable = { vpxx_th = 7 } } 186 = { set_variable = { vpxx_th = 7 } }
+		187 = { set_variable = { vpxx_th = 8 } } 188 = { set_variable = { vpxx_th = 7 } } 189 = { set_variable = { vpxx_th = 7 } } 190 = { set_variable = { vpxx_th = 7 } } 191 = { set_variable = { vpxx_th = 7 } } 192 = { set_variable = { vpxx_th = 7 } }
+		193 = { set_variable = { vpxx_th = 7 } } 194 = { set_variable = { vpxx_th = 7 } } 195 = { set_variable = { vpxx_th = 7 } } 196 = { set_variable = { vpxx_th = 7 } } 197 = { set_variable = { vpxx_th = 7 } } 198 = { set_variable = { vpxx_th = 7 } }
+		199 = { set_variable = { vpxx_th = 7 } } 200 = { set_variable = { vpxx_th = 7 } } 201 = { set_variable = { vpxx_th = 7 } } 202 = { set_variable = { vpxx_th = 7 } } 203 = { set_variable = { vpxx_th = 7 } } 204 = { set_variable = { vpxx_th = 7 } }
+		205 = { set_variable = { vpxx_th = 7 } } 206 = { set_variable = { vpxx_th = 7 } } 207 = { set_variable = { vpxx_th = 7 } } 208 = { set_variable = { vpxx_th = 7 } } 209 = { set_variable = { vpxx_th = 7 } } 210 = { set_variable = { vpxx_th = 7 } }
+		211 = { set_variable = { vpxx_th = 7 } } 212 = { set_variable = { vpxx_th = 7 } } 213 = { set_variable = { vpxx_th = 8 } } 214 = { set_variable = { vpxx_th = 8 } } 215 = { set_variable = { vpxx_th = 8 } } 216 = { set_variable = { vpxx_th = 8 } }
+		217 = { set_variable = { vpxx_th = 8 } } 218 = { set_variable = { vpxx_th = 8 } } 219 = { set_variable = { vpxx_th = 8 } } 220 = { set_variable = { vpxx_th = 10 } } 221 = { set_variable = { vpxx_th = 8 } } 222 = { set_variable = { vpxx_th = 10 } }
+		223 = { set_variable = { vpxx_th = 10 } } 224 = { set_variable = { vpxx_th = 9 } } 225 = { set_variable = { vpxx_th = 10 } } 226 = { set_variable = { vpxx_th = 9 } } 227 = { set_variable = { vpxx_th = 10 } } 228 = { set_variable = { vpxx_th = 10 } }
+		229 = { set_variable = { vpxx_th = 10 } } 230 = { set_variable = { vpxx_th = 10 } } 231 = { set_variable = { vpxx_th = 10 } } 232 = { set_variable = { vpxx_th = 10 } } 233 = { set_variable = { vpxx_th = 10 } } 234 = { set_variable = { vpxx_th = 10 } }
+		235 = { set_variable = { vpxx_th = 10 } } 236 = { set_variable = { vpxx_th = 10 } } 237 = { set_variable = { vpxx_th = 10 } } 238 = { set_variable = { vpxx_th = 10 } } 239 = { set_variable = { vpxx_th = 10 } } 240 = { set_variable = { vpxx_th = 10 } }
+		241 = { set_variable = { vpxx_th = 10 } } 242 = { set_variable = { vpxx_th = 10 } } 243 = { set_variable = { vpxx_th = 10 } } 244 = { set_variable = { vpxx_th = 10 } } 245 = { set_variable = { vpxx_th = 10 } } 246 = { set_variable = { vpxx_th = 10 } }
+		247 = { set_variable = { vpxx_th = 10 } } 248 = { set_variable = { vpxx_th = 10 } } 249 = { set_variable = { vpxx_th = 10 } } 250 = { set_variable = { vpxx_th = 10 } } 251 = { set_variable = { vpxx_th = 10 } } 252 = { set_variable = { vpxx_th = 10 } }
+		253 = { set_variable = { vpxx_th = 10 } } 254 = { set_variable = { vpxx_th = 10 } } 255 = { set_variable = { vpxx_th = 10 } } 256 = { set_variable = { vpxx_th = 10 } } 257 = { set_variable = { vpxx_th = 10 } } 258 = { set_variable = { vpxx_th = 10 } }
+		259 = { set_variable = { vpxx_th = 10 } } 260 = { set_variable = { vpxx_th = 10 } } 261 = { set_variable = { vpxx_th = 10 } } 262 = { set_variable = { vpxx_th = 10 } } 263 = { set_variable = { vpxx_th = 10 } } 264 = { set_variable = { vpxx_th = 10 } }
+		265 = { set_variable = { vpxx_th = 4 } } 266 = { set_variable = { vpxx_th = 10 } } 267 = { set_variable = { vpxx_th = 10 } } 268 = { set_variable = { vpxx_th = 10 } } 269 = { set_variable = { vpxx_th = 10 } } 270 = { set_variable = { vpxx_th = 15 } }
+		271 = { set_variable = { vpxx_th = 10 } } 272 = { set_variable = { vpxx_th = 10 } } 273 = { set_variable = { vpxx_th = 10 } } 274 = { set_variable = { vpxx_th = 10 } } 275 = { set_variable = { vpxx_th = 10 } } 276 = { set_variable = { vpxx_th = 10 } }
+		277 = { set_variable = { vpxx_th = 10 } } 278 = { set_variable = { vpxx_th = 10 } } 279 = { set_variable = { vpxx_th = 10 } } 280 = { set_variable = { vpxx_th = 10 } } 281 = { set_variable = { vpxx_th = 10 } } 282 = { set_variable = { vpxx_th = 10 } }
+		283 = { set_variable = { vpxx_th = 10 } } 284 = { set_variable = { vpxx_th = 5 } } 285 = { set_variable = { vpxx_th = 4 } } 286 = { set_variable = { vpxx_th = 4 } } 287 = { set_variable = { vpxx_th = 10 } } 288 = { set_variable = { vpxx_th = 10 } }
+		289 = { set_variable = { vpxx_th = 10 } } 290 = { set_variable = { vpxx_th = 10 } } 291 = { set_variable = { vpxx_th = 10 } } 292 = { set_variable = { vpxx_th = 10 } } 293 = { set_variable = { vpxx_th = 10 } } 294 = { set_variable = { vpxx_th = 10 } }
+		295 = { set_variable = { vpxx_th = 10 } } 296 = { set_variable = { vpxx_th = 9 } } 297 = { set_variable = { vpxx_th = 9 } } 298 = { set_variable = { vpxx_th = 9 } } 299 = { set_variable = { vpxx_th = 10 } } 300 = { set_variable = { vpxx_th = 10 } }
+		301 = { set_variable = { vpxx_th = 10 } } 302 = { set_variable = { vpxx_th = 9 } } 303 = { set_variable = { vpxx_th = 9 } } 304 = { set_variable = { vpxx_th = 9 } } 305 = { set_variable = { vpxx_th = 4 } } 306 = { set_variable = { vpxx_th = 9 } }
+		307 = { set_variable = { vpxx_th = 10 } } 308 = { set_variable = { vpxx_th = 10 } } 309 = { set_variable = { vpxx_th = 10 } } 310 = { set_variable = { vpxx_th = 10 } } 311 = { set_variable = { vpxx_th = 9 } } 312 = { set_variable = { vpxx_th = 9 } }
+		313 = { set_variable = { vpxx_th = 9 } } 314 = { set_variable = { vpxx_th = 9 } } 315 = { set_variable = { vpxx_th = 9 } } 316 = { set_variable = { vpxx_th = 9 } } 317 = { set_variable = { vpxx_th = 9 } } 318 = { set_variable = { vpxx_th = 9 } }
+		319 = { set_variable = { vpxx_th = 9 } } 320 = { set_variable = { vpxx_th = 9 } } 321 = { set_variable = { vpxx_th = 9 } } 322 = { set_variable = { vpxx_th = 9 } } 323 = { set_variable = { vpxx_th = 9 } } 324 = { set_variable = { vpxx_th = 9 } }
+		325 = { set_variable = { vpxx_th = 9 } } 326 = { set_variable = { vpxx_th = 9 } } 327 = { set_variable = { vpxx_th = 8 } } 328 = { set_variable = { vpxx_th = 9 } } 329 = { set_variable = { vpxx_th = 8 } } 330 = { set_variable = { vpxx_th = 9 } }
+		331 = { set_variable = { vpxx_th = 9 } } 332 = { set_variable = { vpxx_th = 9 } } 333 = { set_variable = { vpxx_th = 5 } } 334 = { set_variable = { vpxx_th = 9 } } 335 = { set_variable = { vpxx_th = 5 } } 336 = { set_variable = { vpxx_th = 9 } }
+		337 = { set_variable = { vpxx_th = 9 } } 338 = { set_variable = { vpxx_th = 9 } } 339 = { set_variable = { vpxx_th = 9 } } 340 = { set_variable = { vpxx_th = 9 } } 341 = { set_variable = { vpxx_th = 9 } } 342 = { set_variable = { vpxx_th = 9 } }
+		343 = { set_variable = { vpxx_th = 9 } } 344 = { set_variable = { vpxx_th = 9 } } 345 = { set_variable = { vpxx_th = 9 } } 346 = { set_variable = { vpxx_th = 9 } } 347 = { set_variable = { vpxx_th = 9 } } 348 = { set_variable = { vpxx_th = 9 } }
+		349 = { set_variable = { vpxx_th = 9 } } 350 = { set_variable = { vpxx_th = 9 } } 351 = { set_variable = { vpxx_th = 9 } } 352 = { set_variable = { vpxx_th = 9 } } 353 = { set_variable = { vpxx_th = 9 } } 354 = { set_variable = { vpxx_th = 9 } }
+		355 = { set_variable = { vpxx_th = 9 } } 356 = { set_variable = { vpxx_th = 9 } } 357 = { set_variable = { vpxx_th = 9 } } 358 = { set_variable = { vpxx_th = 9 } } 359 = { set_variable = { vpxx_th = 9 } } 360 = { set_variable = { vpxx_th = 9 } }
+		361 = { set_variable = { vpxx_th = 9 } } 362 = { set_variable = { vpxx_th = 9 } } 363 = { set_variable = { vpxx_th = 8 } } 364 = { set_variable = { vpxx_th = 9 } } 365 = { set_variable = { vpxx_th = 9 } } 366 = { set_variable = { vpxx_th = 8 } }
+		367 = { set_variable = { vpxx_th = 9 } } 368 = { set_variable = { vpxx_th = 9 } } 369 = { set_variable = { vpxx_th = 8 } } 370 = { set_variable = { vpxx_th = 8 } } 371 = { set_variable = { vpxx_th = 8 } } 372 = { set_variable = { vpxx_th = 8 } }
+		373 = { set_variable = { vpxx_th = 8 } } 374 = { set_variable = { vpxx_th = 8 } } 375 = { set_variable = { vpxx_th = 8 } } 376 = { set_variable = { vpxx_th = 8 } } 377 = { set_variable = { vpxx_th = 8 } } 378 = { set_variable = { vpxx_th = 8 } }
+		379 = { set_variable = { vpxx_th = 8 } } 380 = { set_variable = { vpxx_th = 8 } } 381 = { set_variable = { vpxx_th = 8 } } 382 = { set_variable = { vpxx_th = 8 } } 383 = { set_variable = { vpxx_th = 8 } } 384 = { set_variable = { vpxx_th = 8 } }
+		385 = { set_variable = { vpxx_th = 8 } } 386 = { set_variable = { vpxx_th = 8 } } 387 = { set_variable = { vpxx_th = 8 } } 388 = { set_variable = { vpxx_th = 8 } } 389 = { set_variable = { vpxx_th = 8 } } 390 = { set_variable = { vpxx_th = 8 } }
+		391 = { set_variable = { vpxx_th = 8 } } 392 = { set_variable = { vpxx_th = 8 } } 393 = { set_variable = { vpxx_th = 8 } } 394 = { set_variable = { vpxx_th = 8 } } 395 = { set_variable = { vpxx_th = 8 } } 396 = { set_variable = { vpxx_th = 8 } }
+		397 = { set_variable = { vpxx_th = 8 } } 398 = { set_variable = { vpxx_th = 15 } } 399 = { set_variable = { vpxx_th = 7 } } 400 = { set_variable = { vpxx_th = 7 } } 401 = { set_variable = { vpxx_th = 7 } } 402 = { set_variable = { vpxx_th = 7 } }
+		403 = { set_variable = { vpxx_th = 7 } } 404 = { set_variable = { vpxx_th = 7 } } 405 = { set_variable = { vpxx_th = 7 } } 406 = { set_variable = { vpxx_th = 7 } } 407 = { set_variable = { vpxx_th = 7 } } 408 = { set_variable = { vpxx_th = 7 } }
+		409 = { set_variable = { vpxx_th = 11 } } 410 = { set_variable = { vpxx_th = 11 } } 411 = { set_variable = { vpxx_th = 11 } } 412 = { set_variable = { vpxx_th = 11 } } 413 = { set_variable = { vpxx_th = 8 } } 414 = { set_variable = { vpxx_th = 11 } }
+		415 = { set_variable = { vpxx_th = 11 } } 416 = { set_variable = { vpxx_th = 11 } } 417 = { set_variable = { vpxx_th = 11 } } 418 = { set_variable = { vpxx_th = 11 } } 419 = { set_variable = { vpxx_th = 11 } } 420 = { set_variable = { vpxx_th = 11 } }
+		421 = { set_variable = { vpxx_th = 11 } } 422 = { set_variable = { vpxx_th = 11 } } 423 = { set_variable = { vpxx_th = 7 } } 424 = { set_variable = { vpxx_th = 2 } } 425 = { set_variable = { vpxx_th = 7 } } 426 = { set_variable = { vpxx_th = 11 } }
+		427 = { set_variable = { vpxx_th = 11 } } 428 = { set_variable = { vpxx_th = 11 } } 429 = { set_variable = { vpxx_th = 11 } } 430 = { set_variable = { vpxx_th = 12 } } 431 = { set_variable = { vpxx_th = 11 } } 432 = { set_variable = { vpxx_th = 11 } }
+		433 = { set_variable = { vpxx_th = 5 } } 434 = { set_variable = { vpxx_th = 12 } } 435 = { set_variable = { vpxx_th = 12 } } 436 = { set_variable = { vpxx_th = 11 } } 437 = { set_variable = { vpxx_th = 4 } } 438 = { set_variable = { vpxx_th = 11 } }
+		439 = { set_variable = { vpxx_th = 4 } } 440 = { set_variable = { vpxx_th = 11 } } 441 = { set_variable = { vpxx_th = 1 } } 442 = { set_variable = { vpxx_th = 4 } } 443 = { set_variable = { vpxx_th = 3 } } 444 = { set_variable = { vpxx_th = 11 } }
+		445 = { set_variable = { vpxx_th = 11 } } 446 = { set_variable = { vpxx_th = 3 } } 447 = { set_variable = { vpxx_th = 11 } } 448 = { set_variable = { vpxx_th = 3 } } 449 = { set_variable = { vpxx_th = 3 } } 450 = { set_variable = { vpxx_th = 3 } }
+		451 = { set_variable = { vpxx_th = 11 } } 452 = { set_variable = { vpxx_th = 11 } } 453 = { set_variable = { vpxx_th = 3 } } 454 = { set_variable = { vpxx_th = 3 } } 455 = { set_variable = { vpxx_th = 11 } } 456 = { set_variable = { vpxx_th = 11 } }
+		457 = { set_variable = { vpxx_th = 3 } } 458 = { set_variable = { vpxx_th = 11 } } 459 = { set_variable = { vpxx_th = 11 } } 460 = { set_variable = { vpxx_th = 11 } } 461 = { set_variable = { vpxx_th = 11 } } 462 = { set_variable = { vpxx_th = 11 } }
+		463 = { set_variable = { vpxx_th = 3 } } 464 = { set_variable = { vpxx_th = 11 } } 465 = { set_variable = { vpxx_th = 11 } } 466 = { set_variable = { vpxx_th = 7 } } 467 = { set_variable = { vpxx_th = 11 } } 468 = { set_variable = { vpxx_th = 3 } }
+		469 = { set_variable = { vpxx_th = 11 } } 470 = { set_variable = { vpxx_th = 11 } } 471 = { set_variable = { vpxx_th = 11 } } 472 = { set_variable = { vpxx_th = 3 } } 473 = { set_variable = { vpxx_th = 11 } } 474 = { set_variable = { vpxx_th = 5 } }
+		475 = { set_variable = { vpxx_th = 11 } } 476 = { set_variable = { vpxx_th = 11 } } 477 = { set_variable = { vpxx_th = 11 } } 478 = { set_variable = { vpxx_th = 11 } } 479 = { set_variable = { vpxx_th = 11 } } 480 = { set_variable = { vpxx_th = 11 } }
+		481 = { set_variable = { vpxx_th = 11 } } 482 = { set_variable = { vpxx_th = 11 } } 483 = { set_variable = { vpxx_th = 11 } } 484 = { set_variable = { vpxx_th = 11 } } 485 = { set_variable = { vpxx_th = 11 } } 486 = { set_variable = { vpxx_th = 7 } }
+		487 = { set_variable = { vpxx_th = 10 } } 488 = { set_variable = { vpxx_th = 7 } } 489 = { set_variable = { vpxx_th = 11 } } 490 = { set_variable = { vpxx_th = 11 } } 491 = { set_variable = { vpxx_th = 15 } } 492 = { set_variable = { vpxx_th = 11 } }
+		493 = { set_variable = { vpxx_th = 11 } } 494 = { set_variable = { vpxx_th = 11 } } 495 = { set_variable = { vpxx_th = 4 } } 496 = { set_variable = { vpxx_th = 13 } } 497 = { set_variable = { vpxx_th = 13 } } 498 = { set_variable = { vpxx_th = 13 } }
+		499 = { set_variable = { vpxx_th = 13 } } 500 = { set_variable = { vpxx_th = 13 } } 501 = { set_variable = { vpxx_th = 13 } } 502 = { set_variable = { vpxx_th = 13 } } 503 = { set_variable = { vpxx_th = 13 } } 504 = { set_variable = { vpxx_th = 13 } }
+		505 = { set_variable = { vpxx_th = 13 } } 506 = { set_variable = { vpxx_th = 13 } } 507 = { set_variable = { vpxx_th = 13 } } 508 = { set_variable = { vpxx_th = 13 } } 509 = { set_variable = { vpxx_th = 13 } } 510 = { set_variable = { vpxx_th = 13 } }
+		511 = { set_variable = { vpxx_th = 13 } } 512 = { set_variable = { vpxx_th = 13 } } 513 = { set_variable = { vpxx_th = 13 } } 514 = { set_variable = { vpxx_th = 13 } } 515 = { set_variable = { vpxx_th = 13 } } 516 = { set_variable = { vpxx_th = 13 } }
+		517 = { set_variable = { vpxx_th = 13 } } 518 = { set_variable = { vpxx_th = 13 } } 519 = { set_variable = { vpxx_th = 13 } } 520 = { set_variable = { vpxx_th = 13 } } 521 = { set_variable = { vpxx_th = 13 } } 522 = { set_variable = { vpxx_th = 13 } }
+		523 = { set_variable = { vpxx_th = 13 } } 524 = { set_variable = { vpxx_th = 13 } } 525 = { set_variable = { vpxx_th = 13 } } 526 = { set_variable = { vpxx_th = 12 } } 527 = { set_variable = { vpxx_th = 13 } } 528 = { set_variable = { vpxx_th = 13 } }
+		529 = { set_variable = { vpxx_th = 13 } } 530 = { set_variable = { vpxx_th = 13 } } 531 = { set_variable = { vpxx_th = 12 } } 532 = { set_variable = { vpxx_th = 12 } } 533 = { set_variable = { vpxx_th = 15 } } 534 = { set_variable = { vpxx_th = 12 } }
+		535 = { set_variable = { vpxx_th = 15 } } 536 = { set_variable = { vpxx_th = 12 } } 537 = { set_variable = { vpxx_th = 12 } } 538 = { set_variable = { vpxx_th = 12 } } 539 = { set_variable = { vpxx_th = 4 } } 540 = { set_variable = { vpxx_th = 12 } }
+		541 = { set_variable = { vpxx_th = 12 } } 542 = { set_variable = { vpxx_th = 4 } } 543 = { set_variable = { vpxx_th = 15 } } 544 = { set_variable = { vpxx_th = 12 } } 545 = { set_variable = { vpxx_th = 4 } } 546 = { set_variable = { vpxx_th = 15 } }
+		547 = { set_variable = { vpxx_th = 12 } } 548 = { set_variable = { vpxx_th = 12 } } 549 = { set_variable = { vpxx_th = 12 } } 550 = { set_variable = { vpxx_th = 4 } } 551 = { set_variable = { vpxx_th = 15 } } 552 = { set_variable = { vpxx_th = 12 } }
+		553 = { set_variable = { vpxx_th = 7 } } 554 = { set_variable = { vpxx_th = 12 } } 555 = { set_variable = { vpxx_th = 12 } } 556 = { set_variable = { vpxx_th = 12 } } 557 = { set_variable = { vpxx_th = 7 } } 558 = { set_variable = { vpxx_th = 12 } }
+		559 = { set_variable = { vpxx_th = 12 } } 560 = { set_variable = { vpxx_th = 12 } } 561 = { set_variable = { vpxx_th = 7 } } 562 = { set_variable = { vpxx_th = 12 } } 563 = { set_variable = { vpxx_th = 11 } } 564 = { set_variable = { vpxx_th = 12 } }
+		565 = { set_variable = { vpxx_th = 15 } } 566 = { set_variable = { vpxx_th = 7 } } 567 = { set_variable = { vpxx_th = 12 } } 568 = { set_variable = { vpxx_th = 15 } } 569 = { set_variable = { vpxx_th = 15 } } 570 = { set_variable = { vpxx_th = 12 } }
+		571 = { set_variable = { vpxx_th = 7 } } 572 = { set_variable = { vpxx_th = 12 } } 573 = { set_variable = { vpxx_th = 11 } } 574 = { set_variable = { vpxx_th = 12 } } 575 = { set_variable = { vpxx_th = 7 } } 576 = { set_variable = { vpxx_th = 8 } }
+		577 = { set_variable = { vpxx_th = 8 } } 578 = { set_variable = { vpxx_th = 12 } } 579 = { set_variable = { vpxx_th = 8 } } 580 = { set_variable = { vpxx_th = 8 } } 581 = { set_variable = { vpxx_th = 10 } } 582 = { set_variable = { vpxx_th = 12 } }
+		583 = { set_variable = { vpxx_th = 12 } } 584 = { set_variable = { vpxx_th = 10 } } 585 = { set_variable = { vpxx_th = 12 } } 586 = { set_variable = { vpxx_th = 12 } } 587 = { set_variable = { vpxx_th = 7 } } 588 = { set_variable = { vpxx_th = 12 } }
+		589 = { set_variable = { vpxx_th = 12 } } 590 = { set_variable = { vpxx_th = 8 } } 591 = { set_variable = { vpxx_th = 12 } } 592 = { set_variable = { vpxx_th = 12 } } 593 = { set_variable = { vpxx_th = 10 } } 594 = { set_variable = { vpxx_th = 11 } }
+		595 = { set_variable = { vpxx_th = 12 } } 596 = { set_variable = { vpxx_th = 12 } } 597 = { set_variable = { vpxx_th = 12 } } 598 = { set_variable = { vpxx_th = 12 } } 599 = { set_variable = { vpxx_th = 12 } } 600 = { set_variable = { vpxx_th = 12 } }
+		601 = { set_variable = { vpxx_th = 12 } } 602 = { set_variable = { vpxx_th = 12 } } 603 = { set_variable = { vpxx_th = 12 } } 604 = { set_variable = { vpxx_th = 12 } } 605 = { set_variable = { vpxx_th = 12 } } 606 = { set_variable = { vpxx_th = 12 } }
+		607 = { set_variable = { vpxx_th = 12 } } 608 = { set_variable = { vpxx_th = 12 } } 609 = { set_variable = { vpxx_th = 12 } } 610 = { set_variable = { vpxx_th = 12 } } 611 = { set_variable = { vpxx_th = 12 } } 612 = { set_variable = { vpxx_th = 12 } }
+		613 = { set_variable = { vpxx_th = 12 } } 614 = { set_variable = { vpxx_th = 8 } } 615 = { set_variable = { vpxx_th = 12 } } 616 = { set_variable = { vpxx_th = 12 } } 617 = { set_variable = { vpxx_th = 12 } } 618 = { set_variable = { vpxx_th = 12 } }
+		619 = { set_variable = { vpxx_th = 12 } } 620 = { set_variable = { vpxx_th = 15 } } 621 = { set_variable = { vpxx_th = 15 } } 622 = { set_variable = { vpxx_th = 13 } } 623 = { set_variable = { vpxx_th = 13 } } 624 = { set_variable = { vpxx_th = 7 } }
+		625 = { set_variable = { vpxx_th = 5 } } 626 = { set_variable = { vpxx_th = 5 } } 627 = { set_variable = { vpxx_th = 13 } } 628 = { set_variable = { vpxx_th = 5 } } 629 = { set_variable = { vpxx_th = 13 } } 630 = { set_variable = { vpxx_th = 7 } }
+		631 = { set_variable = { vpxx_th = 13 } } 632 = { set_variable = { vpxx_th = 4 } } 633 = { set_variable = { vpxx_th = 7 } } 634 = { set_variable = { vpxx_th = 13 } } 635 = { set_variable = { vpxx_th = 13 } } 636 = { set_variable = { vpxx_th = 13 } }
+		637 = { set_variable = { vpxx_th = 13 } } 638 = { set_variable = { vpxx_th = 13 } } 639 = { set_variable = { vpxx_th = 13 } } 640 = { set_variable = { vpxx_th = 13 } } 641 = { set_variable = { vpxx_th = 7 } } 642 = { set_variable = { vpxx_th = 5 } }
+		643 = { set_variable = { vpxx_th = 6 } } 644 = { set_variable = { vpxx_th = 6 } } 645 = { set_variable = { vpxx_th = 6 } } 646 = { set_variable = { vpxx_th = 6 } } 647 = { set_variable = { vpxx_th = 6 } } 648 = { set_variable = { vpxx_th = 6 } }
+		649 = { set_variable = { vpxx_th = 6 } } 650 = { set_variable = { vpxx_th = 6 } } 651 = { set_variable = { vpxx_th = 6 } } 652 = { set_variable = { vpxx_th = 6 } } 653 = { set_variable = { vpxx_th = 6 } } 654 = { set_variable = { vpxx_th = 6 } }
+		655 = { set_variable = { vpxx_th = 6 } } 656 = { set_variable = { vpxx_th = 6 } } 657 = { set_variable = { vpxx_th = 6 } } 658 = { set_variable = { vpxx_th = 6 } } 659 = { set_variable = { vpxx_th = 6 } } 660 = { set_variable = { vpxx_th = 6 } }
+		661 = { set_variable = { vpxx_th = 6 } } 662 = { set_variable = { vpxx_th = 6 } } 663 = { set_variable = { vpxx_th = 6 } } 664 = { set_variable = { vpxx_th = 6 } } 665 = { set_variable = { vpxx_th = 6 } } 666 = { set_variable = { vpxx_th = 6 } }
+		667 = { set_variable = { vpxx_th = 6 } } 668 = { set_variable = { vpxx_th = 6 } } 669 = { set_variable = { vpxx_th = 5 } } 670 = { set_variable = { vpxx_th = 6 } } 671 = { set_variable = { vpxx_th = 6 } } 672 = { set_variable = { vpxx_th = 6 } }
+		673 = { set_variable = { vpxx_th = 6 } } 674 = { set_variable = { vpxx_th = 6 } } 675 = { set_variable = { vpxx_th = 6 } } 676 = { set_variable = { vpxx_th = 6 } } 677 = { set_variable = { vpxx_th = 6 } } 678 = { set_variable = { vpxx_th = 6 } }
+		679 = { set_variable = { vpxx_th = 6 } } 680 = { set_variable = { vpxx_th = 6 } } 681 = { set_variable = { vpxx_th = 6 } } 682 = { set_variable = { vpxx_th = 6 } } 683 = { set_variable = { vpxx_th = 6 } } 684 = { set_variable = { vpxx_th = 6 } }
+		685 = { set_variable = { vpxx_th = 6 } } 686 = { set_variable = { vpxx_th = 6 } } 687 = { set_variable = { vpxx_th = 6 } } 688 = { set_variable = { vpxx_th = 6 } } 689 = { set_variable = { vpxx_th = 6 } } 690 = { set_variable = { vpxx_th = 6 } }
+		691 = { set_variable = { vpxx_th = 6 } } 692 = { set_variable = { vpxx_th = 6 } } 693 = { set_variable = { vpxx_th = 5 } } 694 = { set_variable = { vpxx_th = 5 } } 695 = { set_variable = { vpxx_th = 5 } } 696 = { set_variable = { vpxx_th = 5 } }
+		697 = { set_variable = { vpxx_th = 5 } } 698 = { set_variable = { vpxx_th = 5 } } 699 = { set_variable = { vpxx_th = 5 } } 700 = { set_variable = { vpxx_th = 5 } } 701 = { set_variable = { vpxx_th = 5 } } 702 = { set_variable = { vpxx_th = 5 } }
+		703 = { set_variable = { vpxx_th = 5 } } 704 = { set_variable = { vpxx_th = 5 } } 705 = { set_variable = { vpxx_th = 7 } } 706 = { set_variable = { vpxx_th = 7 } } 707 = { set_variable = { vpxx_th = 7 } } 708 = { set_variable = { vpxx_th = 7 } }
+		709 = { set_variable = { vpxx_th = 7 } } 710 = { set_variable = { vpxx_th = 7 } } 711 = { set_variable = { vpxx_th = 7 } } 712 = { set_variable = { vpxx_th = 7 } } 713 = { set_variable = { vpxx_th = 7 } } 714 = { set_variable = { vpxx_th = 6 } }
+		715 = { set_variable = { vpxx_th = 6 } } 716 = { set_variable = { vpxx_th = 6 } } 717 = { set_variable = { vpxx_th = 6 } } 718 = { set_variable = { vpxx_th = 6 } } 719 = { set_variable = { vpxx_th = 6 } } 720 = { set_variable = { vpxx_th = 6 } }
+		721 = { set_variable = { vpxx_th = 6 } } 722 = { set_variable = { vpxx_th = 6 } } 723 = { set_variable = { vpxx_th = 6 } } 724 = { set_variable = { vpxx_th = 6 } } 725 = { set_variable = { vpxx_th = 6 } } 726 = { set_variable = { vpxx_th = 6 } }
+		727 = { set_variable = { vpxx_th = 6 } } 728 = { set_variable = { vpxx_th = 7 } } 729 = { set_variable = { vpxx_th = 7 } } 730 = { set_variable = { vpxx_th = 13 } } 731 = { set_variable = { vpxx_th = 13 } } 732 = { set_variable = { vpxx_th = 13 } }
+		733 = { set_variable = { vpxx_th = 14 } } 734 = { set_variable = { vpxx_th = 13 } } 735 = { set_variable = { vpxx_th = 13 } } 736 = { set_variable = { vpxx_th = 13 } } 737 = { set_variable = { vpxx_th = 13 } } 738 = { set_variable = { vpxx_th = 13 } }
+		739 = { set_variable = { vpxx_th = 13 } } 740 = { set_variable = { vpxx_th = 13 } } 741 = { set_variable = { vpxx_th = 14 } } 742 = { set_variable = { vpxx_th = 14 } } 743 = { set_variable = { vpxx_th = 14 } } 744 = { set_variable = { vpxx_th = 14 } }
+		745 = { set_variable = { vpxx_th = 14 } } 746 = { set_variable = { vpxx_th = 14 } } 747 = { set_variable = { vpxx_th = 14 } } 748 = { set_variable = { vpxx_th = 14 } } 749 = { set_variable = { vpxx_th = 15 } } 750 = { set_variable = { vpxx_th = 14 } }
+		751 = { set_variable = { vpxx_th = 14 } } 752 = { set_variable = { vpxx_th = 13 } } 753 = { set_variable = { vpxx_th = 1 } } 754 = { set_variable = { vpxx_th = 1 } } 755 = { set_variable = { vpxx_th = 1 } } 756 = { set_variable = { vpxx_th = 1 } }
+		757 = { set_variable = { vpxx_th = 1 } } 758 = { set_variable = { vpxx_th = 1 } } 759 = { set_variable = { vpxx_th = 1 } } 760 = { set_variable = { vpxx_th = 1 } } 761 = { set_variable = { vpxx_th = 1 } } 762 = { set_variable = { vpxx_th = 1 } }
+		763 = { set_variable = { vpxx_th = 1 } } 764 = { set_variable = { vpxx_th = 1 } } 765 = { set_variable = { vpxx_th = 1 } } 766 = { set_variable = { vpxx_th = 1 } } 767 = { set_variable = { vpxx_th = 1 } } 768 = { set_variable = { vpxx_th = 1 } }
+		769 = { set_variable = { vpxx_th = 1 } } 770 = { set_variable = { vpxx_th = 1 } } 771 = { set_variable = { vpxx_th = 1 } } 772 = { set_variable = { vpxx_th = 1 } } 773 = { set_variable = { vpxx_th = 1 } } 774 = { set_variable = { vpxx_th = 1 } }
+		775 = { set_variable = { vpxx_th = 1 } } 776 = { set_variable = { vpxx_th = 1 } } 777 = { set_variable = { vpxx_th = 1 } } 778 = { set_variable = { vpxx_th = 1 } } 779 = { set_variable = { vpxx_th = 1 } } 780 = { set_variable = { vpxx_th = 1 } }
+		781 = { set_variable = { vpxx_th = 1 } } 782 = { set_variable = { vpxx_th = 1 } } 783 = { set_variable = { vpxx_th = 1 } } 784 = { set_variable = { vpxx_th = 1 } } 785 = { set_variable = { vpxx_th = 1 } } 786 = { set_variable = { vpxx_th = 1 } }
+		787 = { set_variable = { vpxx_th = 1 } } 788 = { set_variable = { vpxx_th = 1 } } 789 = { set_variable = { vpxx_th = 1 } } 790 = { set_variable = { vpxx_th = 1 } } 791 = { set_variable = { vpxx_th = 1 } } 792 = { set_variable = { vpxx_th = 1 } }
+		793 = { set_variable = { vpxx_th = 1 } } 794 = { set_variable = { vpxx_th = 1 } } 795 = { set_variable = { vpxx_th = 1 } } 796 = { set_variable = { vpxx_th = 1 } } 797 = { set_variable = { vpxx_th = 1 } } 798 = { set_variable = { vpxx_th = 1 } }
+		799 = { set_variable = { vpxx_th = 1 } } 800 = { set_variable = { vpxx_th = 1 } } 801 = { set_variable = { vpxx_th = 13 } } 802 = { set_variable = { vpxx_th = 13 } } 803 = { set_variable = { vpxx_th = 1 } } 804 = { set_variable = { vpxx_th = 1 } }
+		805 = { set_variable = { vpxx_th = 1 } } 806 = { set_variable = { vpxx_th = 1 } } 807 = { set_variable = { vpxx_th = 1 } } 808 = { set_variable = { vpxx_th = 1 } } 809 = { set_variable = { vpxx_th = 1 } } 810 = { set_variable = { vpxx_th = 1 } }
+		811 = { set_variable = { vpxx_th = 1 } } 812 = { set_variable = { vpxx_th = 7 } } 813 = { set_variable = { vpxx_th = 12 } } 814 = { set_variable = { vpxx_th = 1 } } 815 = { set_variable = { vpxx_th = 1 } } 816 = { set_variable = { vpxx_th = 13 } }
+		817 = { set_variable = { vpxx_th = 15 } } 818 = { set_variable = { vpxx_th = 15 } } 819 = { set_variable = { vpxx_th = 15 } } 820 = { set_variable = { vpxx_th = 15 } } 821 = { set_variable = { vpxx_th = 15 } } 822 = { set_variable = { vpxx_th = 15 } }
+		823 = { set_variable = { vpxx_th = 15 } } 824 = { set_variable = { vpxx_th = 15 } } 825 = { set_variable = { vpxx_th = 15 } } 826 = { set_variable = { vpxx_th = 15 } } 827 = { set_variable = { vpxx_th = 12 } } 828 = { set_variable = { vpxx_th = 2 } }
+		829 = { set_variable = { vpxx_th = 2 } } 830 = { set_variable = { vpxx_th = 2 } } 831 = { set_variable = { vpxx_th = 2 } } 832 = { set_variable = { vpxx_th = 2 } } 833 = { set_variable = { vpxx_th = 2 } } 834 = { set_variable = { vpxx_th = 2 } }
+		835 = { set_variable = { vpxx_th = 2 } } 836 = { set_variable = { vpxx_th = 2 } } 837 = { set_variable = { vpxx_th = 2 } } 838 = { set_variable = { vpxx_th = 2 } } 839 = { set_variable = { vpxx_th = 2 } } 840 = { set_variable = { vpxx_th = 2 } }
+		841 = { set_variable = { vpxx_th = 2 } } 842 = { set_variable = { vpxx_th = 2 } } 843 = { set_variable = { vpxx_th = 2 } } 844 = { set_variable = { vpxx_th = 2 } } 845 = { set_variable = { vpxx_th = 2 } } 846 = { set_variable = { vpxx_th = 2 } }
+		847 = { set_variable = { vpxx_th = 2 } } 848 = { set_variable = { vpxx_th = 2 } } 849 = { set_variable = { vpxx_th = 2 } } 850 = { set_variable = { vpxx_th = 2 } } 851 = { set_variable = { vpxx_th = 2 } } 852 = { set_variable = { vpxx_th = 2 } }
+		853 = { set_variable = { vpxx_th = 2 } } 854 = { set_variable = { vpxx_th = 2 } } 855 = { set_variable = { vpxx_th = 2 } } 856 = { set_variable = { vpxx_th = 2 } } 857 = { set_variable = { vpxx_th = 4 } } 858 = { set_variable = { vpxx_th = 2 } }
+		859 = { set_variable = { vpxx_th = 2 } } 860 = { set_variable = { vpxx_th = 2 } } 861 = { set_variable = { vpxx_th = 2 } } 862 = { set_variable = { vpxx_th = 2 } } 863 = { set_variable = { vpxx_th = 15 } } 864 = { set_variable = { vpxx_th = 2 } }
+		865 = { set_variable = { vpxx_th = 2 } } 866 = { set_variable = { vpxx_th = 2 } } 867 = { set_variable = { vpxx_th = 2 } } 868 = { set_variable = { vpxx_th = 2 } } 869 = { set_variable = { vpxx_th = 2 } } 870 = { set_variable = { vpxx_th = 3 } }
+		871 = { set_variable = { vpxx_th = 3 } } 872 = { set_variable = { vpxx_th = 3 } } 873 = { set_variable = { vpxx_th = 3 } } 874 = { set_variable = { vpxx_th = 3 } } 875 = { set_variable = { vpxx_th = 3 } } 876 = { set_variable = { vpxx_th = 3 } }
+		877 = { set_variable = { vpxx_th = 3 } } 878 = { set_variable = { vpxx_th = 3 } } 879 = { set_variable = { vpxx_th = 3 } } 880 = { set_variable = { vpxx_th = 3 } } 881 = { set_variable = { vpxx_th = 4 } } 882 = { set_variable = { vpxx_th = 3 } }
+		883 = { set_variable = { vpxx_th = 3 } } 884 = { set_variable = { vpxx_th = 3 } } 885 = { set_variable = { vpxx_th = 3 } } 886 = { set_variable = { vpxx_th = 3 } } 887 = { set_variable = { vpxx_th = 3 } } 888 = { set_variable = { vpxx_th = 3 } }
+		889 = { set_variable = { vpxx_th = 3 } } 890 = { set_variable = { vpxx_th = 3 } } 891 = { set_variable = { vpxx_th = 3 } } 892 = { set_variable = { vpxx_th = 3 } } 893 = { set_variable = { vpxx_th = 3 } } 894 = { set_variable = { vpxx_th = 3 } }
+		895 = { set_variable = { vpxx_th = 3 } } 896 = { set_variable = { vpxx_th = 3 } } 897 = { set_variable = { vpxx_th = 3 } } 898 = { set_variable = { vpxx_th = 3 } } 899 = { set_variable = { vpxx_th = 3 } } 900 = { set_variable = { vpxx_th = 3 } }
+		901 = { set_variable = { vpxx_th = 3 } } 902 = { set_variable = { vpxx_th = 3 } } 903 = { set_variable = { vpxx_th = 3 } } 904 = { set_variable = { vpxx_th = 3 } } 905 = { set_variable = { vpxx_th = 3 } } 906 = { set_variable = { vpxx_th = 3 } }
+		907 = { set_variable = { vpxx_th = 3 } } 908 = { set_variable = { vpxx_th = 15 } } 909 = { set_variable = { vpxx_th = 5 } } 910 = { set_variable = { vpxx_th = 5 } } 911 = { set_variable = { vpxx_th = 3 } } 912 = { set_variable = { vpxx_th = 3 } }
+		913 = { set_variable = { vpxx_th = 3 } } 914 = { set_variable = { vpxx_th = 3 } } 915 = { set_variable = { vpxx_th = 3 } } 916 = { set_variable = { vpxx_th = 3 } } 917 = { set_variable = { vpxx_th = 3 } } 918 = { set_variable = { vpxx_th = 8 } }
+		919 = { set_variable = { vpxx_th = 8 } } 920 = { set_variable = { vpxx_th = 8 } } 921 = { set_variable = { vpxx_th = 9 } } 922 = { set_variable = { vpxx_th = 9 } } 923 = { set_variable = { vpxx_th = 9 } } 924 = { set_variable = { vpxx_th = 10 } }
+		925 = { set_variable = { vpxx_th = 10 } } 926 = { set_variable = { vpxx_th = 10 } } 927 = { set_variable = { vpxx_th = 10 } } 928 = { set_variable = { vpxx_th = 10 } } 929 = { set_variable = { vpxx_th = 4 } } 930 = { set_variable = { vpxx_th = 13 } }
+		931 = { set_variable = { vpxx_th = 13 } } 932 = { set_variable = { vpxx_th = 7 } } 933 = { set_variable = { vpxx_th = 7 } } 934 = { set_variable = { vpxx_th = 7 } } 935 = { set_variable = { vpxx_th = 7 } } 936 = { set_variable = { vpxx_th = 13 } }
+		937 = { set_variable = { vpxx_th = 10 } } 938 = { set_variable = { vpxx_th = 10 } } 939 = { set_variable = { vpxx_th = 12 } } 940 = { set_variable = { vpxx_th = 10 } } 941 = { set_variable = { vpxx_th = 14 } } 942 = { set_variable = { vpxx_th = 15 } }
+		943 = { set_variable = { vpxx_th = 12 } } 944 = { set_variable = { vpxx_th = 4 } } 945 = { set_variable = { vpxx_th = 4 } } 946 = { set_variable = { vpxx_th = 4 } } 947 = { set_variable = { vpxx_th = 4 } } 948 = { set_variable = { vpxx_th = 4 } }
+		949 = { set_variable = { vpxx_th = 3 } } 950 = { set_variable = { vpxx_th = 3 } } 951 = { set_variable = { vpxx_th = 7 } } 952 = { set_variable = { vpxx_th = 7 } } 953 = { set_variable = { vpxx_th = 3 } } 954 = { set_variable = { vpxx_th = 3 } }
+		955 = { set_variable = { vpxx_th = 4 } } 956 = { set_variable = { vpxx_th = 4 } } 957 = { set_variable = { vpxx_th = 4 } } 958 = { set_variable = { vpxx_th = 4 } } 959 = { set_variable = { vpxx_th = 4 } } 960 = { set_variable = { vpxx_th = 4 } }
+		961 = { set_variable = { vpxx_th = 4 } } 962 = { set_variable = { vpxx_th = 4 } } 963 = { set_variable = { vpxx_th = 4 } } 964 = { set_variable = { vpxx_th = 4 } } 965 = { set_variable = { vpxx_th = 4 } } 966 = { set_variable = { vpxx_th = 4 } }
+		967 = { set_variable = { vpxx_th = 4 } } 968 = { set_variable = { vpxx_th = 4 } } 969 = { set_variable = { vpxx_th = 4 } } 970 = { set_variable = { vpxx_th = 4 } } 971 = { set_variable = { vpxx_th = 4 } } 972 = { set_variable = { vpxx_th = 4 } }
+		973 = { set_variable = { vpxx_th = 4 } } 974 = { set_variable = { vpxx_th = 5 } } 975 = { set_variable = { vpxx_th = 10 } } 976 = { set_variable = { vpxx_th = 7 } } 977 = { set_variable = { vpxx_th = 7 } } 978 = { set_variable = { vpxx_th = 7 } }
+		979 = { set_variable = { vpxx_th = 7 } } 980 = { set_variable = { vpxx_th = 11 } } 981 = { set_variable = { vpxx_th = 11 } } 982 = { set_variable = { vpxx_th = 11 } } 983 = { set_variable = { vpxx_th = 11 } } 984 = { set_variable = { vpxx_th = 11 } }
+		985 = { set_variable = { vpxx_th = 11 } } 986 = { set_variable = { vpxx_th = 11 } } 987 = { set_variable = { vpxx_th = 11 } } 988 = { set_variable = { vpxx_th = 11 } } 989 = { set_variable = { vpxx_th = 11 } } 990 = { set_variable = { vpxx_th = 11 } }
+		991 = { set_variable = { vpxx_th = 11 } } 992 = { set_variable = { vpxx_th = 7 } } 993 = { set_variable = { vpxx_th = 11 } } 994 = { set_variable = { vpxx_th = 7 } } 995 = { set_variable = { vpxx_th = 7 } } 996 = { set_variable = { vpxx_th = 5 } }
+		997 = { set_variable = { vpxx_th = 5 } } 998 = { set_variable = { vpxx_th = 5 } } 999 = { set_variable = { vpxx_th = 5 } } 1000 = { set_variable = { vpxx_th = 4 } } 1001 = { set_variable = { vpxx_th = 9 } } 1002 = { set_variable = { vpxx_th = 9 } }
+		1003 = { set_variable = { vpxx_th = 9 } } 1004 = { set_variable = { vpxx_th = 9 } } 1005 = { set_variable = { vpxx_th = 3 } } 1006 = { set_variable = { vpxx_th = 3 } } 1007 = { set_variable = { vpxx_th = 2 } } 1008 = { set_variable = { vpxx_th = 1 } }
+		1009 = { set_variable = { vpxx_th = 2 } } 1010 = { set_variable = { vpxx_th = 15 } } 1011 = { set_variable = { vpxx_th = 6 } } 1012 = { set_variable = { vpxx_th = 5 } } 1013 = { set_variable = { vpxx_th = 5 } } 1014 = { set_variable = { vpxx_th = 5 } }
+		1015 = { set_variable = { vpxx_th = 12 } } 1016 = { set_variable = { vpxx_th = 13 } } 1017 = { set_variable = { vpxx_th = 5 } } 1018 = { set_variable = { vpxx_th = 5 } } 1019 = { set_variable = { vpxx_th = 10 } } 1020 = { set_variable = { vpxx_th = 10 } }
+		1021 = { set_variable = { vpxx_th = 3 } } 1022 = { set_variable = { vpxx_th = 3 } } 1023 = { set_variable = { vpxx_th = 3 } } 1024 = { set_variable = { vpxx_th = 3 } } 1025 = { set_variable = { vpxx_th = 3 } } 1026 = { set_variable = { vpxx_th = 3 } }
+		1027 = { set_variable = { vpxx_th = 3 } } 1028 = { set_variable = { vpxx_th = 3 } } 1029 = { set_variable = { vpxx_th = 3 } } 1030 = { set_variable = { vpxx_th = 5 } } 1031 = { set_variable = { vpxx_th = 3 } } 1032 = { set_variable = { vpxx_th = 7 } }
+		1033 = { set_variable = { vpxx_th = 7 } } 1034 = { set_variable = { vpxx_th = 7 } } 1035 = { set_variable = { vpxx_th = 7 } } 1036 = { set_variable = { vpxx_th = 7 } } 1037 = { set_variable = { vpxx_th = 7 } } 1038 = { set_variable = { vpxx_th = 7 } }
+		1039 = { set_variable = { vpxx_th = 7 } } 1040 = { set_variable = { vpxx_th = 4 } } 1041 = { set_variable = { vpxx_th = 4 } } 1042 = { set_variable = { vpxx_th = 4 } } 1043 = { set_variable = { vpxx_th = 5 } } 1044 = { set_variable = { vpxx_th = 5 } }
+		1045 = { set_variable = { vpxx_th = 10 } } 1046 = { set_variable = { vpxx_th = 10 } } 1047 = { set_variable = { vpxx_th = 10 } } 1048 = { set_variable = { vpxx_th = 10 } } 1049 = { set_variable = { vpxx_th = 10 } } 1050 = { set_variable = { vpxx_th = 10 } }
+		1051 = { set_variable = { vpxx_th = 5 } } 1052 = { set_variable = { vpxx_th = 5 } } 1053 = { set_variable = { vpxx_th = 5 } } 1054 = { set_variable = { vpxx_th = 5 } } 1055 = { set_variable = { vpxx_th = 4 } } 1056 = { set_variable = { vpxx_th = 4 } }
+		1057 = { set_variable = { vpxx_th = 4 } } 1058 = { set_variable = { vpxx_th = 5 } } 1059 = { set_variable = { vpxx_th = 4 } } 1060 = { set_variable = { vpxx_th = 4 } } 1061 = { set_variable = { vpxx_th = 4 } } 1062 = { set_variable = { vpxx_th = 5 } }
+		1063 = { set_variable = { vpxx_th = 11 } } 1064 = { set_variable = { vpxx_th = 6 } } 1065 = { set_variable = { vpxx_th = 6 } } 1066 = { set_variable = { vpxx_th = 6 } } 1067 = { set_variable = { vpxx_th = 6 } } 1068 = { set_variable = { vpxx_th = 6 } }
+		1069 = { set_variable = { vpxx_th = 6 } } 1070 = { set_variable = { vpxx_th = 6 } } 1071 = { set_variable = { vpxx_th = 6 } } 1072 = { set_variable = { vpxx_th = 12 } } 1073 = { set_variable = { vpxx_th = 7 } } 1074 = { set_variable = { vpxx_th = 5 } }
+		1075 = { set_variable = { vpxx_th = 5 } } 1076 = { set_variable = { vpxx_th = 5 } } 1077 = { set_variable = { vpxx_th = 7 } } 1078 = { set_variable = { vpxx_th = 7 } } 1079 = { set_variable = { vpxx_th = 4 } } 1080 = { set_variable = { vpxx_th = 4 } }
+		1081 = { set_variable = { vpxx_th = 7 } } 1082 = { set_variable = { vpxx_th = 7 } } 1083 = { set_variable = { vpxx_th = 1 } } 1084 = { set_variable = { vpxx_th = 1 } } 1085 = { set_variable = { vpxx_th = 5 } } 1086 = { set_variable = { vpxx_th = 5 } }
+		1087 = { set_variable = { vpxx_th = 5 } } 1088 = { set_variable = { vpxx_th = 5 } } 1089 = { set_variable = { vpxx_th = 5 } } 1090 = { set_variable = { vpxx_th = 5 } } 1091 = { set_variable = { vpxx_th = 5 } } 1092 = { set_variable = { vpxx_th = 5 } }
+		1093 = { set_variable = { vpxx_th = 5 } } 1094 = { set_variable = { vpxx_th = 5 } } 1095 = { set_variable = { vpxx_th = 12 } } 1096 = { set_variable = { vpxx_th = 12 } } 1097 = { set_variable = { vpxx_th = 12 } } 1098 = { set_variable = { vpxx_th = 5 } }
+		1099 = { set_variable = { vpxx_th = 12 } } 1100 = { set_variable = { vpxx_th = 8 } } 1101 = { set_variable = { vpxx_th = 8 } } 1102 = { set_variable = { vpxx_th = 8 } } 1103 = { set_variable = { vpxx_th = 7 } } 1104 = { set_variable = { vpxx_th = 7 } }
+		1105 = { set_variable = { vpxx_th = 7 } } 1106 = { set_variable = { vpxx_th = 12 } } 1107 = { set_variable = { vpxx_th = 6 } } 1108 = { set_variable = { vpxx_th = 8 } } 1109 = { set_variable = { vpxx_th = 12 } } 1110 = { set_variable = { vpxx_th = 5 } }
+		1111 = { set_variable = { vpxx_th = 5 } } 1112 = { set_variable = { vpxx_th = 5 } } 1113 = { set_variable = { vpxx_th = 13 } } 1114 = { set_variable = { vpxx_th = 13 } } 1115 = { set_variable = { vpxx_th = 15 } } 1116 = { set_variable = { vpxx_th = 15 } }
+		1117 = { set_variable = { vpxx_th = 15 } } 1118 = { set_variable = { vpxx_th = 6 } } 1119 = { set_variable = { vpxx_th = 7 } } 1120 = { set_variable = { vpxx_th = 7 } } 1121 = { set_variable = { vpxx_th = 2 } } 1122 = { set_variable = { vpxx_th = 7 } }
+		1123 = { set_variable = { vpxx_th = 7 } } 1124 = { set_variable = { vpxx_th = 7 } } 1125 = { set_variable = { vpxx_th = 6 } } 1126 = { set_variable = { vpxx_th = 6 } } 1127 = { set_variable = { vpxx_th = 6 } } 1128 = { set_variable = { vpxx_th = 6 } }
+		1129 = { set_variable = { vpxx_th = 5 } } 1130 = { set_variable = { vpxx_th = 6 } } 1131 = { set_variable = { vpxx_th = 6 } } 1132 = { set_variable = { vpxx_th = 6 } } 1133 = { set_variable = { vpxx_th = 6 } } 1134 = { set_variable = { vpxx_th = 6 } }
+		1135 = { set_variable = { vpxx_th = 6 } } 1136 = { set_variable = { vpxx_th = 6 } } 1137 = { set_variable = { vpxx_th = 6 } } 1138 = { set_variable = { vpxx_th = 7 } } 1139 = { set_variable = { vpxx_th = 7 } } 1140 = { set_variable = { vpxx_th = 6 } }
+		1141 = { set_variable = { vpxx_th = 7 } } 1142 = { set_variable = { vpxx_th = 7 } } 1143 = { set_variable = { vpxx_th = 7 } } 1144 = { set_variable = { vpxx_th = 7 } } 1145 = { set_variable = { vpxx_th = 7 } } 1146 = { set_variable = { vpxx_th = 7 } }
+		1147 = { set_variable = { vpxx_th = 7 } } 1148 = { set_variable = { vpxx_th = 7 } } 1149 = { set_variable = { vpxx_th = 7 } } 1150 = { set_variable = { vpxx_th = 7 } } 1151 = { set_variable = { vpxx_th = 7 } } 1152 = { set_variable = { vpxx_th = 11 } }
+		1153 = { set_variable = { vpxx_th = 11 } } 1154 = { set_variable = { vpxx_th = 11 } } 1155 = { set_variable = { vpxx_th = 12 } } 1156 = { set_variable = { vpxx_th = 12 } } 1157 = { set_variable = { vpxx_th = 12 } } 1158 = { set_variable = { vpxx_th = 12 } }
+		1159 = { set_variable = { vpxx_th = 1 } } 1160 = { set_variable = { vpxx_th = 1 } } 1161 = { set_variable = { vpxx_th = 1 } } 1162 = { set_variable = { vpxx_th = 1 } } 1163 = { set_variable = { vpxx_th = 8 } } 1164 = { set_variable = { vpxx_th = 8 } }
+		1165 = { set_variable = { vpxx_th = 8 } } 1166 = { set_variable = { vpxx_th = 9 } } 1167 = { set_variable = { vpxx_th = 8 } } 1168 = { set_variable = { vpxx_th = 6 } } 1169 = { set_variable = { vpxx_th = 4 } } 1170 = { set_variable = { vpxx_th = 6 } }
+		1171 = { set_variable = { vpxx_th = 11 } } 1172 = { set_variable = { vpxx_th = 6 } } 1173 = { set_variable = { vpxx_th = 6 } } 1174 = { set_variable = { vpxx_th = 6 } } 1175 = { set_variable = { vpxx_th = 8 } } 1176 = { set_variable = { vpxx_th = 8 } }
+		1177 = { set_variable = { vpxx_th = 8 } } 1178 = { set_variable = { vpxx_th = 8 } } 1179 = { set_variable = { vpxx_th = 8 } } 1180 = { set_variable = { vpxx_th = 6 } } 1181 = { set_variable = { vpxx_th = 6 } } 1182 = { set_variable = { vpxx_th = 1 } }
+		1183 = { set_variable = { vpxx_th = 10 } } 1184 = { set_variable = { vpxx_th = 10 } } 1185 = { set_variable = { vpxx_th = 13 } } 1186 = { set_variable = { vpxx_th = 6 } } 1187 = { set_variable = { vpxx_th = 6 } } 1188 = { set_variable = { vpxx_th = 6 } }
+		1189 = { set_variable = { vpxx_th = 6 } } 1190 = { set_variable = { vpxx_th = 4 } } 1191 = { set_variable = { vpxx_th = 4 } } 1192 = { set_variable = { vpxx_th = 4 } } 1193 = { set_variable = { vpxx_th = 4 } } 1194 = { set_variable = { vpxx_th = 4 } }
+		1195 = { set_variable = { vpxx_th = 4 } } 1196 = { set_variable = { vpxx_th = 4 } } 1197 = { set_variable = { vpxx_th = 4 } } 1198 = { set_variable = { vpxx_th = 8 } } 1199 = { set_variable = { vpxx_th = 12 } } 1200 = { set_variable = { vpxx_th = 12 } }
+		1201 = { set_variable = { vpxx_th = 12 } } 1202 = { set_variable = { vpxx_th = 8 } } 1203 = { set_variable = { vpxx_th = 8 } } 1204 = { set_variable = { vpxx_th = 8 } } 1205 = { set_variable = { vpxx_th = 7 } } 1206 = { set_variable = { vpxx_th = 7 } }
+		1207 = { set_variable = { vpxx_th = 11 } } 1208 = { set_variable = { vpxx_th = 11 } } 1209 = { set_variable = { vpxx_th = 15 } } 1210 = { set_variable = { vpxx_th = 15 } } 1211 = { set_variable = { vpxx_th = 2 } } 1212 = { set_variable = { vpxx_th = 1 } }
+		1213 = { set_variable = { vpxx_th = 2 } } 1214 = { set_variable = { vpxx_th = 10 } } 1215 = { set_variable = { vpxx_th = 15 } } 1216 = { set_variable = { vpxx_th = 15 } } 1217 = { set_variable = { vpxx_th = 15 } } 1218 = { set_variable = { vpxx_th = 15 } }
+		1219 = { set_variable = { vpxx_th = 15 } } 1220 = { set_variable = { vpxx_th = 15 } } 1221 = { set_variable = { vpxx_th = 14 } } 1222 = { set_variable = { vpxx_th = 10 } } 1223 = { set_variable = { vpxx_th = 10 } } 1224 = { set_variable = { vpxx_th = 10 } }
+		1225 = { set_variable = { vpxx_th = 15 } } 1226 = { set_variable = { vpxx_th = 13 } } 1227 = { set_variable = { vpxx_th = 13 } } 1228 = { set_variable = { vpxx_th = 13 } } 1229 = { set_variable = { vpxx_th = 13 } } 1230 = { set_variable = { vpxx_th = 13 } }
+		1231 = { set_variable = { vpxx_th = 13 } } 1232 = { set_variable = { vpxx_th = 13 } } 1233 = { set_variable = { vpxx_th = 13 } } 1234 = { set_variable = { vpxx_th = 13 } } 1235 = { set_variable = { vpxx_th = 13 } } 1236 = { set_variable = { vpxx_th = 13 } }
+		1237 = { set_variable = { vpxx_th = 13 } } 1238 = { set_variable = { vpxx_th = 13 } } 1239 = { set_variable = { vpxx_th = 13 } } 1240 = { set_variable = { vpxx_th = 1 } } 1241 = { set_variable = { vpxx_th = 7 } } 1242 = { set_variable = { vpxx_th = 10 } }
+		1243 = { set_variable = { vpxx_th = 7 } } 1244 = { set_variable = { vpxx_th = 7 } } 1245 = { set_variable = { vpxx_th = 7 } } 1246 = { set_variable = { vpxx_th = 7 } } 1247 = { set_variable = { vpxx_th = 5 } } 1248 = { set_variable = { vpxx_th = 5 } }
+		1249 = { set_variable = { vpxx_th = 5 } } 1250 = { set_variable = { vpxx_th = 5 } }
+	}
+}
+
+# 写一个州的地图帧：输入 temp vsid、vfv。已经有颜色的州不再覆盖
+vpxx_put = {
+	if = {
+		limit = { check_variable = { vsid < 625.5 } }
+		if = { limit = { check_variable = { vpxx_fa^vsid < 1.5 } } set_variable = { vpxx_fa^vsid = vfv } }
+	}
+	else = {
+		set_temp_variable = { vsj = vsid } subtract_from_temp_variable = { vsj = 625 }
+		if = { limit = { check_variable = { vpxx_fb^vsj < 1.5 } } set_variable = { vpxx_fb^vsj = vfv } }
+	}
+}
+
+# 扩展州所在大区计数（决定哪些页签出现）：输入 temp vsid
+vpxx_count = {
+	set_variable = { global.vpxx_t = 0 }
+	var:vsid = { set_variable = { global.vpxx_t = vpxx_th } }
+	set_temp_variable = { vt = global.vpxx_t } subtract_from_temp_variable = { vt = 1 }
+	if = { limit = { check_variable = { vt > -1 } } add_to_variable = { vpxx_thn^vt = 1 } }
+}
+
+# 打开弹窗（本国的选举系统里点按钮调用）
+vpxx_open_window = {
+	vpxx_th_init = yes
+	set_country_flag = vpxx_open
+	if = { limit = { NOT = { check_variable = { vpxx_cur > -1 } } } set_variable = { vpxx_cur = 0 } }
+	vpxx_fill = yes
+}
+
+# 按本国所属的选举系统填弹窗数据，再排页签
+vpxx_fill = {
+	vpxx_th_init = yes
+	clear_array = vpxx_fa resize_array = { array = vpxx_fa value = 0 size = 626 }
+	clear_array = vpxx_fb resize_array = { array = vpxx_fb value = 0 size = 626 }
+	clear_array = vpxx_thn resize_array = { array = vpxx_thn value = 0 size = 15 }
+	if = { limit = { has_country_flag = vpx_on } vpxx_fill_vpx = yes }
+	else_if = { limit = { has_country_flag = VEL_CHI_on } VEL_CHI_xfill = yes }
+	else_if = { limit = { has_country_flag = VEL_USA_on } VEL_USA_xfill = yes }
+	else_if = { limit = { has_country_flag = VEL_TAI_on } VEL_TAI_xfill = yes }
+	vpxx_tabs = yes
+}
+
+# 页签只排有扩展州的大区；当前大区没有了就换到第一个有的
+vpxx_tabs = {
+	clear_array = vpxx_tx resize_array = { array = vpxx_tx value = 20 size = 15 }
+	clear_array = vpxx_ty resize_array = { array = vpxx_ty value = 74 size = 15 }
+	set_temp_variable = { vn = 0 } set_temp_variable = { vfirst = -1 }
+	for_loop_effect = { start = 0 end = 15 value = vk
+		if = {
+			limit = { check_variable = { vpxx_thn^vk > 0 } }
+			if = { limit = { check_variable = { vfirst < 0 } } set_temp_variable = { vfirst = vk } }
+			set_temp_variable = { vcol = vn } set_temp_variable = { vrow = 0 }
+			if = { limit = { check_variable = { vcol > 6.5 } } subtract_from_temp_variable = { vcol = 7 } set_temp_variable = { vrow = 1 } }
+			if = { limit = { check_variable = { vcol > 6.5 } } subtract_from_temp_variable = { vcol = 7 } set_temp_variable = { vrow = 2 } }
+			set_variable = { vpxx_tx^vk = vcol } multiply_variable = { vpxx_tx^vk = 156 } add_to_variable = { vpxx_tx^vk = 20 }
+			set_variable = { vpxx_ty^vk = vrow } multiply_variable = { vpxx_ty^vk = 32 } add_to_variable = { vpxx_ty^vk = 74 }
+			add_to_temp_variable = { vn = 1 }
+		}
+	}
+	set_temp_variable = { vcur = vpxx_cur }
+	if = { limit = { check_variable = { vpxx_thn^vcur < 1 } check_variable = { vfirst > -1 } } set_variable = { vpxx_cur = vfirst } }
+}
+
+# 点了地图或列表里的州：选中它所在的选区
+vpxx_pick = {
+	set_variable = { vpxx_psid = vclick }
+	if = { limit = { has_country_flag = vpx_on } vpxx_pick_vpx = yes }
+	else_if = { limit = { has_country_flag = VEL_CHI_on } VEL_CHI_xpick = yes }
+	else_if = { limit = { has_country_flag = VEL_USA_on } VEL_USA_xpick = yes }
+	else_if = { limit = { has_country_flag = VEL_TAI_on } VEL_TAI_xpick = yes }
+}
+
+vpxx_pick_vpx = {
+	set_temp_variable = { vhit = -1 }
+	for_loop_effect = { start = 0 end = vpx_nst value = vi if = { limit = { check_variable = { vhit < 0 } check_variable = { vpx_st^vi = vclick } } set_temp_variable = { vhit = vpx_sr^vi } } }
+	if = { limit = { check_variable = { vhit > -1 } } set_variable = { vpx_sel = vhit } add_to_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
+}
+
+vpxx_fill_vpx = {
+	for_loop_effect = { start = 0 end = vpx_nst value = vi
+		set_temp_variable = { vsid = vpx_st^vi } set_temp_variable = { vr = vpx_sr^vi }
+		set_temp_variable = { vfv = vpx_frame^vr } vpxx_put = yes
+	}
+	for_loop_effect = { start = vpx_R0 end = vpx_R value = vr
+		set_temp_variable = { vsid = vpx_xsid^vr }
+		if = { limit = { check_variable = { vsid > 0 } } vpxx_count = yes }
+	}
+	# 列表：席位多的在前（同席位按人口）
+	clear_temp_array = vused
+	resize_temp_array = { array = vused value = 0 size = vpx_R }
+	clear_array = vpxx_l_r resize_array = { array = vpxx_l_r value = 0 size = 12 }
+	clear_array = vpxx_l_sid resize_array = { array = vpxx_l_sid value = 0 size = 12 }
+	clear_array = vpxx_l_sw resize_array = { array = vpxx_l_sw value = 1 size = 12 }
+	clear_array = vpxx_l_seat resize_array = { array = vpxx_l_seat value = 0 size = 12 }
+	for_loop_effect = { start = 0 end = 12 value = vj
+		set_temp_variable = { vbk = -1 } set_temp_variable = { vbj = -1 }
+		for_loop_effect = { start = vpx_R0 end = vpx_R value = vr
+			if = {
+				limit = { check_variable = { vpx_xsid^vr > 0 } check_variable = { vused^vr = 0 } }
+				set_temp_variable = { vkey = vpx_rd^vr } multiply_temp_variable = { vkey = 200 } add_to_temp_variable = { vkey = vpx_rw^vr }
+				if = { limit = { check_variable = { vkey > vbk } } set_temp_variable = { vbk = vkey } set_temp_variable = { vbj = vr } }
+			}
+		}
+		if = {
+			limit = { check_variable = { vbj > -0.5 } }
+			set_temp_variable = { vused^vbj = 1 }
+			set_variable = { vpxx_l_r^vj = vbj } add_to_variable = { vpxx_l_r^vj = 1 }
+			set_variable = { vpxx_l_sid^vj = vpx_xsid^vbj } set_variable = { vpxx_l_sw^vj = vpx_lead^vbj } set_variable = { vpxx_l_seat^vj = vpx_rd^vbj }
+		}
+	}
+	set_variable = { vpxx_d_v_1 = vpx_s_v_1 } set_variable = { vpxx_d_b_1 = vpx_s_b_1 } set_variable = { vpxx_d_e_1 = vpx_s_e_1 }
+	set_variable = { vpxx_d_v_2 = vpx_s_v_2 } set_variable = { vpxx_d_b_2 = vpx_s_b_2 } set_variable = { vpxx_d_e_2 = vpx_s_e_2 }
+	set_variable = { vpxx_d_v_3 = vpx_s_v_3 } set_variable = { vpxx_d_b_3 = vpx_s_b_3 } set_variable = { vpxx_d_e_3 = vpx_s_e_3 }
+	set_variable = { vpxx_d_v_4 = vpx_s_v_4 } set_variable = { vpxx_d_b_4 = vpx_s_b_4 } set_variable = { vpxx_d_e_4 = vpx_s_e_4 }
+	set_variable = { vpxx_d_v_5 = vpx_s_v_5 } set_variable = { vpxx_d_b_5 = vpx_s_b_5 } set_variable = { vpxx_d_e_5 = vpx_s_e_5 }
+	set_variable = { vpxx_d_v_6 = vpx_s_v_6 } set_variable = { vpxx_d_b_6 = vpx_s_b_6 } set_variable = { vpxx_d_e_6 = vpx_s_e_6 }
+	set_variable = { vpxx_d_occf = vpx_s_occf } set_variable = { vpxx_d_occ = vpx_s_occ } set_variable = { vpxx_d_seats = vpx_s_seats }
+	set_variable = { vpxx_d_has = vpx_s_has } set_variable = { vpxx_d_cpct = vpx_s_cpct } set_variable = { vpxx_sid = vpx_sel_sid } set_variable = { vpxx_d_sel = vpx_sel }
+	set_variable = { vpxx_xn = vpx_xn } set_variable = { vpxx_E = vpx_E }
+}

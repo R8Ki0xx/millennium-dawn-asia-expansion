@@ -446,6 +446,7 @@ scripted_gui = {
 			vpx_effline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_headline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_termline_visible = { check_variable = { vpx_tab = 2 } }
+			vpx_extline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_notehdr_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_desc_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_legend_visible = { check_variable = { vpx_tab = 2 } }
@@ -539,6 +540,7 @@ scripted_gui = {
 			vpx_sw_3_click_enabled = { check_variable = { vpx_sw_r^3 > 0 } }
 			vpx_sw_4_click_enabled = { check_variable = { vpx_sw_r^4 > 0 } }
 			vpx_sw_5_click_enabled = { check_variable = { vpx_sw_r^5 > 0 } }
+			vpx_xbtn_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_xn > 0 } }
 		}
 		properties = {
 			vpx_m_0 = { frame = vpx_frame^0 }
@@ -976,71 +978,72 @@ scripted_gui = {
 			vpx_view1_click = { set_variable = { vpx_view = 1 } vpx_refresh_all = yes }
 			vpx_view2_click = { set_variable = { vpx_view = 2 } vpx_refresh_all = yes }
 			vpx_rally_click = { add_political_power = -25 vpx_rally = yes }
+			vpx_xbtn_click = { vpxx_open_window = yes }
 			vpx_r_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
-			vpx_l_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
 			vpx_r_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
-			vpx_l_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
 			vpx_r_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
-			vpx_l_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
 			vpx_r_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
-			vpx_l_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
 			vpx_r_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
-			vpx_l_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
 			vpx_r_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
-			vpx_l_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
 			vpx_r_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
-			vpx_l_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
 			vpx_r_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
-			vpx_l_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
 			vpx_r_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
-			vpx_l_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
 			vpx_r_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
-			vpx_l_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
 			vpx_r_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
-			vpx_l_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
 			vpx_r_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
-			vpx_l_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
 			vpx_r_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
-			vpx_l_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
 			vpx_r_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
-			vpx_l_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
 			vpx_r_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
-			vpx_l_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
 			vpx_r_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
-			vpx_l_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
 			vpx_r_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
-			vpx_l_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
 			vpx_r_17_click = { set_variable = { vpx_sel = 18 } vpx_refresh_sel = yes }
-			vpx_l_17_click = { set_variable = { vpx_sel = 18 } vpx_refresh_sel = yes }
 			vpx_r_18_click = { set_variable = { vpx_sel = 19 } vpx_refresh_sel = yes }
-			vpx_l_18_click = { set_variable = { vpx_sel = 19 } vpx_refresh_sel = yes }
 			vpx_r_19_click = { set_variable = { vpx_sel = 20 } vpx_refresh_sel = yes }
-			vpx_l_19_click = { set_variable = { vpx_sel = 20 } vpx_refresh_sel = yes }
 			vpx_r_20_click = { set_variable = { vpx_sel = 21 } vpx_refresh_sel = yes }
-			vpx_l_20_click = { set_variable = { vpx_sel = 21 } vpx_refresh_sel = yes }
 			vpx_r_21_click = { set_variable = { vpx_sel = 22 } vpx_refresh_sel = yes }
-			vpx_l_21_click = { set_variable = { vpx_sel = 22 } vpx_refresh_sel = yes }
 			vpx_r_22_click = { set_variable = { vpx_sel = 23 } vpx_refresh_sel = yes }
-			vpx_l_22_click = { set_variable = { vpx_sel = 23 } vpx_refresh_sel = yes }
 			vpx_r_23_click = { set_variable = { vpx_sel = 24 } vpx_refresh_sel = yes }
-			vpx_l_23_click = { set_variable = { vpx_sel = 24 } vpx_refresh_sel = yes }
 			vpx_r_24_click = { set_variable = { vpx_sel = 25 } vpx_refresh_sel = yes }
-			vpx_l_24_click = { set_variable = { vpx_sel = 25 } vpx_refresh_sel = yes }
 			vpx_r_25_click = { set_variable = { vpx_sel = 26 } vpx_refresh_sel = yes }
-			vpx_l_25_click = { set_variable = { vpx_sel = 26 } vpx_refresh_sel = yes }
 			vpx_r_26_click = { set_variable = { vpx_sel = 27 } vpx_refresh_sel = yes }
-			vpx_l_26_click = { set_variable = { vpx_sel = 27 } vpx_refresh_sel = yes }
 			vpx_r_27_click = { set_variable = { vpx_sel = 28 } vpx_refresh_sel = yes }
-			vpx_l_27_click = { set_variable = { vpx_sel = 28 } vpx_refresh_sel = yes }
 			vpx_r_28_click = { set_variable = { vpx_sel = 29 } vpx_refresh_sel = yes }
-			vpx_l_28_click = { set_variable = { vpx_sel = 29 } vpx_refresh_sel = yes }
 			vpx_r_29_click = { set_variable = { vpx_sel = 30 } vpx_refresh_sel = yes }
-			vpx_l_29_click = { set_variable = { vpx_sel = 30 } vpx_refresh_sel = yes }
 			vpx_r_30_click = { set_variable = { vpx_sel = 31 } vpx_refresh_sel = yes }
-			vpx_l_30_click = { set_variable = { vpx_sel = 31 } vpx_refresh_sel = yes }
 			vpx_r_31_click = { set_variable = { vpx_sel = 32 } vpx_refresh_sel = yes }
-			vpx_l_31_click = { set_variable = { vpx_sel = 32 } vpx_refresh_sel = yes }
 			vpx_r_32_click = { set_variable = { vpx_sel = 33 } vpx_refresh_sel = yes }
+			vpx_l_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
+			vpx_l_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
+			vpx_l_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
+			vpx_l_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
+			vpx_l_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
+			vpx_l_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
+			vpx_l_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
+			vpx_l_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
+			vpx_l_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
+			vpx_l_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
+			vpx_l_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
+			vpx_l_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
+			vpx_l_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
+			vpx_l_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
+			vpx_l_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
+			vpx_l_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
+			vpx_l_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
+			vpx_l_17_click = { set_variable = { vpx_sel = 18 } vpx_refresh_sel = yes }
+			vpx_l_18_click = { set_variable = { vpx_sel = 19 } vpx_refresh_sel = yes }
+			vpx_l_19_click = { set_variable = { vpx_sel = 20 } vpx_refresh_sel = yes }
+			vpx_l_20_click = { set_variable = { vpx_sel = 21 } vpx_refresh_sel = yes }
+			vpx_l_21_click = { set_variable = { vpx_sel = 22 } vpx_refresh_sel = yes }
+			vpx_l_22_click = { set_variable = { vpx_sel = 23 } vpx_refresh_sel = yes }
+			vpx_l_23_click = { set_variable = { vpx_sel = 24 } vpx_refresh_sel = yes }
+			vpx_l_24_click = { set_variable = { vpx_sel = 25 } vpx_refresh_sel = yes }
+			vpx_l_25_click = { set_variable = { vpx_sel = 26 } vpx_refresh_sel = yes }
+			vpx_l_26_click = { set_variable = { vpx_sel = 27 } vpx_refresh_sel = yes }
+			vpx_l_27_click = { set_variable = { vpx_sel = 28 } vpx_refresh_sel = yes }
+			vpx_l_28_click = { set_variable = { vpx_sel = 29 } vpx_refresh_sel = yes }
+			vpx_l_29_click = { set_variable = { vpx_sel = 30 } vpx_refresh_sel = yes }
+			vpx_l_30_click = { set_variable = { vpx_sel = 31 } vpx_refresh_sel = yes }
+			vpx_l_31_click = { set_variable = { vpx_sel = 32 } vpx_refresh_sel = yes }
 			vpx_l_32_click = { set_variable = { vpx_sel = 33 } vpx_refresh_sel = yes }
 			vpx_sw_0_click = { set_variable = { vpx_sel = vpx_sw_r^0 } vpx_refresh_sel = yes }
 			vpx_sw_1_click = { set_variable = { vpx_sel = vpx_sw_r^1 } vpx_refresh_sel = yes }

@@ -105,7 +105,35 @@ vpx_init_PAK = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_PAK = yes
 	vpx_setup = yes
+}
+
+# 巴基斯坦：新核心领土机制的本土原值
+vpx_ext_data_PAK = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 9 }
+	set_variable = { vpx_S0 = 217 }
+	set_variable = { vpx_P0 = 0 }
+	set_variable = { vpx_D0 = 207 }
+	set_variable = { vpx_nst0 = 13 }
+	set_variable = { vpx_nbs = 12 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 0.663 } add_to_array = { vpx_rw0 = 0.021 } add_to_array = { vpx_rw0 = 13.363 } add_to_array = { vpx_rw0 = 2.552 } add_to_array = { vpx_rw0 = 3.554 } add_to_array = { vpx_rw0 = 13.316 } add_to_array = { vpx_rw0 = 40.103 } add_to_array = { vpx_rw0 = 3.415 }
+	add_to_array = { vpx_rw0 = 23.012 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 416 } add_to_array = { vpx_bs = 417 } add_to_array = { vpx_bs = 418 } add_to_array = { vpx_bs = 419 } add_to_array = { vpx_bs = 420 } add_to_array = { vpx_bs = 421 } add_to_array = { vpx_bs = 422 } add_to_array = { vpx_bs = 426 } add_to_array = { vpx_bs = 563 } add_to_array = { vpx_bs = 573 } add_to_array = { vpx_bs = 594 } add_to_array = { vpx_bs = 1171 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.3 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.3 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 9 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 9 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -114,6 +142,11 @@ vpx_enable_PAK = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_PAK = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_PAK = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_PAK = yes set_variable = { vpx_xsig = -1 } }
 }

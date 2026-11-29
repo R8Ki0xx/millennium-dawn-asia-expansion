@@ -233,6 +233,7 @@ guiTypes = {
 		buttonType = { name = "vb_chi_bh_31" spriteType = "GFX_VEL_box_hit" position = { x = 602 y = 305 } pdx_tooltip = "VEL_CHI_tt_r32" }
 			}
 		}
+		buttonType = { name = "vb_chi_xbtn" spriteType = "GFX_button_221x34" position = { x = 24 y = 230 } buttonFont = "hoi_16mbs" buttonText = "VEL_CHI_xbtn" pdx_tooltip = "VEL_CHI_tt_xbtn" }
 		iconType = { name = "vb_chi_ls_0" spriteType = "GFX_VEL_CHI_swatch" position = { x = 20 y = 640 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vb_chi_lt_0" position = { x = 44 y = 638 } font = "hoi_16mbs" text = "VEL_CHI_li_1" maxWidth = 105 maxHeight = 20 fixedsize = yes }
 		buttonType = { name = "vb_chi_lb_0" spriteType = "GFX_VEL_rowl_hit" position = { x = 18 y = 638 } pdx_tooltip = "VEL_CHI_tt_r1" }

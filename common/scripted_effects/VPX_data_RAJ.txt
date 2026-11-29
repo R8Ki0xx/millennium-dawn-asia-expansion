@@ -164,7 +164,40 @@ vpx_init_RAJ = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_RAJ = yes
 	vpx_setup = yes
+}
+
+# 印度：新核心领土机制的本土原值
+vpx_ext_data_RAJ = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 31 }
+	set_variable = { vpx_S0 = 543 }
+	set_variable = { vpx_P0 = 0 }
+	set_variable = { vpx_D0 = 543 }
+	set_variable = { vpx_nst0 = 47 }
+	set_variable = { vpx_nbs = 45 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 0.95 } add_to_array = { vpx_rw0 = 0.023 } add_to_array = { vpx_rw0 = 0.519 } add_to_array = { vpx_rw0 = 2.326 } add_to_array = { vpx_rw0 = 8.017 } add_to_array = { vpx_rw0 = 0.954 } add_to_array = { vpx_rw0 = 5.721 } add_to_array = { vpx_rw0 = 14.817 }
+	add_to_array = { vpx_rw0 = 0.196 } add_to_array = { vpx_rw0 = 2.54 } add_to_array = { vpx_rw0 = 0.121 } add_to_array = { vpx_rw0 = 9.012 } add_to_array = { vpx_rw0 = 7.16 } add_to_array = { vpx_rw0 = 0.221 } add_to_array = { vpx_rw0 = 0.224 } add_to_array = { vpx_rw0 = 0.19 }
+	add_to_array = { vpx_rw0 = 7.122 } add_to_array = { vpx_rw0 = 3.652 } add_to_array = { vpx_rw0 = 2.76 } add_to_array = { vpx_rw0 = 0.305 } add_to_array = { vpx_rw0 = 0.085 } add_to_array = { vpx_rw0 = 5.192 } add_to_array = { vpx_rw0 = 2.142 } add_to_array = { vpx_rw0 = 3.358 }
+	add_to_array = { vpx_rw0 = 4.718 } add_to_array = { vpx_rw0 = 2.31 } add_to_array = { vpx_rw0 = 2.821 } add_to_array = { vpx_rw0 = 3.89 } add_to_array = { vpx_rw0 = 2.353 } add_to_array = { vpx_rw0 = 6.276 } add_to_array = { vpx_rw0 = 0.029 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 427 } add_to_array = { vpx_bs = 428 } add_to_array = { vpx_bs = 429 } add_to_array = { vpx_bs = 431 } add_to_array = { vpx_bs = 432 } add_to_array = { vpx_bs = 436 } add_to_array = { vpx_bs = 438 } add_to_array = { vpx_bs = 440 } add_to_array = { vpx_bs = 444 } add_to_array = { vpx_bs = 445 } add_to_array = { vpx_bs = 447 } add_to_array = { vpx_bs = 451 }
+	add_to_array = { vpx_bs = 452 } add_to_array = { vpx_bs = 455 } add_to_array = { vpx_bs = 456 } add_to_array = { vpx_bs = 458 } add_to_array = { vpx_bs = 459 } add_to_array = { vpx_bs = 460 } add_to_array = { vpx_bs = 461 } add_to_array = { vpx_bs = 462 } add_to_array = { vpx_bs = 464 } add_to_array = { vpx_bs = 465 } add_to_array = { vpx_bs = 467 } add_to_array = { vpx_bs = 469 }
+	add_to_array = { vpx_bs = 470 } add_to_array = { vpx_bs = 471 } add_to_array = { vpx_bs = 473 } add_to_array = { vpx_bs = 475 } add_to_array = { vpx_bs = 476 } add_to_array = { vpx_bs = 477 } add_to_array = { vpx_bs = 478 } add_to_array = { vpx_bs = 479 } add_to_array = { vpx_bs = 980 } add_to_array = { vpx_bs = 981 } add_to_array = { vpx_bs = 982 } add_to_array = { vpx_bs = 984 }
+	add_to_array = { vpx_bs = 985 } add_to_array = { vpx_bs = 986 } add_to_array = { vpx_bs = 987 } add_to_array = { vpx_bs = 988 } add_to_array = { vpx_bs = 989 } add_to_array = { vpx_bs = 990 } add_to_array = { vpx_bs = 991 } add_to_array = { vpx_bs = 993 } add_to_array = { vpx_bs = 1063 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.3 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.05 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 0.35 } add_to_array = { vpx_xelse = 0.15 } add_to_array = { vpx_xelse = 0.1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 31 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 31 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -173,6 +206,11 @@ vpx_enable_RAJ = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_RAJ = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_RAJ = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_RAJ = yes set_variable = { vpx_xsig = -1 } }
 }

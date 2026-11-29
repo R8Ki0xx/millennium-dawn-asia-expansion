@@ -53,9 +53,9 @@ VEL_CHI_apply_roc_ly = {
 	# 新兴政党的席位并入“其他”（立法院沿用固定的五个席次变量）
 	add_to_variable = { TAI_ly_pfp = VEL_CHI_seat^5 }
 	add_to_variable = { TAI_ly_pfp = VEL_CHI_seat^6 }
-	# v3.45：被占领的区域没有立委，其余席次按比例放大回 225 席（立法院的其余机制都按 225 席算）
+	# v3.45：地图上的总席位可能少于 225（有地区不参选）或多于 225（新核心领土加席），按比例折算回 225 席（立法院的其余机制都按 225 席算）
 	if = {
-		limit = { check_variable = { VEL_CHI_tot_eff > 0 } check_variable = { VEL_CHI_tot_eff < 225 } }
+		limit = { check_variable = { VEL_CHI_tot_eff > 0 } NOT = { check_variable = { VEL_CHI_tot_eff = 225 } } }
 		set_temp_variable = { vel_lk = 225 }
 		divide_temp_variable = { vel_lk = VEL_CHI_tot_eff }
 		multiply_variable = { TAI_ly_kmt = vel_lk } round_variable = TAI_ly_kmt

@@ -202,7 +202,39 @@ vpx_init_JAP = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_JAP = yes
 	vpx_setup = yes
+}
+
+# 日本：新核心领土机制的本土原值
+vpx_ext_data_JAP = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 47 }
+	set_variable = { vpx_S0 = 480 }
+	set_variable = { vpx_P0 = 180 }
+	set_variable = { vpx_D0 = 300 }
+	set_variable = { vpx_nst0 = 48 }
+	set_variable = { vpx_nbs = 11 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 4.241 } add_to_array = { vpx_rw0 = 1.428 } add_to_array = { vpx_rw0 = 1.735 } add_to_array = { vpx_rw0 = 2.295 } add_to_array = { vpx_rw0 = 0.928 } add_to_array = { vpx_rw0 = 0.689 } add_to_array = { vpx_rw0 = 1.111 } add_to_array = { vpx_rw0 = 0.635 }
+	add_to_array = { vpx_rw0 = 0.905 } add_to_array = { vpx_rw0 = 2.835 } add_to_array = { vpx_rw0 = 0.472 } add_to_array = { vpx_rw0 = 5.374 } add_to_array = { vpx_rw0 = 2.072 } add_to_array = { vpx_rw0 = 5.242 } add_to_array = { vpx_rw0 = 0.914 } add_to_array = { vpx_rw0 = 1.071 }
+	add_to_array = { vpx_rw0 = 0.894 } add_to_array = { vpx_rw0 = 0.573 } add_to_array = { vpx_rw0 = 3.886 } add_to_array = { vpx_rw0 = 0.352 } add_to_array = { vpx_rw0 = 0.153 } add_to_array = { vpx_rw0 = 0.653 } add_to_array = { vpx_rw0 = 2.212 } add_to_array = { vpx_rw0 = 7.167 }
+	add_to_array = { vpx_rw0 = 3.174 } add_to_array = { vpx_rw0 = 0.336 } add_to_array = { vpx_rw0 = 2.894 } add_to_array = { vpx_rw0 = 3.198 } add_to_array = { vpx_rw0 = 6.2 } add_to_array = { vpx_rw0 = 25.441 } add_to_array = { vpx_rw0 = 0.514 } add_to_array = { vpx_rw0 = 0.315 }
+	add_to_array = { vpx_rw0 = 2.604 } add_to_array = { vpx_rw0 = 0.845 } add_to_array = { vpx_rw0 = 0.776 } add_to_array = { vpx_rw0 = 0.727 } add_to_array = { vpx_rw0 = 0.915 } add_to_array = { vpx_rw0 = 0.239 } add_to_array = { vpx_rw0 = 0.547 } add_to_array = { vpx_rw0 = 0.169 }
+	add_to_array = { vpx_rw0 = 1.771 } add_to_array = { vpx_rw0 = 0.147 } add_to_array = { vpx_rw0 = 0.223 } add_to_array = { vpx_rw0 = 0.326 } add_to_array = { vpx_rw0 = 0.353 } add_to_array = { vpx_rw0 = 0.001 } add_to_array = { vpx_rw0 = 0.445 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 609 } add_to_array = { vpx_bs = 610 } add_to_array = { vpx_bs = 611 } add_to_array = { vpx_bs = 612 } add_to_array = { vpx_bs = 613 } add_to_array = { vpx_bs = 615 } add_to_array = { vpx_bs = 616 } add_to_array = { vpx_bs = 617 } add_to_array = { vpx_bs = 618 } add_to_array = { vpx_bs = 619 } add_to_array = { vpx_bs = 939 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 47 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 47 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -211,6 +243,11 @@ vpx_enable_JAP = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_JAP = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_JAP = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_JAP = yes set_variable = { vpx_xsig = -1 } }
 }

@@ -21,58 +21,6 @@ scripted_gui = {
 		visible = { has_country_flag = vpx_open has_country_flag = vpx_on original_tag = KOR }
 		ai_enabled = { always = no }
 		triggers = {
-			vpx_m_0_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_1_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_2_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_3_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_4_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_5_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_6_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_7_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_8_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_9_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_10_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_11_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_12_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_13_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_14_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_15_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_m_16_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_overlay_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_0_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_1_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_2_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_3_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_4_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_5_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_6_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_7_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_8_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_9_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_10_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_11_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_12_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_13_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_14_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_15_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_msel_16_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_9_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_3_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_2_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_12_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_14_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_7_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_4_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_10_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_16_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_11_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_1_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_0_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_5_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_8_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_6_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_15_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_r_13_visible = { check_variable = { vpx_tab = 1 } }
 			vpx_ls_0_visible = { check_variable = { vpx_tab = 1 } }
 			vpx_lt_0_visible = { check_variable = { vpx_tab = 1 } }
 			vpx_l_0_visible = { check_variable = { vpx_tab = 1 } }
@@ -350,6 +298,7 @@ scripted_gui = {
 			vpx_effline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_headline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_termline_visible = { check_variable = { vpx_tab = 2 } }
+			vpx_extline_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_notehdr_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_desc_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_legend_visible = { check_variable = { vpx_tab = 2 } }
@@ -441,8 +390,246 @@ scripted_gui = {
 			vpx_sw_3_click_enabled = { check_variable = { vpx_sw_r^3 > 0 } }
 			vpx_sw_4_click_enabled = { check_variable = { vpx_sw_r^4 > 0 } }
 			vpx_sw_5_click_enabled = { check_variable = { vpx_sw_r^5 > 0 } }
+			vpx_xbtn_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_xn > 0 } }
+			vpx_m_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_m_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_msel_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_r_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_overlay_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 0 } }
+			vpx_um_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_0_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_1_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_2_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_3_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_4_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_5_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_6_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_7_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_8_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_9_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_10_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_11_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_12_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_13_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_14_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_15_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_16_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_um_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_umsel_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ur_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_uoverlay_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_17_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_18_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_19_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_20_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_21_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_22_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_23_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_24_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_25_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_26_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_ls_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_lt_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
+			vpx_l_27_visible = { check_variable = { vpx_tab = 1 } check_variable = { vpx_uni = 1 } }
 		}
 		properties = {
+			vpx_um_0 = { frame = vpx_frame^0 }
+			vpx_umsel_0 = { frame = vpx_selfr^0 }
+			vpx_um_1 = { frame = vpx_frame^1 }
+			vpx_umsel_1 = { frame = vpx_selfr^1 }
+			vpx_um_2 = { frame = vpx_frame^2 }
+			vpx_umsel_2 = { frame = vpx_selfr^2 }
+			vpx_um_3 = { frame = vpx_frame^3 }
+			vpx_umsel_3 = { frame = vpx_selfr^3 }
+			vpx_um_4 = { frame = vpx_frame^4 }
+			vpx_umsel_4 = { frame = vpx_selfr^4 }
+			vpx_um_5 = { frame = vpx_frame^5 }
+			vpx_umsel_5 = { frame = vpx_selfr^5 }
+			vpx_um_6 = { frame = vpx_frame^6 }
+			vpx_umsel_6 = { frame = vpx_selfr^6 }
+			vpx_um_7 = { frame = vpx_frame^7 }
+			vpx_umsel_7 = { frame = vpx_selfr^7 }
+			vpx_um_8 = { frame = vpx_frame^8 }
+			vpx_umsel_8 = { frame = vpx_selfr^8 }
+			vpx_um_9 = { frame = vpx_frame^9 }
+			vpx_umsel_9 = { frame = vpx_selfr^9 }
+			vpx_um_10 = { frame = vpx_frame^10 }
+			vpx_umsel_10 = { frame = vpx_selfr^10 }
+			vpx_um_11 = { frame = vpx_frame^11 }
+			vpx_umsel_11 = { frame = vpx_selfr^11 }
+			vpx_um_12 = { frame = vpx_frame^12 }
+			vpx_umsel_12 = { frame = vpx_selfr^12 }
+			vpx_um_13 = { frame = vpx_frame^13 }
+			vpx_umsel_13 = { frame = vpx_selfr^13 }
+			vpx_um_14 = { frame = vpx_frame^14 }
+			vpx_umsel_14 = { frame = vpx_selfr^14 }
+			vpx_um_15 = { frame = vpx_frame^15 }
+			vpx_umsel_15 = { frame = vpx_selfr^15 }
+			vpx_um_16 = { frame = vpx_frame^16 }
+			vpx_umsel_16 = { frame = vpx_selfr^16 }
+			vpx_um_17 = { frame = vpx_frame^17 }
+			vpx_umsel_17 = { frame = vpx_selfr^17 }
+			vpx_um_18 = { frame = vpx_frame^18 }
+			vpx_umsel_18 = { frame = vpx_selfr^18 }
+			vpx_um_19 = { frame = vpx_frame^19 }
+			vpx_umsel_19 = { frame = vpx_selfr^19 }
+			vpx_um_20 = { frame = vpx_frame^20 }
+			vpx_umsel_20 = { frame = vpx_selfr^20 }
+			vpx_um_21 = { frame = vpx_frame^21 }
+			vpx_umsel_21 = { frame = vpx_selfr^21 }
+			vpx_um_22 = { frame = vpx_frame^22 }
+			vpx_umsel_22 = { frame = vpx_selfr^22 }
+			vpx_um_23 = { frame = vpx_frame^23 }
+			vpx_umsel_23 = { frame = vpx_selfr^23 }
+			vpx_um_24 = { frame = vpx_frame^24 }
+			vpx_umsel_24 = { frame = vpx_selfr^24 }
+			vpx_um_25 = { frame = vpx_frame^25 }
+			vpx_umsel_25 = { frame = vpx_selfr^25 }
+			vpx_um_26 = { frame = vpx_frame^26 }
+			vpx_umsel_26 = { frame = vpx_selfr^26 }
+			vpx_um_27 = { frame = vpx_frame^27 }
+			vpx_umsel_27 = { frame = vpx_selfr^27 }
+			vpx_ls_17 = { frame = vpx_lead^17 }
+			vpx_ls_18 = { frame = vpx_lead^18 }
+			vpx_ls_19 = { frame = vpx_lead^19 }
+			vpx_ls_20 = { frame = vpx_lead^20 }
+			vpx_ls_21 = { frame = vpx_lead^21 }
+			vpx_ls_22 = { frame = vpx_lead^22 }
+			vpx_ls_23 = { frame = vpx_lead^23 }
+			vpx_ls_24 = { frame = vpx_lead^24 }
+			vpx_ls_25 = { frame = vpx_lead^25 }
+			vpx_ls_26 = { frame = vpx_lead^26 }
+			vpx_ls_27 = { frame = vpx_lead^27 }
 			vpx_m_0 = { frame = vpx_frame^0 }
 			vpx_msel_0 = { frame = vpx_selfr^0 }
 			vpx_ls_0 = { frame = vpx_lead^0 }
@@ -830,40 +1017,80 @@ scripted_gui = {
 			vpx_view1_click = { set_variable = { vpx_view = 1 } vpx_refresh_all = yes }
 			vpx_view2_click = { set_variable = { vpx_view = 2 } vpx_refresh_all = yes }
 			vpx_rally_click = { add_political_power = -25 vpx_rally = yes }
+			vpx_xbtn_click = { vpxx_open_window = yes }
 			vpx_r_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
-			vpx_l_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
 			vpx_r_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
-			vpx_l_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
 			vpx_r_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
-			vpx_l_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
 			vpx_r_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
-			vpx_l_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
 			vpx_r_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
-			vpx_l_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
 			vpx_r_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
-			vpx_l_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
 			vpx_r_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
-			vpx_l_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
 			vpx_r_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
-			vpx_l_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
 			vpx_r_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
-			vpx_l_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
 			vpx_r_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
-			vpx_l_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
 			vpx_r_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
-			vpx_l_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
 			vpx_r_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
-			vpx_l_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
 			vpx_r_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
-			vpx_l_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
 			vpx_r_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
-			vpx_l_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
 			vpx_r_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
-			vpx_l_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
 			vpx_r_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
-			vpx_l_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
 			vpx_r_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
+			vpx_ur_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
+			vpx_l_0_click = { set_variable = { vpx_sel = 1 } vpx_refresh_sel = yes }
+			vpx_ur_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
+			vpx_l_1_click = { set_variable = { vpx_sel = 2 } vpx_refresh_sel = yes }
+			vpx_ur_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
+			vpx_l_2_click = { set_variable = { vpx_sel = 3 } vpx_refresh_sel = yes }
+			vpx_ur_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
+			vpx_l_3_click = { set_variable = { vpx_sel = 4 } vpx_refresh_sel = yes }
+			vpx_ur_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
+			vpx_l_4_click = { set_variable = { vpx_sel = 5 } vpx_refresh_sel = yes }
+			vpx_ur_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
+			vpx_l_5_click = { set_variable = { vpx_sel = 6 } vpx_refresh_sel = yes }
+			vpx_ur_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
+			vpx_l_6_click = { set_variable = { vpx_sel = 7 } vpx_refresh_sel = yes }
+			vpx_ur_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
+			vpx_l_7_click = { set_variable = { vpx_sel = 8 } vpx_refresh_sel = yes }
+			vpx_ur_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
+			vpx_l_8_click = { set_variable = { vpx_sel = 9 } vpx_refresh_sel = yes }
+			vpx_ur_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
+			vpx_l_9_click = { set_variable = { vpx_sel = 10 } vpx_refresh_sel = yes }
+			vpx_ur_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
+			vpx_l_10_click = { set_variable = { vpx_sel = 11 } vpx_refresh_sel = yes }
+			vpx_ur_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
+			vpx_l_11_click = { set_variable = { vpx_sel = 12 } vpx_refresh_sel = yes }
+			vpx_ur_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
+			vpx_l_12_click = { set_variable = { vpx_sel = 13 } vpx_refresh_sel = yes }
+			vpx_ur_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
+			vpx_l_13_click = { set_variable = { vpx_sel = 14 } vpx_refresh_sel = yes }
+			vpx_ur_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
+			vpx_l_14_click = { set_variable = { vpx_sel = 15 } vpx_refresh_sel = yes }
+			vpx_ur_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
+			vpx_l_15_click = { set_variable = { vpx_sel = 16 } vpx_refresh_sel = yes }
+			vpx_ur_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
 			vpx_l_16_click = { set_variable = { vpx_sel = 17 } vpx_refresh_sel = yes }
+			vpx_ur_17_click = { set_variable = { vpx_sel = 18 } vpx_refresh_sel = yes }
+			vpx_l_17_click = { set_variable = { vpx_sel = 18 } vpx_refresh_sel = yes }
+			vpx_ur_18_click = { set_variable = { vpx_sel = 19 } vpx_refresh_sel = yes }
+			vpx_l_18_click = { set_variable = { vpx_sel = 19 } vpx_refresh_sel = yes }
+			vpx_ur_19_click = { set_variable = { vpx_sel = 20 } vpx_refresh_sel = yes }
+			vpx_l_19_click = { set_variable = { vpx_sel = 20 } vpx_refresh_sel = yes }
+			vpx_ur_20_click = { set_variable = { vpx_sel = 21 } vpx_refresh_sel = yes }
+			vpx_l_20_click = { set_variable = { vpx_sel = 21 } vpx_refresh_sel = yes }
+			vpx_ur_21_click = { set_variable = { vpx_sel = 22 } vpx_refresh_sel = yes }
+			vpx_l_21_click = { set_variable = { vpx_sel = 22 } vpx_refresh_sel = yes }
+			vpx_ur_22_click = { set_variable = { vpx_sel = 23 } vpx_refresh_sel = yes }
+			vpx_l_22_click = { set_variable = { vpx_sel = 23 } vpx_refresh_sel = yes }
+			vpx_ur_23_click = { set_variable = { vpx_sel = 24 } vpx_refresh_sel = yes }
+			vpx_l_23_click = { set_variable = { vpx_sel = 24 } vpx_refresh_sel = yes }
+			vpx_ur_24_click = { set_variable = { vpx_sel = 25 } vpx_refresh_sel = yes }
+			vpx_l_24_click = { set_variable = { vpx_sel = 25 } vpx_refresh_sel = yes }
+			vpx_ur_25_click = { set_variable = { vpx_sel = 26 } vpx_refresh_sel = yes }
+			vpx_l_25_click = { set_variable = { vpx_sel = 26 } vpx_refresh_sel = yes }
+			vpx_ur_26_click = { set_variable = { vpx_sel = 27 } vpx_refresh_sel = yes }
+			vpx_l_26_click = { set_variable = { vpx_sel = 27 } vpx_refresh_sel = yes }
+			vpx_ur_27_click = { set_variable = { vpx_sel = 28 } vpx_refresh_sel = yes }
+			vpx_l_27_click = { set_variable = { vpx_sel = 28 } vpx_refresh_sel = yes }
 			vpx_sw_0_click = { set_variable = { vpx_sel = vpx_sw_r^0 } vpx_refresh_sel = yes }
 			vpx_sw_1_click = { set_variable = { vpx_sel = vpx_sw_r^1 } vpx_refresh_sel = yes }
 			vpx_sw_2_click = { set_variable = { vpx_sel = vpx_sw_r^2 } vpx_refresh_sel = yes }

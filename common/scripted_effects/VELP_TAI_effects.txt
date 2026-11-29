@@ -127,6 +127,7 @@ VELP_TAI_refresh = {
 	if = { limit = { check_variable = { VELP_b_pidx^6 = 14 } } set_variable = { VELP_b_c^6 = 9 } }
 	if = { limit = { OR = { check_variable = { ruling_party = VELP_b_pidx^6 } is_in_array = { gov_coalition_array = VELP_b_pidx^6 } } } set_variable = { VELP_b_g^6 = 1 } }
 	set_variable = { VELP_a_tot = 113 } set_variable = { VELP_b_tot = 113 }
+	if = { limit = { check_variable = { VEL_TAI_S > 113 } } set_variable = { VELP_a_tot = VEL_TAI_S } set_variable = { VELP_b_tot = VEL_TAI_S } }
 	VELP_fill_a_113 = yes
 	VELP_fill_b_113 = yes
 }

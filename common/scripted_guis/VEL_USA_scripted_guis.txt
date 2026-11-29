@@ -40,6 +40,7 @@ scripted_gui = {
 			vb_usa_swb_4_click_enabled = { check_variable = { VEL_USA_sw_4_r > 0 } }
 			vb_usa_swb_5_click_enabled = { check_variable = { VEL_USA_sw_5_r > 0 } }
 			vb_usa_swb_6_click_enabled = { check_variable = { VEL_USA_sw_6_r > 0 } }
+			vb_usa_xbtn_visible = { check_variable = { VEL_USA_xn > 0 } check_variable = { VELP_tab = 0 } }
 			vb_usa_pa_s0_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^0 > 0 } }
 			vb_usa_pa_s1_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^1 > 0 } }
 			vb_usa_pa_s2_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^2 > 0 } }
@@ -955,6 +956,7 @@ scripted_gui = {
 			vb_usa_lb_49_click = { set_variable = { VEL_USA_sel = 50 } VEL_USA_refresh_sel = yes }
 			vb_usa_lb_50_click = { set_variable = { VEL_USA_sel = 51 } VEL_USA_refresh_sel = yes }
 			vb_usa_rally_click = { add_political_power = -25 VEL_USA_rally = yes }
+			vb_usa_xbtn_click = { vpxx_open_window = yes }
 			vb_usa_issue_1_click = { set_temp_variable = { vel_issue = 1 } VEL_USA_set_main_issue = yes }
 			vb_usa_issue_2_click = { set_temp_variable = { vel_issue = 2 } VEL_USA_set_main_issue = yes }
 			vb_usa_issue_3_click = { set_temp_variable = { vel_issue = 3 } VEL_USA_set_main_issue = yes }

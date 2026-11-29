@@ -164,7 +164,38 @@ vpx_init_MEX = {
 	clear_array = vpx_dsf resize_array = { array = vpx_dsf value = 0 size = 26 }
 	clear_array = vpx_w resize_array = { array = vpx_w value = 0 size = 26 }
 	clear_array = vpx_dot resize_array = { array = vpx_dot value = 1 size = 150 }
+	vpx_ext_data_MEX = yes
 	vpx_setup = yes
+}
+
+# 墨西哥：新核心领土机制的本土原值
+vpx_ext_data_MEX = {
+	set_country_flag = vpx_ext2
+	set_variable = { vpx_R0 = 32 }
+	set_variable = { vpx_S0 = 500 }
+	set_variable = { vpx_P0 = 200 }
+	set_variable = { vpx_D0 = 300 }
+	set_variable = { vpx_nst0 = 32 }
+	set_variable = { vpx_nbs = 13 }
+	clear_array = vpx_rw0
+	add_to_array = { vpx_rw0 = 1.707 } add_to_array = { vpx_rw0 = 2.399 } add_to_array = { vpx_rw0 = 2.993 } add_to_array = { vpx_rw0 = 2.345 } add_to_array = { vpx_rw0 = 1.683 } add_to_array = { vpx_rw0 = 3.31 } add_to_array = { vpx_rw0 = 1.283 } add_to_array = { vpx_rw0 = 2.69 }
+	add_to_array = { vpx_rw0 = 4.037 } add_to_array = { vpx_rw0 = 5.522 } add_to_array = { vpx_rw0 = 4.735 } add_to_array = { vpx_rw0 = 1.815 } add_to_array = { vpx_rw0 = 5.333 } add_to_array = { vpx_rw0 = 0.408 } add_to_array = { vpx_rw0 = 2.242 } add_to_array = { vpx_rw0 = 0.861 }
+	add_to_array = { vpx_rw0 = 0.926 } add_to_array = { vpx_rw0 = 0.379 } add_to_array = { vpx_rw0 = 3.929 } add_to_array = { vpx_rw0 = 16.842 } add_to_array = { vpx_rw0 = 7.956 } add_to_array = { vpx_rw0 = 1.579 } add_to_array = { vpx_rw0 = 0.374 } add_to_array = { vpx_rw0 = 3.334 }
+	add_to_array = { vpx_rw0 = 5.249 } add_to_array = { vpx_rw0 = 1.376 } add_to_array = { vpx_rw0 = 1.056 } add_to_array = { vpx_rw0 = 2.541 } add_to_array = { vpx_rw0 = 0.49 } add_to_array = { vpx_rw0 = 0.579 } add_to_array = { vpx_rw0 = 3.62 } add_to_array = { vpx_rw0 = 6.407 }
+	clear_array = vpx_sw_sid
+	add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 } add_to_array = { vpx_sw_sid = 0 }
+	clear_array = vpx_bs
+	add_to_array = { vpx_bs = 828 } add_to_array = { vpx_bs = 829 } add_to_array = { vpx_bs = 830 } add_to_array = { vpx_bs = 831 } add_to_array = { vpx_bs = 832 } add_to_array = { vpx_bs = 833 } add_to_array = { vpx_bs = 834 } add_to_array = { vpx_bs = 835 } add_to_array = { vpx_bs = 836 } add_to_array = { vpx_bs = 837 } add_to_array = { vpx_bs = 838 } add_to_array = { vpx_bs = 839 }
+	add_to_array = { vpx_bs = 840 }
+	clear_array = vpx_xelse
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 } add_to_array = { vpx_xelse = 1 }
+	clear_array = vpx_xsid resize_array = { array = vpx_xsid value = 0 size = 32 }
+	clear_array = vpx_nc resize_array = { array = vpx_nc value = 0 size = 32 }
+	set_variable = { vpx_pkR = 0 }
+	set_variable = { vpx_pkn = 0 }
+	set_variable = { vpx_pknp = 0 }
+	clear_array = vpx_pkt
 }
 
 # 第一次启用（每天的 on_action，或玩家直接点决议栏里的按钮）
@@ -173,6 +204,11 @@ vpx_enable_MEX = {
 		limit = { NOT = { has_country_flag = vpx_on } }
 		set_country_flag = vpx_on
 		if = { limit = { NOT = { has_country_flag = vpx_inited } } vpx_init_MEX = yes }
-		else = { vpx_run_poll = yes }
+		else = {
+			if = { limit = { NOT = { has_country_flag = vpx_ext2 } } vpx_ext_data_MEX = yes set_variable = { vpx_xsig = -1 } }
+			vpx_run_poll = yes
+		}
 	}
+	# 旧存档里已经启用过的国家：补写新核心领土机制要用的本土原值
+	else_if = { limit = { NOT = { has_country_flag = vpx_ext2 } has_country_flag = vpx_inited } vpx_ext_data_MEX = yes set_variable = { vpx_xsig = -1 } }
 }

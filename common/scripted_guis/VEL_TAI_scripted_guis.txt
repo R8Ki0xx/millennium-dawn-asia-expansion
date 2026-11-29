@@ -40,6 +40,7 @@ scripted_gui = {
 			vb_tai_swb_4_click_enabled = { check_variable = { VEL_TAI_sw_4_r > 0 } }
 			vb_tai_swb_5_click_enabled = { check_variable = { VEL_TAI_sw_5_r > 0 } }
 			vb_tai_swb_6_click_enabled = { check_variable = { VEL_TAI_sw_6_r > 0 } }
+			vb_tai_xbtn_visible = { check_variable = { VEL_TAI_xn > 0 } check_variable = { VELP_tab = 0 } }
 			vb_tai_pa_s0_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^0 > 0 } }
 			vb_tai_pa_s1_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^1 > 0 } }
 			vb_tai_pa_s2_visible = { check_variable = { VELP_tab = 1 } check_variable = { VELP_a_n^2 > 0 } }
@@ -780,6 +781,7 @@ scripted_gui = {
 			vb_tai_lb_20_click = { set_variable = { VEL_TAI_sel = 21 } VEL_TAI_refresh_sel = yes }
 			vb_tai_lb_21_click = { set_variable = { VEL_TAI_sel = 22 } VEL_TAI_refresh_sel = yes }
 			vb_tai_rally_click = { add_political_power = -25 VEL_TAI_rally = yes }
+			vb_tai_xbtn_click = { vpxx_open_window = yes }
 			vb_tai_issue_1_click = { set_temp_variable = { vel_issue = 1 } VEL_TAI_set_main_issue = yes }
 			vb_tai_issue_2_click = { set_temp_variable = { vel_issue = 2 } VEL_TAI_set_main_issue = yes }
 			vb_tai_issue_3_click = { set_temp_variable = { vel_issue = 3 } VEL_TAI_set_main_issue = yes }

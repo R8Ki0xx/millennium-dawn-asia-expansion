@@ -253,6 +253,92 @@ guiTypes = {
 		buttonType = { name = "vpx_r_6" spriteType = "GFX_VPX_KOR_7_hit" position = { x = 392 y = 355 } pdx_tooltip = "VPX_KOR_tt_7" }
 		buttonType = { name = "vpx_r_15" spriteType = "GFX_VPX_KOR_16_hit" position = { x = 498 y = 446 } pdx_tooltip = "VPX_KOR_tt_16" }
 		buttonType = { name = "vpx_r_13" spriteType = "GFX_VPX_KOR_14_hit" position = { x = 367 y = 447 } pdx_tooltip = "VPX_KOR_tt_14" }
+		iconType = { name = "vpx_um_0" spriteType = "GFX_VPX_KORU_1" position = { x = 384 y = 421 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_1" spriteType = "GFX_VPX_KORU_2" position = { x = 398 y = 416 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_2" spriteType = "GFX_VPX_KORU_3" position = { x = 326 y = 393 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_3" spriteType = "GFX_VPX_KORU_4" position = { x = 405 y = 376 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_4" spriteType = "GFX_VPX_KORU_5" position = { x = 376 y = 442 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_5" spriteType = "GFX_VPX_KORU_6" position = { x = 407 y = 457 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_6" spriteType = "GFX_VPX_KORU_7" position = { x = 412 y = 466 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_7" spriteType = "GFX_VPX_KORU_8" position = { x = 412 y = 435 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_8" spriteType = "GFX_VPX_KORU_9" position = { x = 455 y = 486 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_9" spriteType = "GFX_VPX_KORU_10" position = { x = 432 y = 420 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_10" spriteType = "GFX_VPX_KORU_11" position = { x = 379 y = 481 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_11" spriteType = "GFX_VPX_KORU_12" position = { x = 472 y = 499 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_12" spriteType = "GFX_VPX_KORU_13" position = { x = 338 y = 509 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_13" spriteType = "GFX_VPX_KORU_14" position = { x = 398 y = 518 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_14" spriteType = "GFX_VPX_KORU_15" position = { x = 425 y = 491 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_15" spriteType = "GFX_VPX_KORU_16" position = { x = 471 y = 517 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_16" spriteType = "GFX_VPX_KORU_17" position = { x = 374 y = 588 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_17" spriteType = "GFX_VPX_KORU_18" position = { x = 505 y = 208 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_18" spriteType = "GFX_VPX_KORU_19" position = { x = 460 y = 192 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_19" spriteType = "GFX_VPX_KORU_20" position = { x = 400 y = 232 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_20" spriteType = "GFX_VPX_KORU_21" position = { x = 356 y = 243 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_21" spriteType = "GFX_VPX_KORU_22" position = { x = 395 y = 269 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_22" spriteType = "GFX_VPX_KORU_23" position = { x = 316 y = 290 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_23" spriteType = "GFX_VPX_KORU_24" position = { x = 357 y = 348 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_24" spriteType = "GFX_VPX_KORU_25" position = { x = 345 y = 304 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_25" spriteType = "GFX_VPX_KORU_26" position = { x = 359 y = 353 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_26" spriteType = "GFX_VPX_KORU_27" position = { x = 395 y = 343 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_um_27" spriteType = "GFX_VPX_KORU_28" position = { x = 328 y = 372 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_uoverlay" spriteType = "GFX_VPX_KORU_overlay" position = { x = 26 y = 188 } alwaystransparent = yes }
+		iconType = { name = "vpx_umsel_0" spriteType = "GFX_VPX_KORU_1_sel" position = { x = 384 y = 421 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_1" spriteType = "GFX_VPX_KORU_2_sel" position = { x = 398 y = 416 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_2" spriteType = "GFX_VPX_KORU_3_sel" position = { x = 326 y = 393 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_3" spriteType = "GFX_VPX_KORU_4_sel" position = { x = 405 y = 376 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_4" spriteType = "GFX_VPX_KORU_5_sel" position = { x = 376 y = 442 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_5" spriteType = "GFX_VPX_KORU_6_sel" position = { x = 407 y = 457 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_6" spriteType = "GFX_VPX_KORU_7_sel" position = { x = 412 y = 466 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_7" spriteType = "GFX_VPX_KORU_8_sel" position = { x = 412 y = 435 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_8" spriteType = "GFX_VPX_KORU_9_sel" position = { x = 455 y = 486 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_9" spriteType = "GFX_VPX_KORU_10_sel" position = { x = 432 y = 420 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_10" spriteType = "GFX_VPX_KORU_11_sel" position = { x = 379 y = 481 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_11" spriteType = "GFX_VPX_KORU_12_sel" position = { x = 472 y = 499 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_12" spriteType = "GFX_VPX_KORU_13_sel" position = { x = 338 y = 509 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_13" spriteType = "GFX_VPX_KORU_14_sel" position = { x = 398 y = 518 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_14" spriteType = "GFX_VPX_KORU_15_sel" position = { x = 425 y = 491 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_15" spriteType = "GFX_VPX_KORU_16_sel" position = { x = 471 y = 517 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_16" spriteType = "GFX_VPX_KORU_17_sel" position = { x = 374 y = 588 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_17" spriteType = "GFX_VPX_KORU_18_sel" position = { x = 505 y = 208 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_18" spriteType = "GFX_VPX_KORU_19_sel" position = { x = 460 y = 192 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_19" spriteType = "GFX_VPX_KORU_20_sel" position = { x = 400 y = 232 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_20" spriteType = "GFX_VPX_KORU_21_sel" position = { x = 356 y = 243 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_21" spriteType = "GFX_VPX_KORU_22_sel" position = { x = 395 y = 269 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_22" spriteType = "GFX_VPX_KORU_23_sel" position = { x = 316 y = 290 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_23" spriteType = "GFX_VPX_KORU_24_sel" position = { x = 357 y = 348 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_24" spriteType = "GFX_VPX_KORU_25_sel" position = { x = 345 y = 304 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_25" spriteType = "GFX_VPX_KORU_26_sel" position = { x = 359 y = 353 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_26" spriteType = "GFX_VPX_KORU_27_sel" position = { x = 395 y = 343 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		iconType = { name = "vpx_umsel_27" spriteType = "GFX_VPX_KORU_28_sel" position = { x = 328 y = 372 } alwaystransparent = yes scale = 2.0 frame = 1 }
+		buttonType = { name = "vpx_ur_9" spriteType = "GFX_VPX_KORU_10_hit" position = { x = 432 y = 420 } pdx_tooltip = "VPX_KOR_tt_10" }
+		buttonType = { name = "vpx_ur_3" spriteType = "GFX_VPX_KORU_4_hit" position = { x = 405 y = 376 } pdx_tooltip = "VPX_KOR_tt_4" }
+		buttonType = { name = "vpx_ur_21" spriteType = "GFX_VPX_KORU_22_hit" position = { x = 395 y = 269 } pdx_tooltip = "VPX_KOR_tt_22" }
+		buttonType = { name = "vpx_ur_2" spriteType = "GFX_VPX_KORU_3_hit" position = { x = 326 y = 393 } pdx_tooltip = "VPX_KOR_tt_3" }
+		buttonType = { name = "vpx_ur_12" spriteType = "GFX_VPX_KORU_13_hit" position = { x = 338 y = 509 } pdx_tooltip = "VPX_KOR_tt_13" }
+		buttonType = { name = "vpx_ur_18" spriteType = "GFX_VPX_KORU_19_hit" position = { x = 460 y = 192 } pdx_tooltip = "VPX_KOR_tt_19" }
+		buttonType = { name = "vpx_ur_19" spriteType = "GFX_VPX_KORU_20_hit" position = { x = 400 y = 232 } pdx_tooltip = "VPX_KOR_tt_20" }
+		buttonType = { name = "vpx_ur_20" spriteType = "GFX_VPX_KORU_21_hit" position = { x = 356 y = 243 } pdx_tooltip = "VPX_KOR_tt_21" }
+		buttonType = { name = "vpx_ur_24" spriteType = "GFX_VPX_KORU_25_hit" position = { x = 345 y = 304 } pdx_tooltip = "VPX_KOR_tt_25" }
+		buttonType = { name = "vpx_ur_22" spriteType = "GFX_VPX_KORU_23_hit" position = { x = 316 y = 290 } pdx_tooltip = "VPX_KOR_tt_23" }
+		buttonType = { name = "vpx_ur_14" spriteType = "GFX_VPX_KORU_15_hit" position = { x = 425 y = 491 } pdx_tooltip = "VPX_KOR_tt_15" }
+		buttonType = { name = "vpx_ur_26" spriteType = "GFX_VPX_KORU_27_hit" position = { x = 395 y = 343 } pdx_tooltip = "VPX_KOR_tt_27" }
+		buttonType = { name = "vpx_ur_25" spriteType = "GFX_VPX_KORU_26_hit" position = { x = 359 y = 353 } pdx_tooltip = "VPX_KOR_tt_26" }
+		buttonType = { name = "vpx_ur_27" spriteType = "GFX_VPX_KORU_28_hit" position = { x = 328 y = 372 } pdx_tooltip = "VPX_KOR_tt_28" }
+		buttonType = { name = "vpx_ur_7" spriteType = "GFX_VPX_KORU_8_hit" position = { x = 412 y = 435 } pdx_tooltip = "VPX_KOR_tt_8" }
+		buttonType = { name = "vpx_ur_4" spriteType = "GFX_VPX_KORU_5_hit" position = { x = 376 y = 442 } pdx_tooltip = "VPX_KOR_tt_5" }
+		buttonType = { name = "vpx_ur_10" spriteType = "GFX_VPX_KORU_11_hit" position = { x = 379 y = 481 } pdx_tooltip = "VPX_KOR_tt_11" }
+		buttonType = { name = "vpx_ur_23" spriteType = "GFX_VPX_KORU_24_hit" position = { x = 357 y = 348 } pdx_tooltip = "VPX_KOR_tt_24" }
+		buttonType = { name = "vpx_ur_16" spriteType = "GFX_VPX_KORU_17_hit" position = { x = 374 y = 588 } pdx_tooltip = "VPX_KOR_tt_17" }
+		buttonType = { name = "vpx_ur_17" spriteType = "GFX_VPX_KORU_18_hit" position = { x = 505 y = 208 } pdx_tooltip = "VPX_KOR_tt_18" }
+		buttonType = { name = "vpx_ur_11" spriteType = "GFX_VPX_KORU_12_hit" position = { x = 472 y = 499 } pdx_tooltip = "VPX_KOR_tt_12" }
+		buttonType = { name = "vpx_ur_1" spriteType = "GFX_VPX_KORU_2_hit" position = { x = 398 y = 416 } pdx_tooltip = "VPX_KOR_tt_2" }
+		buttonType = { name = "vpx_ur_0" spriteType = "GFX_VPX_KORU_1_hit" position = { x = 384 y = 421 } pdx_tooltip = "VPX_KOR_tt_1" }
+		buttonType = { name = "vpx_ur_5" spriteType = "GFX_VPX_KORU_6_hit" position = { x = 407 y = 457 } pdx_tooltip = "VPX_KOR_tt_6" }
+		buttonType = { name = "vpx_ur_6" spriteType = "GFX_VPX_KORU_7_hit" position = { x = 412 y = 466 } pdx_tooltip = "VPX_KOR_tt_7" }
+		buttonType = { name = "vpx_ur_8" spriteType = "GFX_VPX_KORU_9_hit" position = { x = 455 y = 486 } pdx_tooltip = "VPX_KOR_tt_9" }
+		buttonType = { name = "vpx_ur_15" spriteType = "GFX_VPX_KORU_16_hit" position = { x = 471 y = 517 } pdx_tooltip = "VPX_KOR_tt_16" }
+		buttonType = { name = "vpx_ur_13" spriteType = "GFX_VPX_KORU_14_hit" position = { x = 398 y = 518 } pdx_tooltip = "VPX_KOR_tt_14" }
+		buttonType = { name = "vpx_xbtn" spriteType = "GFX_button_221x34" position = { x = 30 y = 192 } buttonFont = "hoi_16mbs" buttonText = "VPXX_btn_open" pdx_tooltip = "VPXX_tt_open" }
 		iconType = { name = "vpx_ls_0" spriteType = "GFX_VPX_sw" position = { x = 24 y = 618 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vpx_lt_0" position = { x = 43 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_1" maxWidth = 113 maxHeight = 21 fixedsize = yes }
 		buttonType = { name = "vpx_l_0" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 616 } pdx_tooltip = "VPX_KOR_tt_1" }
@@ -262,48 +348,81 @@ guiTypes = {
 		iconType = { name = "vpx_ls_2" spriteType = "GFX_VPX_sw" position = { x = 24 y = 660 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vpx_lt_2" position = { x = 43 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_3" maxWidth = 113 maxHeight = 21 fixedsize = yes }
 		buttonType = { name = "vpx_l_2" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 658 } pdx_tooltip = "VPX_KOR_tt_3" }
-		iconType = { name = "vpx_ls_3" spriteType = "GFX_VPX_sw" position = { x = 160 y = 618 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_3" position = { x = 179 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_4" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_3" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 616 } pdx_tooltip = "VPX_KOR_tt_4" }
-		iconType = { name = "vpx_ls_4" spriteType = "GFX_VPX_sw" position = { x = 160 y = 639 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_4" position = { x = 179 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_5" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_4" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 637 } pdx_tooltip = "VPX_KOR_tt_5" }
-		iconType = { name = "vpx_ls_5" spriteType = "GFX_VPX_sw" position = { x = 160 y = 660 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_5" position = { x = 179 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_6" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_5" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 658 } pdx_tooltip = "VPX_KOR_tt_6" }
-		iconType = { name = "vpx_ls_6" spriteType = "GFX_VPX_sw" position = { x = 296 y = 618 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_6" position = { x = 315 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_7" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_6" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 616 } pdx_tooltip = "VPX_KOR_tt_7" }
-		iconType = { name = "vpx_ls_7" spriteType = "GFX_VPX_sw" position = { x = 296 y = 639 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_7" position = { x = 315 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_8" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_7" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 637 } pdx_tooltip = "VPX_KOR_tt_8" }
-		iconType = { name = "vpx_ls_8" spriteType = "GFX_VPX_sw" position = { x = 296 y = 660 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_8" position = { x = 315 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_9" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_8" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 658 } pdx_tooltip = "VPX_KOR_tt_9" }
-		iconType = { name = "vpx_ls_9" spriteType = "GFX_VPX_sw" position = { x = 432 y = 618 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_9" position = { x = 451 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_10" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_9" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 616 } pdx_tooltip = "VPX_KOR_tt_10" }
-		iconType = { name = "vpx_ls_10" spriteType = "GFX_VPX_sw" position = { x = 432 y = 639 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_10" position = { x = 451 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_11" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_10" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 637 } pdx_tooltip = "VPX_KOR_tt_11" }
-		iconType = { name = "vpx_ls_11" spriteType = "GFX_VPX_sw" position = { x = 432 y = 660 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_11" position = { x = 451 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_12" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_11" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 658 } pdx_tooltip = "VPX_KOR_tt_12" }
-		iconType = { name = "vpx_ls_12" spriteType = "GFX_VPX_sw" position = { x = 568 y = 618 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_12" position = { x = 587 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_13" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_12" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 616 } pdx_tooltip = "VPX_KOR_tt_13" }
-		iconType = { name = "vpx_ls_13" spriteType = "GFX_VPX_sw" position = { x = 568 y = 639 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_13" position = { x = 587 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_14" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_13" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 637 } pdx_tooltip = "VPX_KOR_tt_14" }
-		iconType = { name = "vpx_ls_14" spriteType = "GFX_VPX_sw" position = { x = 568 y = 660 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_14" position = { x = 587 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_15" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_14" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 658 } pdx_tooltip = "VPX_KOR_tt_15" }
-		iconType = { name = "vpx_ls_15" spriteType = "GFX_VPX_sw" position = { x = 704 y = 618 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_15" position = { x = 723 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_16" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_15" spriteType = "GFX_VPX_list_hit" position = { x = 702 y = 616 } pdx_tooltip = "VPX_KOR_tt_16" }
-		iconType = { name = "vpx_ls_16" spriteType = "GFX_VPX_sw" position = { x = 704 y = 639 } alwaystransparent = yes frame = 1 }
-		instantTextBoxType = { name = "vpx_lt_16" position = { x = 723 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_17" maxWidth = 113 maxHeight = 21 fixedsize = yes }
-		buttonType = { name = "vpx_l_16" spriteType = "GFX_VPX_list_hit" position = { x = 702 y = 637 } pdx_tooltip = "VPX_KOR_tt_17" }
+		iconType = { name = "vpx_ls_3" spriteType = "GFX_VPX_sw" position = { x = 24 y = 681 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_3" position = { x = 43 y = 679 } font = "hoi_16mbs" text = "VPX_KOR_li_4" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_3" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 679 } pdx_tooltip = "VPX_KOR_tt_4" }
+		iconType = { name = "vpx_ls_4" spriteType = "GFX_VPX_sw" position = { x = 24 y = 702 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_4" position = { x = 43 y = 700 } font = "hoi_16mbs" text = "VPX_KOR_li_5" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_4" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 700 } pdx_tooltip = "VPX_KOR_tt_5" }
+		iconType = { name = "vpx_ls_5" spriteType = "GFX_VPX_sw" position = { x = 160 y = 618 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_5" position = { x = 179 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_6" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_5" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 616 } pdx_tooltip = "VPX_KOR_tt_6" }
+		iconType = { name = "vpx_ls_6" spriteType = "GFX_VPX_sw" position = { x = 160 y = 639 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_6" position = { x = 179 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_7" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_6" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 637 } pdx_tooltip = "VPX_KOR_tt_7" }
+		iconType = { name = "vpx_ls_7" spriteType = "GFX_VPX_sw" position = { x = 160 y = 660 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_7" position = { x = 179 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_8" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_7" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 658 } pdx_tooltip = "VPX_KOR_tt_8" }
+		iconType = { name = "vpx_ls_8" spriteType = "GFX_VPX_sw" position = { x = 160 y = 681 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_8" position = { x = 179 y = 679 } font = "hoi_16mbs" text = "VPX_KOR_li_9" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_8" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 679 } pdx_tooltip = "VPX_KOR_tt_9" }
+		iconType = { name = "vpx_ls_9" spriteType = "GFX_VPX_sw" position = { x = 160 y = 702 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_9" position = { x = 179 y = 700 } font = "hoi_16mbs" text = "VPX_KOR_li_10" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_9" spriteType = "GFX_VPX_list_hit" position = { x = 158 y = 700 } pdx_tooltip = "VPX_KOR_tt_10" }
+		iconType = { name = "vpx_ls_10" spriteType = "GFX_VPX_sw" position = { x = 296 y = 618 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_10" position = { x = 315 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_11" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_10" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 616 } pdx_tooltip = "VPX_KOR_tt_11" }
+		iconType = { name = "vpx_ls_11" spriteType = "GFX_VPX_sw" position = { x = 296 y = 639 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_11" position = { x = 315 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_12" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_11" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 637 } pdx_tooltip = "VPX_KOR_tt_12" }
+		iconType = { name = "vpx_ls_12" spriteType = "GFX_VPX_sw" position = { x = 296 y = 660 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_12" position = { x = 315 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_13" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_12" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 658 } pdx_tooltip = "VPX_KOR_tt_13" }
+		iconType = { name = "vpx_ls_13" spriteType = "GFX_VPX_sw" position = { x = 296 y = 681 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_13" position = { x = 315 y = 679 } font = "hoi_16mbs" text = "VPX_KOR_li_14" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_13" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 679 } pdx_tooltip = "VPX_KOR_tt_14" }
+		iconType = { name = "vpx_ls_14" spriteType = "GFX_VPX_sw" position = { x = 296 y = 702 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_14" position = { x = 315 y = 700 } font = "hoi_16mbs" text = "VPX_KOR_li_15" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_14" spriteType = "GFX_VPX_list_hit" position = { x = 294 y = 700 } pdx_tooltip = "VPX_KOR_tt_15" }
+		iconType = { name = "vpx_ls_15" spriteType = "GFX_VPX_sw" position = { x = 432 y = 618 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_15" position = { x = 451 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_16" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_15" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 616 } pdx_tooltip = "VPX_KOR_tt_16" }
+		iconType = { name = "vpx_ls_16" spriteType = "GFX_VPX_sw" position = { x = 432 y = 639 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_16" position = { x = 451 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_17" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_16" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 637 } pdx_tooltip = "VPX_KOR_tt_17" }
+		iconType = { name = "vpx_ls_17" spriteType = "GFX_VPX_sw" position = { x = 432 y = 660 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_17" position = { x = 451 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_18" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_17" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 658 } pdx_tooltip = "VPX_KOR_tt_18" }
+		iconType = { name = "vpx_ls_18" spriteType = "GFX_VPX_sw" position = { x = 432 y = 681 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_18" position = { x = 451 y = 679 } font = "hoi_16mbs" text = "VPX_KOR_li_19" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_18" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 679 } pdx_tooltip = "VPX_KOR_tt_19" }
+		iconType = { name = "vpx_ls_19" spriteType = "GFX_VPX_sw" position = { x = 432 y = 702 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_19" position = { x = 451 y = 700 } font = "hoi_16mbs" text = "VPX_KOR_li_20" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_19" spriteType = "GFX_VPX_list_hit" position = { x = 430 y = 700 } pdx_tooltip = "VPX_KOR_tt_20" }
+		iconType = { name = "vpx_ls_20" spriteType = "GFX_VPX_sw" position = { x = 568 y = 618 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_20" position = { x = 587 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_21" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_20" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 616 } pdx_tooltip = "VPX_KOR_tt_21" }
+		iconType = { name = "vpx_ls_21" spriteType = "GFX_VPX_sw" position = { x = 568 y = 639 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_21" position = { x = 587 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_22" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_21" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 637 } pdx_tooltip = "VPX_KOR_tt_22" }
+		iconType = { name = "vpx_ls_22" spriteType = "GFX_VPX_sw" position = { x = 568 y = 660 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_22" position = { x = 587 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_23" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_22" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 658 } pdx_tooltip = "VPX_KOR_tt_23" }
+		iconType = { name = "vpx_ls_23" spriteType = "GFX_VPX_sw" position = { x = 568 y = 681 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_23" position = { x = 587 y = 679 } font = "hoi_16mbs" text = "VPX_KOR_li_24" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_23" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 679 } pdx_tooltip = "VPX_KOR_tt_24" }
+		iconType = { name = "vpx_ls_24" spriteType = "GFX_VPX_sw" position = { x = 568 y = 702 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_24" position = { x = 587 y = 700 } font = "hoi_16mbs" text = "VPX_KOR_li_25" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_24" spriteType = "GFX_VPX_list_hit" position = { x = 566 y = 700 } pdx_tooltip = "VPX_KOR_tt_25" }
+		iconType = { name = "vpx_ls_25" spriteType = "GFX_VPX_sw" position = { x = 704 y = 618 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_25" position = { x = 723 y = 616 } font = "hoi_16mbs" text = "VPX_KOR_li_26" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_25" spriteType = "GFX_VPX_list_hit" position = { x = 702 y = 616 } pdx_tooltip = "VPX_KOR_tt_26" }
+		iconType = { name = "vpx_ls_26" spriteType = "GFX_VPX_sw" position = { x = 704 y = 639 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_26" position = { x = 723 y = 637 } font = "hoi_16mbs" text = "VPX_KOR_li_27" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_26" spriteType = "GFX_VPX_list_hit" position = { x = 702 y = 637 } pdx_tooltip = "VPX_KOR_tt_27" }
+		iconType = { name = "vpx_ls_27" spriteType = "GFX_VPX_sw" position = { x = 704 y = 660 } alwaystransparent = yes frame = 1 }
+		instantTextBoxType = { name = "vpx_lt_27" position = { x = 723 y = 658 } font = "hoi_16mbs" text = "VPX_KOR_li_28" maxWidth = 113 maxHeight = 21 fixedsize = yes }
+		buttonType = { name = "vpx_l_27" spriteType = "GFX_VPX_list_hit" position = { x = 702 y = 658 } pdx_tooltip = "VPX_KOR_tt_28" }
 		instantTextBoxType = { name = "vpx_hsel" position = { x = 862 y = 187 } font = "hoi_24header" text = "VPX_KOR_selname_txt" maxWidth = 470 maxHeight = 28 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_selinfo" position = { x = 858 y = 220 } font = "hoi_16mbs" text = "VPX_sel_info_txt" maxWidth = 470 maxHeight = 20 fixedsize = yes }
 		iconType = { name = "vpx_sel_emb_1" spriteType = "GFX_VPX_KOR_emb" position = { x = 858 y = 246 } alwaystransparent = yes frame = 1 scale = 0.55 }
@@ -540,6 +659,7 @@ guiTypes = {
 		instantTextBoxType = { name = "vpx_effline" position = { x = 28 y = 570 } font = "hoi_16mbs" text = "VPX_KOR_effect" maxWidth = 800 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_headline" position = { x = 28 y = 594 } font = "hoi_16mbs" text = "VPX_KOR_head" maxWidth = 800 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_termline" position = { x = 28 y = 618 } font = "hoi_16mbs" text = "VPX_KOR_term" maxWidth = 800 maxHeight = 36 fixedsize = yes }
+		instantTextBoxType = { name = "vpx_extline" position = { x = 520 y = 657 } font = "hoi_16mbs" text = "VPX_ext_txt" maxWidth = 300 maxHeight = 20 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_notehdr" position = { x = 32 y = 657 } font = "hoi_18mbs" text = "VPX_h_upper" maxWidth = 300 maxHeight = 22 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_desc" position = { x = 28 y = 684 } font = "hoi_16mbs" text = "VPX_KOR_desc" maxWidth = 800 maxHeight = 82 fixedsize = yes }
 		instantTextBoxType = { name = "vpx_legend" position = { x = 28 y = 770 } font = "hoi_16mbs" text = "VPX_legend" maxWidth = 800 maxHeight = 20 fixedsize = yes }
