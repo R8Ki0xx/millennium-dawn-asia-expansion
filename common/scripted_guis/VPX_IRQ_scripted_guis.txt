@@ -429,7 +429,7 @@ scripted_gui = {
 			vpx_bg2_visible = { check_variable = { vpx_tab = 2 } }
 			vpx_view1_visible = { check_variable = { vpx_tab = 1 } }
 			vpx_view2_visible = { check_variable = { vpx_tab = 1 } }
-			vpx_prog_visible = { check_variable = { vpx_phase = 2 } }
+			vpx_prog_visible = { OR = { check_variable = { vpx_phase = 1 } check_variable = { vpx_phase = 2 } } }
 			vpx_view1_click_enabled = { check_variable = { vpx_poll_ready = 1 } }
 			vpx_view2_click_enabled = { OR = { check_variable = { vpx_phase > 1 } check_variable = { vpx_ncount > 0 } } }
 			vpx_rally_click_enabled = { check_variable = { vpx_sel > 0 } check_variable = { vpx_s_occf = 0 } NOT = { check_variable = { vpx_phase = 2 } } NOT = { has_country_flag = vpx_rally_cd } has_political_power > 24 }

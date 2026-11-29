@@ -40,7 +40,7 @@ guiTypes = {
 		iconType = { name = "vpx_bg1" spriteType = "GFX_VPX_bg_map" position = { x = 0 y = 0 } alwaystransparent = yes }
 		iconType = { name = "vpx_bg2" spriteType = "GFX_VPX_bg_parl" position = { x = 0 y = 0 } alwaystransparent = yes }
 		instantTextBoxType = { name = "vpx_title" position = { x = 24 y = 8 } font = "hoi_36header" text = "VPX_AST_title" maxWidth = 520 maxHeight = 40 fixedsize = yes }
-		instantTextBoxType = { name = "vpx_phase" position = { x = 26 y = 46 } font = "hoi_16mbs" text = "VPX_phase_txt" maxWidth = 520 maxHeight = 20 fixedsize = yes }
+		instantTextBoxType = { name = "vpx_phase" position = { x = 26 y = 46 } font = "hoi_16mbs" text = "VPX_AST_phasetxt" maxWidth = 520 maxHeight = 20 fixedsize = yes }
 		buttonType = { name = "vpx_tabbtn1" spriteType = "GFX_VPX_tab" position = { x = 560 y = 20 } buttonFont = "hoi_18mbs" buttonText = "VPX_btn_tab1" pdx_tooltip = "VPX_tt_tab1" }
 		buttonType = { name = "vpx_tabbtn2" spriteType = "GFX_VPX_tab" position = { x = 716 y = 20 } buttonFont = "hoi_18mbs" buttonText = "VPX_btn_tab2" pdx_tooltip = "VPX_tt_tab2" }
 		buttonType = { name = "vpx_view1" spriteType = "GFX_VPX_tab" position = { x = 912 y = 20 } buttonFont = "hoi_16mbs" buttonText = "VPX_btn_view1" pdx_tooltip = "VPX_tt_view1" }

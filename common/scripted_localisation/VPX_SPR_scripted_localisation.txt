@@ -868,6 +868,60 @@ defined_text = {
 	text = { localization_key = VPX_blank }
 }
 defined_text = {
+	name = VPX_SPR_phase
+	text = { trigger = { check_variable = { vpx_phase = 2 } check_variable = { vpx_flash_t > 0 } } localization_key = VPX_SPR_phase_flash }
+	text = { localization_key = VPX_phase_txt }
+}
+defined_text = {
+	name = VPX_SPR_flashr
+	text = { trigger = { check_variable = { vpx_flash = 1 } } localization_key = VPX_SPR_flr_1 }
+	text = { trigger = { check_variable = { vpx_flash = 2 } } localization_key = VPX_SPR_flr_2 }
+	text = { trigger = { check_variable = { vpx_flash = 3 } } localization_key = VPX_SPR_flr_3 }
+	text = { trigger = { check_variable = { vpx_flash = 4 } } localization_key = VPX_SPR_flr_4 }
+	text = { trigger = { check_variable = { vpx_flash = 5 } } localization_key = VPX_SPR_flr_5 }
+	text = { trigger = { check_variable = { vpx_flash = 6 } } localization_key = VPX_SPR_flr_6 }
+	text = { trigger = { check_variable = { vpx_flash = 7 } } localization_key = VPX_SPR_flr_7 }
+	text = { trigger = { check_variable = { vpx_flash = 8 } } localization_key = VPX_SPR_flr_8 }
+	text = { trigger = { check_variable = { vpx_flash = 9 } } localization_key = VPX_SPR_flr_9 }
+	text = { trigger = { check_variable = { vpx_flash = 10 } } localization_key = VPX_SPR_flr_10 }
+	text = { trigger = { check_variable = { vpx_flash = 11 } } localization_key = VPX_SPR_flr_11 }
+	text = { trigger = { check_variable = { vpx_flash = 12 } } localization_key = VPX_SPR_flr_12 }
+	text = { trigger = { check_variable = { vpx_flash = 13 } } localization_key = VPX_SPR_flr_13 }
+	text = { trigger = { check_variable = { vpx_flash = 14 } } localization_key = VPX_SPR_flr_14 }
+	text = { trigger = { check_variable = { vpx_flash = 15 } } localization_key = VPX_SPR_flr_15 }
+	text = { trigger = { check_variable = { vpx_flash = 16 } } localization_key = VPX_SPR_flr_16 }
+	text = { trigger = { check_variable = { vpx_flash = 17 } } localization_key = VPX_SPR_flr_17 }
+	text = { localization_key = VPX_blank }
+}
+defined_text = {
+	name = VPX_SPR_flashp
+	text = { trigger = { check_variable = { vpx_flash_p = 1 } } localization_key = VPX_SPR_pn_0 }
+	text = { trigger = { check_variable = { vpx_flash_p = 2 } } localization_key = VPX_SPR_pn_1 }
+	text = { trigger = { check_variable = { vpx_flash_p = 3 } } localization_key = VPX_SPR_pn_2 }
+	text = { trigger = { check_variable = { vpx_flash_p = 4 } } localization_key = VPX_SPR_pn_3 }
+	text = { trigger = { check_variable = { vpx_flash_p = 5 } } localization_key = VPX_SPR_pn_4 }
+	text = { trigger = { check_variable = { vpx_flash_p = 6 } } localization_key = VPX_SPR_pn_5 }
+	text = { trigger = { check_variable = { vpx_flash_p = 7 } } localization_key = VPX_SPR_pn_6 }
+	text = { trigger = { check_variable = { vpx_flash_p = 8 } } localization_key = VPX_SPR_pn_7 }
+	text = { trigger = { check_variable = { vpx_flash_p = 9 } } localization_key = VPX_SPR_pn_8 }
+	text = { trigger = { check_variable = { vpx_flash_p = 10 } } localization_key = VPX_SPR_pn_9 }
+	text = { trigger = { check_variable = { vpx_flash_p = 11 } } localization_key = VPX_SPR_pn_10 }
+	text = { trigger = { check_variable = { vpx_flash_p = 12 } } localization_key = VPX_SPR_pn_11 }
+	text = { trigger = { check_variable = { vpx_flash_p = 13 } } localization_key = VPX_SPR_pn_12 }
+	text = { trigger = { check_variable = { vpx_flash_p = 14 } } localization_key = VPX_SPR_pn_13 }
+	text = { trigger = { check_variable = { vpx_flash_p = 15 } } localization_key = VPX_SPR_pn_14 }
+	text = { trigger = { check_variable = { vpx_flash_p = 16 } } localization_key = VPX_SPR_pn_15 }
+	text = { trigger = { check_variable = { vpx_flash_p = 17 } } localization_key = VPX_SPR_pn_16 }
+	text = { trigger = { check_variable = { vpx_flash_p = 18 } } localization_key = VPX_SPR_pn_17 }
+	text = { trigger = { check_variable = { vpx_flash_p = 19 } } localization_key = VPX_SPR_pn_18 }
+	text = { trigger = { check_variable = { vpx_flash_p = 20 } } localization_key = VPX_SPR_pn_19 }
+	text = { trigger = { check_variable = { vpx_flash_p = 21 } } localization_key = VPX_SPR_pn_20 }
+	text = { trigger = { check_variable = { vpx_flash_p = 22 } } localization_key = VPX_SPR_pn_21 }
+	text = { trigger = { check_variable = { vpx_flash_p = 23 } } localization_key = VPX_SPR_pn_22 }
+	text = { trigger = { check_variable = { vpx_flash_p = 24 } } localization_key = VPX_SPR_pn_23 }
+	text = { localization_key = VPX_blank }
+}
+defined_text = {
 	name = VPX_SPR_selname
 	text = { trigger = { check_variable = { vpx_sel = 1 } } localization_key = VPX_SPR_rn_1 }
 	text = { trigger = { check_variable = { vpx_sel = 2 } } localization_key = VPX_SPR_rn_2 }

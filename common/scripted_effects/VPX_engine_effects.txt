@@ -139,6 +139,12 @@ vpx_compute = {
 					multiply_temp_variable = { vnr = 0.1 } add_to_temp_variable = { vnr = 0.95 }
 					multiply_temp_variable = { vv = vnr }
 				}
+				if = {
+					limit = { check_variable = { vpx_noise = 2 } }
+					set_temp_variable_to_random = { var = vnr min = 0 max = 1 }
+					multiply_temp_variable = { vnr = 0.04 } add_to_temp_variable = { vnr = 0.98 }
+					multiply_temp_variable = { vv = vnr }
+				}
 				set_variable = { vpx_res^vix = vv }
 				add_to_temp_variable = { vtot = vv }
 			}
@@ -326,9 +332,10 @@ vpx_store_poll = {
 	set_variable = { vpx_poll_ready = 1 }
 }
 
-# 民调（不带随机）
+# 民调（竞选期带小幅抽样波动，其余时候不带随机）
 vpx_run_poll = {
 	set_temp_variable = { vpx_noise = 0 }
+	if = { limit = { check_variable = { vpx_phase = 1 } } set_temp_variable = { vpx_noise = 2 } }
 	vpx_compute = yes
 	vpx_store_poll = yes
 	vpx_update_gov = yes
@@ -343,6 +350,7 @@ vpx_run_result = {
 
 # 开票核心：计票，各地区自东向西逐批揭晓
 vpx_run_result_core = {
+	set_temp_variable = { vwas = vpx_phase }
 	set_temp_variable = { vpx_noise = 1 }
 	vpx_compute = yes
 	for_loop_effect = { start = 0 end = vpx_R value = vr
@@ -355,36 +363,129 @@ vpx_run_result_core = {
 	set_variable = { vpx_anim = 0 } set_variable = { vpx_done = 0 } set_variable = { vpx_runw = 0 }
 	set_variable = { vpx_view = 2 } set_variable = { vpx_phase = 2 } set_variable = { vpx_tab = 1 }
 	set_country_flag = vpx_open
+	vpx_count_start = yes
 	vpx_refresh_all = yes
-	country_event = { id = VPX.1 hours = 6 }
+	# 开票中途重新计票时不再另起一条事件链
+	if = { limit = { NOT = { check_variable = { vwas = 2 } } } country_event = { id = VPX.1 hours = 2 } }
 }
 
-# 揭晓下一批地区（每批约十分之一）
+# 建开票用的数组：各地区起步时间、早期偏差。开票共 36 步（每步 2 小时），每个地区用 14 步从 0 开到 100%
+vpx_count_start = {
+	clear_array = vpx_live clear_array = vpx_bias clear_array = vpx_cpct clear_array = vpx_called clear_array = vpx_rstart
+	clear_array = vpx_nwin clear_array = vpx_lfr clear_array = vpx_rn clear_array = vpx_inat
+	for_loop_effect = { start = 0 end = vpx_R value = vr
+		add_to_array = { vpx_cpct = 0 } add_to_array = { vpx_called = 0 } add_to_array = { vpx_rstart = 0 } add_to_array = { vpx_nwin = 0 } add_to_array = { vpx_lfr = 1 }
+		for_loop_effect = { start = 0 end = 24 value = vm
+			add_to_array = { vpx_live = 0 }
+			set_temp_variable_to_random = { var = vnr min = 0 max = 1 }
+			subtract_from_temp_variable = { vnr = 0.5 } multiply_temp_variable = { vnr = 0.9 }
+			add_to_array = { vpx_bias = vnr }
+		}
+	}
+	for_loop_effect = { start = 0 end = 24 value = vm add_to_array = { vpx_rn = 0 } add_to_array = { vpx_inat = 0 } }
+	set_temp_variable = { vspan = vpx_R } subtract_from_temp_variable = { vspan = 1 }
+	if = { limit = { check_variable = { vspan < 1 } } set_temp_variable = { vspan = 1 } }
+	for_loop_effect = { start = 0 end = vpx_R value = vi
+		set_temp_variable = { vr = vpx_ord^vi }
+		set_temp_variable = { vs = vi } multiply_temp_variable = { vs = 22 } divide_temp_variable = { vs = vspan } subtract_from_temp_variable = { vs = 0.499 } round_temp_variable = vs
+		if = { limit = { check_variable = { vs < 0 } } set_temp_variable = { vs = 0 } }
+		set_variable = { vpx_rstart^vr = vs }
+	}
+	set_variable = { vpx_anim_t = 0 } set_variable = { vpx_count_pct = 0 } set_variable = { vpx_callf = 0 }
+	set_variable = { vpx_flash = 0 } set_variable = { vpx_flash_p = 0 } set_variable = { vpx_flash_t = 0 }
+}
+
+# 开票走一步：早开出的票带偏差（越接近开完越小），领先者可能反超；差距够大且与最终结果一致时提前确定
 vpx_reveal_step = {
 	if = {
 		limit = { check_variable = { vpx_phase = 2 } }
-		set_temp_variable = { vbatch = vpx_R } divide_temp_variable = { vbatch = 10 } add_to_temp_variable = { vbatch = 0.5 } round_temp_variable = vbatch
-		if = { limit = { check_variable = { vbatch < 1 } } set_temp_variable = { vbatch = 1 } }
-		for_loop_effect = { start = 0 end = vbatch value = vb
+		add_to_variable = { vpx_anim_t = 1 }
+		set_variable = { vpx_anim = 0 } set_variable = { vpx_runw = 0 }
+		set_temp_variable = { vwsum = 0 } set_temp_variable = { vcallw = 0 }
+		for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_rn^vm = 0 } }
+		if = { limit = { check_variable = { vpx_flash_t > 0 } } subtract_from_variable = { vpx_flash_t = 1 } }
+		for_loop_effect = { start = 0 end = vpx_R value = vr
+			if = { limit = { check_variable = { vpx_occf^vr = 0 } } add_to_temp_variable = { vwsum = vpx_rw^vr } }
+			set_temp_variable = { vc = vpx_anim_t } subtract_from_temp_variable = { vc = vpx_rstart^vr } divide_temp_variable = { vc = 14 }
+			if = { limit = { check_variable = { vc > 1 } } set_temp_variable = { vc = 1 } }
 			if = {
-				limit = { check_variable = { vpx_anim < vpx_R } }
-				set_temp_variable = { vrr = vpx_ord^vpx_anim }
-				set_variable = { vpx_rev^vrr = 1 }
-				if = { limit = { check_variable = { vpx_occf^vrr = 0 } } add_to_variable = { vpx_runw = vpx_rw^vrr } }
+				limit = { check_variable = { vc > 0 } }
+				set_variable = { vpx_rev^vr = 1 }
+				set_variable = { vpx_cpct^vr = vc } multiply_variable = { vpx_cpct^vr = 100 } round_variable = vpx_cpct^vr
+				if = { limit = { check_variable = { vpx_occf^vr = 1 } } set_variable = { vpx_called^vr = 1 } set_variable = { vpx_lfr^vr = 1 } set_variable = { vpx_nwin^vr = 0 } }
+				else = {
+					set_temp_variable = { vbase = vr } multiply_temp_variable = { vbase = 24 }
+					set_temp_variable = { vu = 1 } subtract_from_temp_variable = { vu = vc }
+					set_temp_variable = { vsum = 0 }
+					for_loop_effect = { start = 0 end = 24 value = vm
+						set_temp_variable = { vix = vbase } add_to_temp_variable = { vix = vm }
+						set_variable = { vpx_live^vix = 0 }
+						if = {
+							limit = { check_variable = { vpx_cres^vix > 0 } }
+							set_temp_variable = { vv = vpx_bias^vix } multiply_temp_variable = { vv = vu } add_to_temp_variable = { vv = 1 }
+							multiply_temp_variable = { vv = vpx_cres^vix }
+							if = { limit = { check_variable = { vv < 0 } } set_temp_variable = { vv = 0 } }
+							set_variable = { vpx_live^vix = vv } add_to_temp_variable = { vsum = vv }
+						}
+					}
+					set_temp_variable = { vb1 = -1 } set_temp_variable = { vb2 = -1 } set_temp_variable = { vbi = 0 }
+					set_temp_variable = { vwc = vpx_rw^vr } multiply_temp_variable = { vwc = vc }
+					for_loop_effect = { start = 0 end = 24 value = vm
+						set_temp_variable = { vix = vbase } add_to_temp_variable = { vix = vm }
+						if = {
+							limit = { check_variable = { vpx_live^vix > 0 } check_variable = { vsum > 0 } }
+							multiply_variable = { vpx_live^vix = 100 } divide_variable = { vpx_live^vix = vsum }
+							set_temp_variable = { vv = vpx_live^vix }
+							if = { limit = { check_variable = { vv > vb1 } } set_temp_variable = { vb2 = vb1 } set_temp_variable = { vb1 = vv } set_temp_variable = { vbi = vm } }
+							else_if = { limit = { check_variable = { vv > vb2 } } set_temp_variable = { vb2 = vv } }
+							multiply_temp_variable = { vv = vwc } add_to_variable = { vpx_rn^vm = vv }
+						}
+					}
+					add_to_variable = { vpx_runw = vwc }
+					set_variable = { vpx_nwin^vr = vbi } add_to_variable = { vpx_nwin^vr = 1 }
+					if = {
+						limit = { check_variable = { vpx_called^vr = 0 } }
+						set_temp_variable = { vok = 0 }
+						if = { limit = { check_variable = { vc > 0.999 } } set_temp_variable = { vok = 1 } }
+						set_temp_variable = { vgap = vb1 } subtract_from_temp_variable = { vgap = vb2 }
+						set_temp_variable = { vbar = vu } multiply_temp_variable = { vbar = 25 }
+						set_temp_variable = { vw1 = vbi } add_to_temp_variable = { vw1 = 1 }
+						if = { limit = { check_variable = { vc > 0.45 } check_variable = { vgap > vbar } check_variable = { vpx_cwin^vr = vw1 } } set_temp_variable = { vok = 1 } }
+						if = { limit = { check_variable = { vok = 1 } } set_variable = { vpx_called^vr = 1 } set_variable = { vpx_flash = vr } add_to_variable = { vpx_flash = 1 } set_variable = { vpx_flash_p = vw1 } set_variable = { vpx_flash_t = 2 } }
+					}
+					# 地图帧：未确定用浅色（颜色族帧 + 10）
+					set_variable = { vpx_lfr^vr = vpx_fam^vbi } add_to_variable = { vpx_lfr^vr = 1 }
+					if = { limit = { check_variable = { vpx_called^vr = 0 } } add_to_variable = { vpx_lfr^vr = 10 } }
+				}
+			}
+			if = {
+				limit = { check_variable = { vpx_called^vr = 1 } }
 				add_to_variable = { vpx_anim = 1 }
+				if = { limit = { check_variable = { vpx_occf^vr = 0 } } add_to_temp_variable = { vcallw = vpx_rw^vr } }
 			}
 		}
+		set_variable = { vpx_count_pct = 100 } set_variable = { vpx_callf = 1 }
 		if = {
-			limit = { NOT = { check_variable = { vpx_anim < vpx_R } } }
+			limit = { check_variable = { vwsum > 0 } }
+			set_variable = { vpx_count_pct = vpx_runw } multiply_variable = { vpx_count_pct = 100 } divide_variable = { vpx_count_pct = vwsum }
+			set_variable = { vpx_callf = vcallw } divide_variable = { vpx_callf = vwsum }
+		}
+		for_loop_effect = { start = 0 end = 24 value = vm
+			set_variable = { vpx_inat^vm = 0 }
+			if = { limit = { check_variable = { vpx_runw > 0 } } set_variable = { vpx_inat^vm = vpx_rn^vm } divide_variable = { vpx_inat^vm = vpx_runw } }
+		}
+		if = {
+			limit = { check_variable = { vpx_anim_t > 35 } }
 			set_variable = { vpx_done = 1 }
 			set_variable = { vpx_phase = 3 }
+			set_variable = { vpx_count_pct = 100 } set_variable = { vpx_callf = 1 } set_variable = { vpx_flash_t = 0 }
 			vpx_install_parliament = yes
 			vpx_refresh_all = yes
 			country_event = { id = VPX.2 days = 1 }
 		}
 		else = {
 			vpx_refresh_all = yes
-			country_event = { id = VPX.1 hours = 6 }
+			country_event = { id = VPX.1 hours = 2 }
 		}
 	}
 }
@@ -471,6 +572,7 @@ vpx_refresh_all = {
 				set_temp_variable = { vix = vbase } add_to_temp_variable = { vix = vm }
 				set_temp_variable = { vv = vpx_lres^vix }
 				if = { limit = { check_variable = { vshow = 2 } } set_temp_variable = { vv = vpx_cres^vix } }
+				if = { limit = { check_variable = { vshow = 2 } check_variable = { vpx_done = 0 } } set_temp_variable = { vv = vpx_live^vix } }
 				if = { limit = { check_variable = { vv > vb1 } } set_temp_variable = { vb2 = vb1 } set_temp_variable = { vb1 = vv } set_temp_variable = { vbi = vm } }
 				else_if = { limit = { check_variable = { vv > vb2 } } set_temp_variable = { vb2 = vv } }
 			}
@@ -478,6 +580,7 @@ vpx_refresh_all = {
 				limit = { check_variable = { vbi > -0.5 } }
 				set_variable = { vpx_frame^vr = vpx_fam^vbi } add_to_variable = { vpx_frame^vr = 1 }
 				set_variable = { vpx_lead^vr = vpx_frame^vr }
+				if = { limit = { check_variable = { vshow = 2 } check_variable = { vpx_done = 0 } } set_variable = { vpx_frame^vr = vpx_lfr^vr } }
 				set_temp_variable = { vmg = vb1 } subtract_from_temp_variable = { vmg = vb2 }
 				set_variable = { vpx_mar^vr = vmg }
 			}
@@ -497,7 +600,7 @@ vpx_refresh_all = {
 			set_variable = { vpx_mar2^vbj = 1000 }
 		}
 	}
-	set_variable = { vpx_prog = vpx_anim } multiply_variable = { vpx_prog = 100 } divide_variable = { vpx_prog = vpx_R } round_variable = vpx_prog clamp_variable = { var = vpx_prog min = 0 max = 100 }
+	vpx_progress = yes
 	# 前四名卡片：议会页看现任议会，地图页看民调 / 开票
 	if = {
 		limit = { check_variable = { vpx_tab = 2 } }
@@ -505,13 +608,14 @@ vpx_refresh_all = {
 	}
 	else_if = {
 		limit = { check_variable = { vpx_view = 2 } }
-		# 开票中：席位按已开票地区的人口比例逐步显示
+		# 开票中：席位按“已确定地区”的人口比例逐步分配；得票率是已开出选票的实时值
 		set_temp_variable = { vfrac = 1 }
-		if = { limit = { check_variable = { vpx_done = 0 } } set_temp_variable = { vfrac = vpx_runw } divide_temp_variable = { vfrac = 100 } }
+		if = { limit = { check_variable = { vpx_done = 0 } } set_temp_variable = { vfrac = vpx_callf } }
 		if = { limit = { check_variable = { vfrac > 1 } } set_temp_variable = { vfrac = 1 } }
 		for_loop_effect = { start = 0 end = 24 value = vm
 			set_variable = { vpx_ks^vm = vpx_cseat^vm } multiply_variable = { vpx_ks^vm = vfrac } round_variable = vpx_ks^vm
 			set_variable = { vpx_kv^vm = vpx_cnat^vm } set_variable = { vpx_ku^vm = vpx_cup^vm }
+			if = { limit = { check_variable = { vpx_done = 0 } } set_variable = { vpx_kv^vm = vpx_inat^vm } set_variable = { vpx_ku^vm = 0 } }
 		}
 	}
 	else = {
@@ -545,7 +649,11 @@ vpx_bar = {
 	if = { limit = { check_variable = { vpx_resgov = 1 } } set_variable = { vpx_bally = vpx_bres } }
 	add_to_variable = { vpx_bgov = vpx_bally }
 	set_variable = { vpx_f^24 = vpx_bres } multiply_variable = { vpx_f^24 = 130 } divide_variable = { vpx_f^24 = vpx_S }
-	set_variable = { vpx_f^25 = vpx_bvac } multiply_variable = { vpx_f^25 = 130 } divide_variable = { vpx_f^25 = vpx_S }
+	# 还没开出来的席位也占位（画成空白），否则开票中途议席条会被撑满
+	set_temp_variable = { vunc = vpx_S } subtract_from_temp_variable = { vunc = vpx_bgov } subtract_from_temp_variable = { vunc = vpx_bopp } subtract_from_temp_variable = { vunc = vpx_bres } add_to_temp_variable = { vunc = vpx_bally } subtract_from_temp_variable = { vunc = vpx_bvac }
+	if = { limit = { check_variable = { vunc < 0.5 } } set_temp_variable = { vunc = 0 } }
+	set_temp_variable = { vblank = vpx_bvac } add_to_temp_variable = { vblank = vunc }
+	set_variable = { vpx_f^25 = vblank } multiply_variable = { vpx_f^25 = 130 } divide_variable = { vpx_f^25 = vpx_S }
 	set_temp_variable = { vlr_n = 26 } set_temp_variable = { vlr_t = 130 }
 	vpx_lr = yes
 	set_temp_variable = { vgres = 0 }
@@ -571,7 +679,9 @@ vpx_bar = {
 		}
 	}
 	for_loop_effect = { start = 0 end = vnres value = vt if = { limit = { check_variable = { vbi2 < 130 } } set_variable = { vpx_seg^vbi2 = 22 } add_to_temp_variable = { vbi2 = 1 } } }
-	for_loop_effect = { start = 0 end = vpx_o^25 value = vt if = { limit = { check_variable = { vbi2 < 130 } } set_variable = { vpx_seg^vbi2 = 23 } add_to_temp_variable = { vbi2 = 1 } } }
+	set_temp_variable = { vvac = 0 }
+	if = { limit = { check_variable = { vblank > 0 } } set_temp_variable = { vvac = vpx_o^25 } multiply_temp_variable = { vvac = vpx_bvac } divide_temp_variable = { vvac = vblank } round_temp_variable = vvac }
+	for_loop_effect = { start = 0 end = vvac value = vt if = { limit = { check_variable = { vbi2 < 130 } } set_variable = { vpx_seg^vbi2 = 23 } add_to_temp_variable = { vbi2 = 1 } } }
 	for_loop_effect = { start = vbi2 end = 130 value = vk set_variable = { vpx_seg^vk = 1 } }
 }
 
@@ -580,13 +690,13 @@ vpx_legend = {
 	for_loop_effect = { start = 0 end = 24 value = vm set_variable = { vpx_lc^vm = 0 } }
 	for_loop_effect = { start = 0 end = vpx_R value = vr
 		set_temp_variable = { vw = 0 }
-		if = { limit = { check_variable = { vpx_view = 2 } check_variable = { vpx_rev^vr = 1 } } set_temp_variable = { vw = vpx_cwin^vr } }
+		if = { limit = { check_variable = { vpx_view = 2 } check_variable = { vpx_rev^vr = 1 } } set_temp_variable = { vw = vpx_cwin^vr } if = { limit = { check_variable = { vpx_done = 0 } } set_temp_variable = { vw = vpx_nwin^vr } } }
 		else_if = { limit = { check_variable = { vpx_view = 1 } } set_temp_variable = { vw = vpx_lwin^vr } }
 		if = { limit = { check_variable = { vw > 0.5 } check_variable = { vpx_occf^vr = 0 } } subtract_from_temp_variable = { vw = 1 } add_to_variable = { vpx_lc^vw = 1 } }
 	}
 	for_loop_effect = { start = 0 end = 24 value = vm
 		set_variable = { vpx_key^vm = vpx_lc^vm } multiply_variable = { vpx_key^vm = 1000 }
-		set_temp_variable = { vv = vpx_lnat^vm } if = { limit = { check_variable = { vpx_view = 2 } } set_temp_variable = { vv = vpx_cnat^vm } }
+		set_temp_variable = { vv = vpx_lnat^vm } if = { limit = { check_variable = { vpx_view = 2 } } set_temp_variable = { vv = vpx_cnat^vm } if = { limit = { check_variable = { vpx_done = 0 } } set_temp_variable = { vv = vpx_inat^vm } } }
 		add_to_variable = { vpx_key^vm = vv }
 		if = { limit = { check_variable = { vpx_lc^vm = 0 } check_variable = { vv < 5 } } set_variable = { vpx_key^vm = -1 } }
 	}
@@ -647,16 +757,38 @@ vpx_rally = {
 	}
 }
 
+# 竞选期开始：千禧在竞选活动开始 14 天后投票
+vpx_set_eday = {
+	set_variable = { vpx_clen = 14 } set_variable = { vpx_left = 13 }
+	set_variable = { vpx_eday = global.num_days } add_to_variable = { vpx_eday = 13 }
+	set_variable = { vpx_camp_due = global.num_days } add_to_variable = { vpx_camp_due = 2.5 }
+}
+
+# 进度条（0~100）：竞选期 = 竞选进度；开票期 = 已开票比例
+vpx_progress = {
+	set_variable = { vpx_prog = 0 }
+	if = {
+		limit = { check_variable = { vpx_phase = 1 } check_variable = { vpx_clen > 0 } }
+		set_variable = { vpx_prog = vpx_clen } subtract_from_variable = { vpx_prog = vpx_left } multiply_variable = { vpx_prog = 100 } divide_variable = { vpx_prog = vpx_clen }
+	}
+	else_if = { limit = { check_variable = { vpx_phase = 2 } } set_variable = { vpx_prog = vpx_count_pct } }
+	else_if = { limit = { check_variable = { vpx_phase = 3 } } set_variable = { vpx_prog = 100 } }
+	clamp_variable = { var = vpx_prog min = 0 max = 100 }
+	round_variable = vpx_prog
+}
+
 # 每天由 on_action 调用（只对玩家控制的国家）
 vpx_daily = {
+	if = { limit = { has_country_flag = vpx_waiting NOT = { has_country_flag = elections_in_progress } } clr_country_flag = vpx_waiting }
 	if = {
-		limit = { has_country_flag = elections_in_progress NOT = { has_country_flag = vpx_campaign } }
+		limit = { has_country_flag = elections_in_progress NOT = { has_country_flag = vpx_campaign } NOT = { has_country_flag = vpx_waiting } }
 		set_country_flag = vpx_campaign
 		clr_country_flag = vpx_pending
 		if = { limit = { check_variable = { vpx_phase = 2 } } vpx_install_parliament = yes }
 		for_loop_effect = { start = 0 end = vpx_R value = vr set_variable = { vpx_camp^vr = 0 } }
 		set_variable = { vpx_phase = 1 } set_variable = { vpx_view = 1 } set_variable = { vpx_tab = 1 }
 		set_country_flag = vpx_open
+		vpx_set_eday = yes
 		vpx_run_poll = yes
 	}
 	else_if = {
@@ -664,6 +796,25 @@ vpx_daily = {
 		clr_country_flag = vpx_campaign
 		clr_country_flag = vpx_pending
 		vpx_run_result = yes
+	}
+	if = {
+		limit = { has_country_flag = vpx_campaign }
+		set_variable = { vpx_left = vpx_eday } subtract_from_variable = { vpx_left = global.num_days }
+		if = { limit = { check_variable = { vpx_left < 0 } } set_variable = { vpx_left = 0 } }
+		if = {
+			# 到了投票日就开票；千禧的选举旗标要等组阁完成才清除，期间不再重开竞选期
+			limit = { check_variable = { vpx_left < 0.5 } }
+			clr_country_flag = vpx_campaign
+			clr_country_flag = vpx_pending
+			set_country_flag = vpx_waiting
+			vpx_run_result = yes
+		}
+		else_if = {
+			limit = { check_variable = { global.num_days > vpx_camp_due } }
+			set_variable = { vpx_camp_due = global.num_days } add_to_variable = { vpx_camp_due = 2.5 }
+			vpx_run_poll = yes
+		}
+		else = { vpx_progress = yes }
 	}
 	if = {
 		limit = { has_country_flag = vpx_pending NOT = { has_country_flag = vpx_campaign } }
@@ -705,6 +856,7 @@ vpx_shutdown = {
 	clr_country_flag = vpx_open
 	clr_country_flag = vpx_campaign
 	clr_country_flag = vpx_pending
+	clr_country_flag = vpx_waiting
 	if = { limit = { has_dynamic_modifier = { modifier = vpx_parliament_modifier } } remove_dynamic_modifier = { modifier = vpx_parliament_modifier } }
 }
 
@@ -817,7 +969,7 @@ vpx_refresh_sel = {
 		for_loop_effect = { start = 0 end = 24 value = vm
 			set_temp_variable = { vix = vbase } add_to_temp_variable = { vix = vm }
 			if = { limit = { check_variable = { vpx_view = 1 } check_variable = { vpx_poll_ready = 1 } } set_variable = { vpx_key^vm = vpx_lres^vix } set_variable = { vpx_s_has = 1 } }
-			else_if = { limit = { check_variable = { vpx_view = 2 } check_variable = { vpx_rev^vsr = 1 } } set_variable = { vpx_key^vm = vpx_cres^vix } set_variable = { vpx_s_has = 1 } }
+			else_if = { limit = { check_variable = { vpx_view = 2 } check_variable = { vpx_rev^vsr = 1 } } set_variable = { vpx_key^vm = vpx_cres^vix } set_variable = { vpx_s_has = 1 } if = { limit = { check_variable = { vpx_done = 0 } } set_variable = { vpx_key^vm = vpx_live^vix } set_variable = { vpx_s_cpct = vpx_cpct^vsr } } }
 		}
 	}
 	set_temp_variable = { vbk = 0.04 } set_temp_variable = { vbj = -1 }
