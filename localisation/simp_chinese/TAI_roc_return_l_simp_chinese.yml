@@ -548,8 +548,6 @@
  TAI_military_readiness_category_desc: "整军备战，消除国军的结构性弱点。台湾时期的国军面临两岸军力失衡、兵役制度转型与黑金政治渗透等问题；这些决议以演习、军购、教召与查察贿选，逐步改善国军的战备。"
  TAI_reconstruction_category: "光复区治理"
  TAI_reconstruction_category_desc: "光复之后的大陆百废待举：清剿残部、安定民心、整肃吏治。政府必须同时处理解放军残部、物价飞涨、接收腐败与地方割据，每一个问题都可能动摇新政权的根基。"
- Juche: "主体思想"
- Juche_desc: "主体思想：朝鲜劳动党的官方意识形态，以领袖为核心的世袭共产主义体制。"
 
  ### v3.4
  TAI_red_insurgency_3: "中共游击区（严重）"

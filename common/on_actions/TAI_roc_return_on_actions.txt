@@ -31,8 +31,6 @@ on_actions = {
 				else_if = { limit = { is_historical_focus_on = yes } set_global_flag = TAI_HISTORICAL_FOCUS_PATH }
 			}
 			# /v3.8
-			# 朝鲜：主体思想（仅外观，深深红配色）
-			if = { limit = { country_exists = NKO } NKO = { TAI_nko_juche_look = yes } }
 		}
 	}
 
@@ -75,10 +73,6 @@ on_actions = {
 				country_event = { id = roc_return.62 days = 1 }
 			}
 		}
-	}
-
-	on_monthly_NKO = {
-		effect = { TAI_nko_juche_look = yes }
 	}
 
 	# v3.4

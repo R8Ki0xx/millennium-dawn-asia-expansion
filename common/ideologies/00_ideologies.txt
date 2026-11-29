@@ -1,4 +1,4 @@
-# MD ROC Return —— 覆盖千禧黎明 00_ideologies.txt：只给每个子意识形态加 color，并新增仅外观用的 Juche
+# MD ROC Return —— 覆盖千禧黎明 00_ideologies.txt：只给每个子意识形态加 color
 ideologies = {
 	#Western
 	democratic = {
@@ -59,7 +59,6 @@ ideologies = {
 
 		types = {
 			communist_state = { color = { 140 35 35 } }
-			Juche = { can_be_randomly_selected = no color = { 117 26 8 } }  # MD ROC Return：朝鲜（仅外观）
 
 			Conservative = { color = { 111 117 128 } }
 

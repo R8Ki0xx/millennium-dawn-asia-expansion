@@ -362,8 +362,3 @@ TAI_dbf_carpetbag_remove = {
 	if = { limit = { has_dynamic_modifier = { modifier = TAI_dbf_carpetbag } } remove_dynamic_modifier = { modifier = TAI_dbf_carpetbag } custom_effect_tooltip = TAI_dbf_carpetbag_remove_tt }
 	set_variable = { TAI_dbf_carpetbag_lvl = 0 }
 }
-
-# Scope: NKO. Cosmetic only: the communist_state leader shows as Juche (deep red on the map / pie chart)
-TAI_nko_juche_look = {
-	if = { limit = { has_country_leader_ideology = communist_state } set_country_leader_ideology = Juche }
-}
