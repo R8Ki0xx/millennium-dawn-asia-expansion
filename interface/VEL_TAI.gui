@@ -217,7 +217,7 @@ guiTypes = {
 		buttonType = { name = "vb_tai_bh_21" spriteType = "GFX_VEL_box_hit" position = { x = 96 y = 8 } pdx_tooltip = "VEL_TAI_tt_r22" }
 			}
 		}
-		buttonType = { name = "vb_tai_xbtn" spriteType = "GFX_button_221x34" position = { x = 24 y = 230 } buttonFont = "hoi_16mbs" buttonText = "VEL_TAI_xbtn" pdx_tooltip = "VEL_TAI_tt_xbtn" }
+		buttonType = { name = "vb_tai_xbtn" spriteType = "GFX_button_221x34" position = { x = 22 y = 568 } buttonFont = "hoi_16mbs" buttonText = "VEL_TAI_xbtn" pdx_tooltip = "VEL_TAI_tt_xbtn" }
 		iconType = { name = "vb_tai_ls_0" spriteType = "GFX_VEL_TAI_swatch" position = { x = 20 y = 640 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vb_tai_lt_0" position = { x = 44 y = 638 } font = "hoi_16mbs" text = "VEL_TAI_li_1" maxWidth = 105 maxHeight = 20 fixedsize = yes }
 		buttonType = { name = "vb_tai_lb_0" spriteType = "GFX_VEL_rowl_hit" position = { x = 18 y = 638 } pdx_tooltip = "VEL_TAI_tt_r1" }

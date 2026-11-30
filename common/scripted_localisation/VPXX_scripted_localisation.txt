@@ -127,6 +127,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SYR }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_IRQ }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_PAK }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SOV }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_BRM }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_SIA }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on check_variable = { vpxx_d_sel > 0 } } localization_key = VPXX_sub_IND }
@@ -195,6 +196,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_1 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_1 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_1 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_1 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_1 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_1 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_1 }
@@ -259,6 +261,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_2 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_2 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_2 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_2 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_2 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_2 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_2 }
@@ -323,6 +326,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_3 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_3 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_3 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_3 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_3 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_3 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_3 }
@@ -387,6 +391,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_4 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_4 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_4 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_4 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_4 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_4 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_4 }
@@ -451,6 +456,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_5 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_5 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_5 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_5 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_5 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_5 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_5 }
@@ -515,6 +521,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_pn_SYR_6 }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_pn_IRQ_6 }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_pn_PAK_6 }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_pn_SOV_6 }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_pn_BRM_6 }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_pn_SIA_6 }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_pn_IND_6 }
@@ -579,6 +586,7 @@ defined_text = {
 	text = { trigger = { original_tag = SYR has_country_flag = vpx_on } localization_key = VPXX_emb_SYR }
 	text = { trigger = { original_tag = IRQ has_country_flag = vpx_on } localization_key = VPXX_emb_IRQ }
 	text = { trigger = { original_tag = PAK has_country_flag = vpx_on } localization_key = VPXX_emb_PAK }
+	text = { trigger = { original_tag = SOV has_country_flag = vpx_on } localization_key = VPXX_emb_SOV }
 	text = { trigger = { original_tag = BRM has_country_flag = vpx_on } localization_key = VPXX_emb_BRM }
 	text = { trigger = { original_tag = SIA has_country_flag = vpx_on } localization_key = VPXX_emb_SIA }
 	text = { trigger = { original_tag = IND has_country_flag = vpx_on } localization_key = VPXX_emb_IND }

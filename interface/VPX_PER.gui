@@ -295,7 +295,7 @@ guiTypes = {
 		buttonType = { name = "vpx_r_25" spriteType = "GFX_VPX_PER_26_hit" position = { x = 322 y = 430 } pdx_tooltip = "VPX_PER_tt_26" }
 		buttonType = { name = "vpx_r_17" spriteType = "GFX_VPX_PER_18_hit" position = { x = 328 y = 327 } pdx_tooltip = "VPX_PER_tt_18" }
 		buttonType = { name = "vpx_r_10" spriteType = "GFX_VPX_PER_11_hit" position = { x = 333 y = 295 } pdx_tooltip = "VPX_PER_tt_11" }
-		buttonType = { name = "vpx_xbtn" spriteType = "GFX_button_221x34" position = { x = 30 y = 192 } buttonFont = "hoi_16mbs" buttonText = "VPXX_btn_open" pdx_tooltip = "VPXX_tt_open" }
+		buttonType = { name = "vpx_xbtn" spriteType = "GFX_button_221x34" position = { x = 601 y = 192 } buttonFont = "hoi_16mbs" buttonText = "VPXX_btn_open" pdx_tooltip = "VPXX_tt_open" }
 		iconType = { name = "vpx_ls_0" spriteType = "GFX_VPX_sw" position = { x = 24 y = 618 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vpx_lt_0" position = { x = 43 y = 616 } font = "hoi_16mbs" text = "VPX_PER_li_1" maxWidth = 113 maxHeight = 21 fixedsize = yes }
 		buttonType = { name = "vpx_l_0" spriteType = "GFX_VPX_list_hit" position = { x = 22 y = 616 } pdx_tooltip = "VPX_PER_tt_1" }

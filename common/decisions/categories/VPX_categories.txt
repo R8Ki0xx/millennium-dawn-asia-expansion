@@ -255,6 +255,14 @@ VPX_PAK_category = {
 	visible_when_empty = yes
 	scripted_gui = VPX_PAK_SMALL
 }
+VPX_SOV_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 2090
+	allowed = { original_tag = SOV }
+	visible = { is_ai = no }
+	visible_when_empty = yes
+	scripted_gui = VPX_SOV_SMALL
+}
 VPX_BRM_category = {
 	icon = GFX_decision_category_generic_political_actions
 	priority = 2090

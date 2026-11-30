@@ -290,7 +290,7 @@ guiTypes = {
 		buttonType = { name = "vb_usa_bh_50" spriteType = "GFX_VEL_box_hit" position = { x = 623 y = 311 } pdx_tooltip = "VEL_USA_tt_r51" }
 			}
 		}
-		buttonType = { name = "vb_usa_xbtn" spriteType = "GFX_button_221x34" position = { x = 24 y = 230 } buttonFont = "hoi_16mbs" buttonText = "VEL_USA_xbtn" pdx_tooltip = "VEL_USA_tt_xbtn" }
+		buttonType = { name = "vb_usa_xbtn" spriteType = "GFX_button_221x34" position = { x = 579 y = 568 } buttonFont = "hoi_16mbs" buttonText = "VEL_USA_xbtn" pdx_tooltip = "VEL_USA_tt_xbtn" }
 		iconType = { name = "vb_usa_ls_0" spriteType = "GFX_VEL_USA_swatch" position = { x = 20 y = 639 } alwaystransparent = yes frame = 1 }
 		instantTextBoxType = { name = "vb_usa_lt_0" position = { x = 44 y = 638 } font = "hoi_16mbs" text = "VEL_USA_li_1" maxWidth = 105 maxHeight = 19 fixedsize = yes }
 		buttonType = { name = "vb_usa_lb_0" spriteType = "GFX_VEL_rowl_hit" position = { x = 18 y = 638 } pdx_tooltip = "VEL_USA_tt_r1" }
