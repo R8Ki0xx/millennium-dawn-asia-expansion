@@ -227,6 +227,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 15 } } localization_key = VEL_TAI_ln_15 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 16 } } localization_key = VEL_TAI_ln_16 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 17 } } localization_key = VEL_TAI_ln_17 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 18 } } localization_key = VEL_TAI_ln_18 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 19 } } localization_key = VEL_TAI_ln_19 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_1 = 20 } } localization_key = VEL_TAI_ln_20 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
@@ -307,6 +310,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 15 } } localization_key = VEL_TAI_ln_15 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 16 } } localization_key = VEL_TAI_ln_16 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 17 } } localization_key = VEL_TAI_ln_17 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 18 } } localization_key = VEL_TAI_ln_18 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 19 } } localization_key = VEL_TAI_ln_19 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_2 = 20 } } localization_key = VEL_TAI_ln_20 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
@@ -387,6 +393,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 15 } } localization_key = VEL_TAI_ln_15 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 16 } } localization_key = VEL_TAI_ln_16 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 17 } } localization_key = VEL_TAI_ln_17 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 18 } } localization_key = VEL_TAI_ln_18 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 19 } } localization_key = VEL_TAI_ln_19 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_3 = 20 } } localization_key = VEL_TAI_ln_20 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {
@@ -467,6 +476,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 15 } } localization_key = VEL_TAI_ln_15 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 16 } } localization_key = VEL_TAI_ln_16 }
 	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 17 } } localization_key = VEL_TAI_ln_17 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 18 } } localization_key = VEL_TAI_ln_18 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 19 } } localization_key = VEL_TAI_ln_19 }
+	text = { trigger = { check_variable = { VEL_TAI_fb_g_4 = 20 } } localization_key = VEL_TAI_ln_20 }
 	text = { localization_key = VEL_TAI_name_blank }
 }
 defined_text = {

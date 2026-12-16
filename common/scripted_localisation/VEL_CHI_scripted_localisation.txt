@@ -311,6 +311,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 29 } } localization_key = VEL_CHI_ln_29 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 30 } } localization_key = VEL_CHI_ln_30 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 31 } } localization_key = VEL_CHI_ln_31 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 32 } } localization_key = VEL_CHI_ln_32 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 33 } } localization_key = VEL_CHI_ln_33 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_1 = 34 } } localization_key = VEL_CHI_ln_34 }
 	text = { localization_key = VEL_CHI_name_blank }
 }
 defined_text = {
@@ -405,6 +408,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 29 } } localization_key = VEL_CHI_ln_29 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 30 } } localization_key = VEL_CHI_ln_30 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 31 } } localization_key = VEL_CHI_ln_31 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 32 } } localization_key = VEL_CHI_ln_32 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 33 } } localization_key = VEL_CHI_ln_33 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_2 = 34 } } localization_key = VEL_CHI_ln_34 }
 	text = { localization_key = VEL_CHI_name_blank }
 }
 defined_text = {
@@ -499,6 +505,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 29 } } localization_key = VEL_CHI_ln_29 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 30 } } localization_key = VEL_CHI_ln_30 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 31 } } localization_key = VEL_CHI_ln_31 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 32 } } localization_key = VEL_CHI_ln_32 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 33 } } localization_key = VEL_CHI_ln_33 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_3 = 34 } } localization_key = VEL_CHI_ln_34 }
 	text = { localization_key = VEL_CHI_name_blank }
 }
 defined_text = {
@@ -593,6 +602,9 @@ defined_text = {
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 29 } } localization_key = VEL_CHI_ln_29 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 30 } } localization_key = VEL_CHI_ln_30 }
 	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 31 } } localization_key = VEL_CHI_ln_31 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 32 } } localization_key = VEL_CHI_ln_32 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 33 } } localization_key = VEL_CHI_ln_33 }
+	text = { trigger = { check_variable = { VEL_CHI_fb_g_4 = 34 } } localization_key = VEL_CHI_ln_34 }
 	text = { localization_key = VEL_CHI_name_blank }
 }
 defined_text = {

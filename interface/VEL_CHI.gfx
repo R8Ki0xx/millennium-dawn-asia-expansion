@@ -5,7 +5,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_VEL_CHI_swatch" texturefile = "gfx/interface/scripted_gui/VEL/swatch_CHI.dds" noOfFrames = 8 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_CHI_emb" texturefile = "gfx/interface/scripted_gui/VEL/CHI_emb.dds" noOfFrames = 25 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_CHI_fbmark" texturefile = "gfx/interface/scripted_gui/VEL/CHI_fbmark.dds" legacy_lazy_load = no }
-	spriteType = { name = "GFX_VEL_CHI_ldr" texturefile = "gfx/interface/scripted_gui/VEL/CHI_ldr.dds" noOfFrames = 31 legacy_lazy_load = no }
+	spriteType = { name = "GFX_VEL_CHI_ldr" texturefile = "gfx/interface/scripted_gui/VEL/CHI_ldr.dds" noOfFrames = 34 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_CHIX_base" texturefile = "gfx/interface/scripted_gui/VEL/CHIX_base.dds" legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_CHIX_labels" texturefile = "gfx/interface/scripted_gui/VEL/CHIX_labels.dds" legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_box_hit" texturefile = "gfx/interface/scripted_gui/VEL/box_hit.dds" noOfFrames = 4 legacy_lazy_load = no }

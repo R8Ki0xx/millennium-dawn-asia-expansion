@@ -15,7 +15,7 @@ set_leader_ROC = {
 		}
 	}
 	else_if = { limit = { check_variable = { ruling_party = 1 } }
-		if = { limit = { has_country_flag = ROC_ccp_reformers NOT = { has_country_flag = ROC_ldr_used_wang_yang } NOT = { check_variable = { b = 1 } } }   # v3.15
+		if = { limit = { has_country_flag = ROC_ccp_reformers NOT = { has_country_flag = ROC_ldr_used_wang_yang } NOT = { AND = { has_country_flag = ROC_han_nominated check_variable = { ROC_conservatism_leader = 3 } } } NOT = { check_variable = { b = 1 } } }   # v3.15
 			set_country_flag = ROC_ldr_used_wang_yang
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
@@ -27,7 +27,7 @@ set_leader_ROC = {
 			if = { limit = { has_country_flag = do_not_retire } clr_country_flag = ROC_ldr_used_wang_yang }
 			set_temp_variable = { b = 1 }
 		}
-		if = { limit = { has_country_flag = ROC_ccp_reformers NOT = { has_country_flag = ROC_ldr_used_chen_liangyu } NOT = { check_variable = { b = 1 } } }   # v3.15
+		if = { limit = { has_country_flag = ROC_ccp_reformers NOT = { has_country_flag = ROC_ldr_used_chen_liangyu } NOT = { AND = { has_country_flag = ROC_han_nominated check_variable = { ROC_conservatism_leader = 3 } } } NOT = { check_variable = { b = 1 } } }   # v3.15
 			set_country_flag = ROC_ldr_used_chen_liangyu
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
@@ -76,6 +76,18 @@ set_leader_ROC = {
 			set_temp_variable = { b = 1 }
 		}
 		if = { limit = { check_variable = { ROC_conservatism_leader = 3 } NOT = { check_variable = { b = 1 } } }
+			add_to_variable = { ROC_conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = ROC_ldr_han_kuo_yu
+				picture = "gfx/leaders/ROC/han_kuo_yu.png"
+				ideology = conservatism
+				traits = { }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { ROC_conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		if = { limit = { check_variable = { ROC_conservatism_leader = 4 } NOT = { check_variable = { b = 1 } } }
 			add_to_variable = { ROC_conservatism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
@@ -421,6 +433,34 @@ set_leader_ROC = {
 				traits = { }
 			}
 			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { ROC_Monarchist_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = { limit = { check_variable = { ruling_party = 13 } }
+		if = { limit = { check_variable = { ROC_Neutral_Autocracy_leader = 0 } }
+			add_to_variable = { ROC_Neutral_Autocracy_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = ROC_ldr_liang_su_jung
+				picture = "gfx/leaders/ROC/liang_su_jung.png"
+				ideology = Neutral_Autocracy
+				traits = { }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { ROC_Neutral_Autocracy_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	else_if = { limit = { check_variable = { ruling_party = 15 } }
+		if = { limit = { check_variable = { ROC_oligarchism_leader = 0 } }
+			add_to_variable = { ROC_oligarchism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = ROC_ldr_cheng_siwei
+				picture = "gfx/leaders/ROC/cheng_siwei.png"
+				ideology = oligarchism
+				traits = { }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { ROC_oligarchism_leader = 1 } }
 			set_temp_variable = { b = 1 }
 		}
 	}

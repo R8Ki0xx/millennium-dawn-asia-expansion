@@ -1,0 +1,53 @@
+# MD ROC Return —— 国民党提名韩国瑜：执政时立即接任总统，在野时成为国民党下一位总统参选人
+VEL_TAI_category = {
+	TAI_nominate_han_kuo_yu = {
+		icon = GFX_decision_TAI_roc_flag
+		cost = 50
+		fire_only_once = yes
+		allowed = { original_tag = TAI }
+		visible = {
+			original_tag = TAI
+			NOT = { has_country_flag = ROC_new_chi }
+			NOT = { has_country_flag = ROC_han_nominated }
+			NOT = { has_country_leader = { name = ROC_ldr_han_kuo_yu } }
+		}
+		complete_effect = {
+			set_country_flag = ROC_han_nominated
+			custom_effect_tooltip = ROC_han_nominate_tt
+			hidden_effect = {
+				set_variable = { conservatism_leader = 3 }
+				if = {
+					limit = { check_variable = { ruling_party = 1 } }
+					set_leader = yes
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+}
+
+VEL_CHI_category = {
+	ROC_nominate_han_kuo_yu = {
+		icon = GFX_decision_TAI_roc_flag
+		cost = 50
+		fire_only_once = yes
+		allowed = { OR = { original_tag = CHI original_tag = TAI } }
+		visible = {
+			has_country_flag = ROC_new_chi
+			NOT = { has_country_flag = ROC_han_nominated }
+			NOT = { has_country_leader = { name = ROC_ldr_han_kuo_yu } }
+		}
+		complete_effect = {
+			set_country_flag = ROC_han_nominated
+			custom_effect_tooltip = ROC_han_nominate_tt
+			hidden_effect = {
+				set_variable = { ROC_conservatism_leader = 3 }
+				if = {
+					limit = { check_variable = { ruling_party = 1 } }
+					set_leader = yes
+				}
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+}

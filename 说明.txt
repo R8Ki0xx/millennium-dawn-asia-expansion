@@ -674,3 +674,17 @@
     效果在 TAI_roc_v319_effects.txt 的 TAI_roc_v344_copy_auto_influence，由 ROC_setup_new_chi 的“影响力”段调用。
 - 已知简化：界面没有候选人头像和分页；美国的选举日由开始日期起算的天数决定，不对应现实中的十一月。
 - 版本：3.36.0。
+
+==== 国民党总统人选：韩国瑜 ====
+- 国民党候选顺序改为：连战 → 马英九 → 朱立伦 → 韩国瑜（台湾开局与光复后一致；光复后其后是侯友宜）。台湾开局按日期跳过早年人选，2020 年以后组阁的国民党会直接轮到韩国瑜。
+- 决议“国民党提名韩国瑜”（选举中心内，50 政治点数，仅一次）：国民党执政时立即接任总统；在野时成为下一位人选。
+- 台湾一侧覆盖了千禧黎明的 common/scripted_effects/TAI_political_leaders.txt（千禧更新该文件后需要重新合并）。
+- 光复时国民党的候选顺序现在会带到中华民国（原先中华民国总是从连战重新开始）。
+
+==== 新增人物与肖像署名 ====
+- 台湾：中国民众党增加柯文哲，国民党（务实派）增加王金平。光复后：三民主义大同盟增加梁肃戎，工商建国会增加成思危。这些党上台时由其出任领导人。
+- 四张肖像由维基共享资源照片裁切、抠图、更换背景制成（原图不随模组分发）：
+  · 柯文哲：《民眾黨創黨主席柯文哲2026年照片.jpg》，苗栗縣政府行政處新聞科，署名使用（Attribution）。
+  · 王金平：《王金平委員.jpg》，立法院（Legislative Yuan），署名使用。
+  · 梁肃戎：《梁肅戎院長.jpg》，立法院（Legislative Yuan），署名使用。
+  · 成思危：《Flickr - World Economic Forum - Cheng Siwei - Annual Meeting of the New Champions Tianjin 2008.jpg》，World Economic Forum，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；改制后的肖像同样按 CC BY-SA 2.0 授权。

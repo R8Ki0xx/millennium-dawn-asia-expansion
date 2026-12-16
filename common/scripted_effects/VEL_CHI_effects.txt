@@ -1493,7 +1493,7 @@ VEL_CHI_calc_rank = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 2 } }
 			set_temp_variable = { vel_ci = ROC_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 1 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
-			if = { limit = { check_variable = { vel_ci > 3 } } set_temp_variable = { vel_ci = 3 } }
+			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
 			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 3 }
 		}
 		if = {
@@ -1501,84 +1501,98 @@ VEL_CHI_calc_rank = {
 			set_temp_variable = { vel_ci = ROC_liberalism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 2 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 7 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 8 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 4 } }
 			set_temp_variable = { vel_ci = ROC_socialism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 3 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 12 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 13 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 5 } }
 			set_temp_variable = { vel_ci = ROC_communist_state_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 4 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 15 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 16 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 6 } }
 			set_temp_variable = { vel_ci = ROC_anarchist_communism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 5 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 18 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 19 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 7 } }
 			set_temp_variable = { vel_ci = ROC_Conservative_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 6 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 19 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 20 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_1 = 14 } }
+			set_temp_variable = { vel_ci = ROC_Neutral_Autocracy_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 13 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 22 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 15 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 14 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 21 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 23 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_1 = 16 } }
+			set_temp_variable = { vel_ci = ROC_oligarchism_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 15 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 24 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 17 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_Libertarian_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 16 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 22 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 25 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 19 } }
 			set_temp_variable = { vel_ci = ROC_neutral_Social_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 18 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 23 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 26 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 21 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Populism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 20 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 24 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 27 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 22 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Fascism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 21 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 26 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 29 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 23 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Autocracy_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 22 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 28 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 31 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_1 = 24 } }
 			set_temp_variable = { vel_ci = ROC_Monarchist_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 23 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 30 }
+			set_variable = { VEL_CHI_fb_g_1 = vel_ci } add_to_variable = { VEL_CHI_fb_g_1 = 33 }
 		}
 		if = { limit = { check_variable = { vel_bj > 4.5 } } set_variable = { VEL_CHI_fb_ext = 1 } }
 		set_variable = { VEL_CHI_fb_l_1 = 0 }
@@ -1641,7 +1655,7 @@ VEL_CHI_calc_rank = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 2 } }
 			set_temp_variable = { vel_ci = ROC_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 1 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
-			if = { limit = { check_variable = { vel_ci > 3 } } set_temp_variable = { vel_ci = 3 } }
+			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
 			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 3 }
 		}
 		if = {
@@ -1649,84 +1663,98 @@ VEL_CHI_calc_rank = {
 			set_temp_variable = { vel_ci = ROC_liberalism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 2 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 7 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 8 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 4 } }
 			set_temp_variable = { vel_ci = ROC_socialism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 3 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 12 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 13 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 5 } }
 			set_temp_variable = { vel_ci = ROC_communist_state_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 4 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 15 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 16 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 6 } }
 			set_temp_variable = { vel_ci = ROC_anarchist_communism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 5 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 18 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 19 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 7 } }
 			set_temp_variable = { vel_ci = ROC_Conservative_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 6 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 19 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 20 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_2 = 14 } }
+			set_temp_variable = { vel_ci = ROC_Neutral_Autocracy_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 13 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 22 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 15 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 14 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 21 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 23 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_2 = 16 } }
+			set_temp_variable = { vel_ci = ROC_oligarchism_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 15 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 24 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 17 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_Libertarian_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 16 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 22 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 25 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 19 } }
 			set_temp_variable = { vel_ci = ROC_neutral_Social_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 18 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 23 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 26 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 21 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Populism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 20 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 24 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 27 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 22 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Fascism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 21 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 26 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 29 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 23 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Autocracy_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 22 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 28 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 31 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_2 = 24 } }
 			set_temp_variable = { vel_ci = ROC_Monarchist_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 23 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 30 }
+			set_variable = { VEL_CHI_fb_g_2 = vel_ci } add_to_variable = { VEL_CHI_fb_g_2 = 33 }
 		}
 		if = { limit = { check_variable = { vel_bj > 4.5 } } set_variable = { VEL_CHI_fb_ext = 1 } }
 		set_variable = { VEL_CHI_fb_l_2 = 0 }
@@ -1788,7 +1816,7 @@ VEL_CHI_calc_rank = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 2 } }
 			set_temp_variable = { vel_ci = ROC_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 1 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
-			if = { limit = { check_variable = { vel_ci > 3 } } set_temp_variable = { vel_ci = 3 } }
+			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
 			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 3 }
 		}
 		if = {
@@ -1796,84 +1824,98 @@ VEL_CHI_calc_rank = {
 			set_temp_variable = { vel_ci = ROC_liberalism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 2 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 7 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 8 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 4 } }
 			set_temp_variable = { vel_ci = ROC_socialism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 3 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 12 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 13 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 5 } }
 			set_temp_variable = { vel_ci = ROC_communist_state_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 4 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 15 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 16 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 6 } }
 			set_temp_variable = { vel_ci = ROC_anarchist_communism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 5 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 18 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 19 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 7 } }
 			set_temp_variable = { vel_ci = ROC_Conservative_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 6 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 19 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 20 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_3 = 14 } }
+			set_temp_variable = { vel_ci = ROC_Neutral_Autocracy_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 13 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 22 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 15 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 14 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 21 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 23 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_3 = 16 } }
+			set_temp_variable = { vel_ci = ROC_oligarchism_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 15 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 24 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 17 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_Libertarian_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 16 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 22 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 25 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 19 } }
 			set_temp_variable = { vel_ci = ROC_neutral_Social_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 18 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 23 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 26 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 21 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Populism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 20 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 24 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 27 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 22 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Fascism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 21 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 26 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 29 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 23 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Autocracy_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 22 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 28 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 31 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_3 = 24 } }
 			set_temp_variable = { vel_ci = ROC_Monarchist_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 23 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 30 }
+			set_variable = { VEL_CHI_fb_g_3 = vel_ci } add_to_variable = { VEL_CHI_fb_g_3 = 33 }
 		}
 		if = { limit = { check_variable = { vel_bj > 4.5 } } set_variable = { VEL_CHI_fb_ext = 1 } }
 		set_variable = { VEL_CHI_fb_l_3 = 0 }
@@ -1935,7 +1977,7 @@ VEL_CHI_calc_rank = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 2 } }
 			set_temp_variable = { vel_ci = ROC_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 1 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
-			if = { limit = { check_variable = { vel_ci > 3 } } set_temp_variable = { vel_ci = 3 } }
+			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
 			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 3 }
 		}
 		if = {
@@ -1943,84 +1985,98 @@ VEL_CHI_calc_rank = {
 			set_temp_variable = { vel_ci = ROC_liberalism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 2 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 4 } } set_temp_variable = { vel_ci = 4 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 7 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 8 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 4 } }
 			set_temp_variable = { vel_ci = ROC_socialism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 3 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 12 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 13 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 5 } }
 			set_temp_variable = { vel_ci = ROC_communist_state_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 4 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 2 } } set_temp_variable = { vel_ci = 2 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 15 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 16 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 6 } }
 			set_temp_variable = { vel_ci = ROC_anarchist_communism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 5 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 18 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 19 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 7 } }
 			set_temp_variable = { vel_ci = ROC_Conservative_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 6 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 19 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 20 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_4 = 14 } }
+			set_temp_variable = { vel_ci = ROC_Neutral_Autocracy_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 13 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 22 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 15 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_conservatism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 14 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 21 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 23 }
+		}
+		if = {
+			limit = { check_variable = { VEL_CHI_fb_e_4 = 16 } }
+			set_temp_variable = { vel_ci = ROC_oligarchism_leader?0 }
+			if = { limit = { check_variable = { ruling_party = 15 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
+			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 24 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 17 } }
 			set_temp_variable = { vel_ci = ROC_Neutral_Libertarian_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 16 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 22 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 25 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 19 } }
 			set_temp_variable = { vel_ci = ROC_neutral_Social_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 18 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 0 } } set_temp_variable = { vel_ci = 0 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 23 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 26 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 21 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Populism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 20 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 24 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 27 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 22 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Fascism_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 21 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 26 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 29 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 23 } }
 			set_temp_variable = { vel_ci = ROC_Nat_Autocracy_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 22 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 28 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 31 }
 		}
 		if = {
 			limit = { check_variable = { VEL_CHI_fb_e_4 = 24 } }
 			set_temp_variable = { vel_ci = ROC_Monarchist_leader?0 }
 			if = { limit = { check_variable = { ruling_party = 23 } check_variable = { vel_ci > 0 } } subtract_from_temp_variable = { vel_ci = 1 } }
 			if = { limit = { check_variable = { vel_ci > 1 } } set_temp_variable = { vel_ci = 1 } }
-			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 30 }
+			set_variable = { VEL_CHI_fb_g_4 = vel_ci } add_to_variable = { VEL_CHI_fb_g_4 = 33 }
 		}
 		if = { limit = { check_variable = { vel_bj > 4.5 } } set_variable = { VEL_CHI_fb_ext = 1 } }
 		set_variable = { VEL_CHI_fb_l_4 = 0 }

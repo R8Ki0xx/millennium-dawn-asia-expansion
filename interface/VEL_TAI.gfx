@@ -5,7 +5,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_VEL_TAI_swatch" texturefile = "gfx/interface/scripted_gui/VEL/swatch_TAI.dds" noOfFrames = 8 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_TAI_emb" texturefile = "gfx/interface/scripted_gui/VEL/TAI_emb.dds" noOfFrames = 25 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_TAI_fbmark" texturefile = "gfx/interface/scripted_gui/VEL/TAI_fbmark.dds" legacy_lazy_load = no }
-	spriteType = { name = "GFX_VEL_TAI_ldr" texturefile = "gfx/interface/scripted_gui/VEL/TAI_ldr.dds" noOfFrames = 17 legacy_lazy_load = no }
+	spriteType = { name = "GFX_VEL_TAI_ldr" texturefile = "gfx/interface/scripted_gui/VEL/TAI_ldr.dds" noOfFrames = 20 legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_TAIX_base" texturefile = "gfx/interface/scripted_gui/VEL/TAIX_base.dds" legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_TAIX_labels" texturefile = "gfx/interface/scripted_gui/VEL/TAIX_labels.dds" legacy_lazy_load = no }
 	spriteType = { name = "GFX_VEL_TAIX_1" texturefile = "gfx/interface/scripted_gui/VEL/TAIX_1.dds" noOfFrames = 22 legacy_lazy_load = no }

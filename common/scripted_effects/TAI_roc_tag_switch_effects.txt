@@ -220,6 +220,10 @@ ROC_setup_new_chi = {
 	set_party_positions = yes
 	# 领导人轮替计数沿用台湾时期（set_leader_ROC 据此选出同一位国民党/亲民党领导人）
 	set_variable = { conservatism_leader = TAI.conservatism_leader }
+	# 中华民国的国民党用 ROC_conservatism_leader：接着台湾时期的顺序，执政时退一位以保留现任
+	set_variable = { ROC_conservatism_leader = TAI.conservatism_leader }
+	if = { limit = { check_variable = { TAI.ruling_party = 1 } check_variable = { ROC_conservatism_leader > 0 } } subtract_from_variable = { ROC_conservatism_leader = 1 } }
+	if = { limit = { TAI = { has_country_flag = ROC_han_nominated } } set_country_flag = ROC_han_nominated }
 	set_variable = { Conservative_leader = TAI.Conservative_leader }
 	set_variable = { Neutral_conservatism_leader = TAI.Neutral_conservatism_leader }
 	set_variable = { Nat_Autocracy_leader = TAI.Nat_Autocracy_leader }
