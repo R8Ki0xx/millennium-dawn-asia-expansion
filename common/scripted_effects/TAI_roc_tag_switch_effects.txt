@@ -139,6 +139,8 @@ ROC_setup_new_chi = {
 
 	### 精神与法律
 	ROC_sync_ideas_from_TAI = yes
+	# 台积电：记录 TAI 的军工组织进度与加成，几天后在中华民国的同名组织里重放
+	ROC_tsmc_record = yes
 	TAI_end_ccp_nko_aid = yes
 
 	### 三军精神与 debuff（v3.3）

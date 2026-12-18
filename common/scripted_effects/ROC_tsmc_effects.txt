@@ -1,0 +1,68 @@
+# MD ROC Return —— 光复后延续台积电（gen 由 _tools/v346 之外的补丁脚本生成）
+
+# Scope: 复活的 CHI（此时 TAI 仍然存在）。把 TAI 的台积电进度记在 CHI 身上，几天后由事件 ROC_tsmc.1 在 CHI 的同名军工组织里重放
+ROC_tsmc_record = {
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_anchor_customer } } set_country_flag = TAI_tsmc_anchor_customer }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_bilateral_engagement } } set_country_flag = TAI_tsmc_bilateral_engagement }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_capital_discipline } } set_country_flag = TAI_tsmc_capital_discipline }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_commercial_allocation } } set_country_flag = TAI_tsmc_commercial_allocation }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_foundry_neutrality } } set_country_flag = TAI_tsmc_foundry_neutrality }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_island_concentration } } set_country_flag = TAI_tsmc_island_concentration }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_open_innovation } } set_country_flag = TAI_tsmc_open_innovation }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_overseas_network } } set_country_flag = TAI_tsmc_overseas_network }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_pure_play_wafers } } set_country_flag = TAI_tsmc_pure_play_wafers }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_ramp_through_downturn } } set_country_flag = TAI_tsmc_ramp_through_downturn }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_state_allocation } } set_country_flag = TAI_tsmc_state_allocation }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_systems_foundry } } set_country_flag = TAI_tsmc_systems_foundry }
+	if = { limit = { TAI = { has_country_flag = TAI_tsmc_us_export_ban } } set_country_flag = TAI_tsmc_us_export_ban }
+	set_variable = { ROC_tsmc_sv_prod = TAI.tai_tsmc_prod_boost_var }
+	set_variable = { ROC_tsmc_sv_const = TAI.tai_tsmc_const_boost_var }
+	set_variable = { ROC_tsmc_sv_energy = TAI.tai_tsmc_energy_use_var }
+	set_variable = { ROC_tsmc_sv_trade = TAI.TAI_tsmc_resource_trade_cost_bonus_per_factory }
+	set_variable = { ROC_tsmc_sv_chipuse = TAI.tai_chip_resource_use_improvements }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_expanded_company_operations } } } set_country_flag = ROC_tsmc_t1 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_established_research_department } } } set_country_flag = ROC_tsmc_t2 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_early_ai_investments } } } set_country_flag = ROC_tsmc_t3 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_research_department_breakthroughs } } } set_country_flag = ROC_tsmc_t4 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_research_department_focus } } } set_country_flag = ROC_tsmc_t5 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_venture_capital_funding } } } set_country_flag = ROC_tsmc_t6 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_governmental_investments } } } set_country_flag = ROC_tsmc_t7 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_operational_expansion } } } set_country_flag = ROC_tsmc_t8 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_industry_leading_company } } } set_country_flag = ROC_tsmc_t9 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_efficient_company_structure } } } set_country_flag = ROC_tsmc_t10 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_rapid_company_expansion } } } set_country_flag = ROC_tsmc_t11 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_pre_planned_growth } } } set_country_flag = ROC_tsmc_t12 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_rapid_expansion_moves } } } set_country_flag = ROC_tsmc_t13 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_130nm_production } } } set_country_flag = ROC_tsmc_t14 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_advanced_lithography_procedures } } } set_country_flag = ROC_tsmc_t15 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_advanced_layering_methods } } } set_country_flag = ROC_tsmc_t16 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_improved_etching_and_sealing } } } set_country_flag = ROC_tsmc_t17 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_american_production_investments } } } set_country_flag = ROC_tsmc_t18 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_improved_power_usage } } } set_country_flag = ROC_tsmc_t19 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_next_generation_lithography } } } set_country_flag = ROC_tsmc_t20 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_venture_capital_expansion } } } set_country_flag = ROC_tsmc_t21 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_improved_deposition } } } set_country_flag = ROC_tsmc_t22 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_expanded_quality_improvement_methods } } } set_country_flag = ROC_tsmc_t23 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_improved_thermal_treatments } } } set_country_flag = ROC_tsmc_t24 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_industry_leading_expansion } } } set_country_flag = ROC_tsmc_t25 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_improved_resource_usage } } } set_country_flag = ROC_tsmc_t26 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_resource_shortage_workarounds } } } set_country_flag = ROC_tsmc_t27 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_planned_expansion } } } set_country_flag = ROC_tsmc_t28 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_early_90nm_production } } } set_country_flag = ROC_tsmc_t29 }
+	if = { limit = { TAI = { mio:TAI_tsmc_manufacturer = { is_mio_trait_completed = TAI_tsmc_early_14nm_production } } } set_country_flag = ROC_tsmc_t30 }
+	set_variable = { ROC_tsmc_tries = 0 }
+	country_event = { id = ROC_tsmc.1 days = 5 }
+}
+
+# 组织重放没有生效（组织没开放，或特质效果没能结算）时，直接把记下的加成写回 CHI
+ROC_tsmc_restore = {
+	set_variable = { tai_tsmc_prod_boost_var = ROC_tsmc_sv_prod }
+	set_variable = { tai_tsmc_const_boost_var = ROC_tsmc_sv_const }
+	set_variable = { tai_tsmc_energy_use_var = ROC_tsmc_sv_energy }
+	set_variable = { TAI_tsmc_resource_trade_cost_bonus_per_factory = ROC_tsmc_sv_trade }
+	set_variable = { tai_chip_resource_use_improvements = ROC_tsmc_sv_chipuse }
+	if = { limit = { check_variable = { tai_tsmc_prod_boost_var > 0 } NOT = { has_dynamic_modifier = { modifier = tsmc_modifier } } }
+		add_dynamic_modifier = { modifier = tsmc_modifier }
+	}
+	force_update_dynamic_modifier = yes
+}

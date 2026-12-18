@@ -1,0 +1,45 @@
+# MD ROC Return —— 光复后延续台积电（隐藏事件）
+add_namespace = ROC_tsmc
+
+country_event = {
+	id = ROC_tsmc.1
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { has_country_flag = ROC_new_chi NOT = { has_country_flag = ROC_tsmc_done } }
+	immediate = {
+		set_country_flag = ROC_tsmc_done
+		if = { limit = { has_country_flag = ROC_tsmc_t1 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_expanded_company_operations show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t2 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_established_research_department show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t3 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_early_ai_investments show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t4 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_research_department_breakthroughs show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t5 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_research_department_focus show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t6 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_venture_capital_funding show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t7 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_governmental_investments show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t8 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_operational_expansion show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t9 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_industry_leading_company show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t10 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_efficient_company_structure show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t11 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_rapid_company_expansion show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t12 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_pre_planned_growth show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t13 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_rapid_expansion_moves show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t14 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_130nm_production show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t15 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_advanced_lithography_procedures show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t16 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_advanced_layering_methods show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t17 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_improved_etching_and_sealing show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t18 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_american_production_investments show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t19 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_improved_power_usage show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t20 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_next_generation_lithography show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t21 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_venture_capital_expansion show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t22 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_improved_deposition show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t23 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_expanded_quality_improvement_methods show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t24 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_improved_thermal_treatments show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t25 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_industry_leading_expansion show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t26 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_improved_resource_usage show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t27 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_resource_shortage_workarounds show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t28 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_planned_expansion show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t29 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_early_90nm_production show_modifiers = no } } }
+		if = { limit = { has_country_flag = ROC_tsmc_t30 } mio:TAI_tsmc_manufacturer = { complete_mio_trait = { trait = TAI_tsmc_early_14nm_production show_modifiers = no } } }
+		# 重放没有带来任何加成（组织不可用 / 效果没结算）就直接还原
+		if = { limit = { check_variable = { tai_tsmc_prod_boost_var = 0 } check_variable = { ROC_tsmc_sv_prod > 0 } } ROC_tsmc_restore = yes }
+	}
+	option = { name = ROC_tsmc.1.a }
+}

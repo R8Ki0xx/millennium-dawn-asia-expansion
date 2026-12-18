@@ -688,3 +688,10 @@
   · 王金平：《王金平委員.jpg》，立法院（Legislative Yuan），署名使用。
   · 梁肃戎：《梁肅戎院長.jpg》，立法院（Legislative Yuan），署名使用。
   · 成思危：《Flickr - World Economic Forum - Cheng Siwei - Annual Meeting of the New Champions Tianjin 2008.jpg》，World Economic Forum，CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）；改制后的肖像同样按 CC BY-SA 2.0 授权。
+
+==== 光复后保留台积电 ====
+- 原因：千禧的台积电是只属于台湾（TAI）的军工组织，加成存在 TAI 身上，年度里程碑事件也只发给 TAI；光复后切换成 CHI 标签，台积电就整个没了，芯片产能少了一块。
+- 现在：覆盖了千禧的 MD_TAI_organizations.txt（只改两处：allowed 加入光复后的中华民国；特质完成效果里写死的 TAI 改成 FROM，即组织的拥有者）；
+  光复切换时（ROC_tsmc_record）记下台湾的台积电特质进度、加成变量与旗标，5 天后隐藏事件 ROC_tsmc.1 在中华民国的同名组织里逐个重放；重放没带来加成就把记下的变量直接写回。
+  年度里程碑（2001、2008、2014、2020、2021、2023、2026）光复后同样发给中华民国。
+- 尚未在游戏里实测；若光复后军工组织里没有台积电，或 error.log 里有 ROC_tsmc / MD_TAI_organizations 的报错，请反馈。
