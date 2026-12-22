@@ -10777,7 +10777,6 @@ CCP_record_focuses = {
 	if = { limit = { has_completed_focus = CHI_military_training_outline } set_global_flag = CCP_f_CHI_military_training_outline }
 	if = { limit = { has_completed_focus = CHI_mobile_payment_duopoly } set_global_flag = CCP_f_CHI_mobile_payment_duopoly }
 	if = { limit = { has_completed_focus = CHI_money_alliance } set_global_flag = CCP_f_CHI_money_alliance }
-	if = { limit = { has_completed_focus = CHI_national_committee_inlay_window } set_global_flag = CCP_f_CHI_national_committee_inlay_window }
 	if = { limit = { has_completed_focus = CHI_national_overall_emergency_response_plan } set_global_flag = CCP_f_CHI_national_overall_emergency_response_plan }
 	if = { limit = { has_completed_focus = CHI_naura_amec } set_global_flag = CCP_f_CHI_naura_amec }
 	if = { limit = { has_completed_focus = CHI_nco_corps_reform } set_global_flag = CCP_f_CHI_nco_corps_reform }
@@ -10955,7 +10954,6 @@ CCP_record_focuses = {
 	if = { limit = { has_completed_focus = CHI_ztz96_mainstreaming } set_global_flag = CCP_f_CHI_ztz96_mainstreaming }
 	if = { limit = { has_completed_focus = CHI_ztz99_rollout } set_global_flag = CCP_f_CHI_ztz99_rollout }
 	if = { limit = { has_completed_focus = CHI_ztz99a_apex } set_global_flag = CCP_f_CHI_ztz99a_apex }
-	if = { limit = { has_completed_focus = china_focus } set_global_flag = CCP_f_china_focus }
 }
 
 # Scope: the CCP-restored CHI, after load_focus_tree = china_focus. Completes them again without rewards.
@@ -11429,7 +11427,6 @@ CCP_restore_focuses = {
 	if = { limit = { has_global_flag = CCP_f_CHI_military_training_outline } unlock_national_focus = CHI_military_training_outline }
 	if = { limit = { has_global_flag = CCP_f_CHI_mobile_payment_duopoly } unlock_national_focus = CHI_mobile_payment_duopoly }
 	if = { limit = { has_global_flag = CCP_f_CHI_money_alliance } unlock_national_focus = CHI_money_alliance }
-	if = { limit = { has_global_flag = CCP_f_CHI_national_committee_inlay_window } unlock_national_focus = CHI_national_committee_inlay_window }
 	if = { limit = { has_global_flag = CCP_f_CHI_national_overall_emergency_response_plan } unlock_national_focus = CHI_national_overall_emergency_response_plan }
 	if = { limit = { has_global_flag = CCP_f_CHI_naura_amec } unlock_national_focus = CHI_naura_amec }
 	if = { limit = { has_global_flag = CCP_f_CHI_nco_corps_reform } unlock_national_focus = CHI_nco_corps_reform }
@@ -11607,5 +11604,4 @@ CCP_restore_focuses = {
 	if = { limit = { has_global_flag = CCP_f_CHI_ztz96_mainstreaming } unlock_national_focus = CHI_ztz96_mainstreaming }
 	if = { limit = { has_global_flag = CCP_f_CHI_ztz99_rollout } unlock_national_focus = CHI_ztz99_rollout }
 	if = { limit = { has_global_flag = CCP_f_CHI_ztz99a_apex } unlock_national_focus = CHI_ztz99a_apex }
-	if = { limit = { has_global_flag = CCP_f_china_focus } unlock_national_focus = china_focus }
 }

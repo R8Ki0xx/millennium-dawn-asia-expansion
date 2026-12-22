@@ -156,3 +156,7 @@
  SYRL_women_idea:0 "Women's Equality"
  SYRL_women_idea_desc:0 "More women in the workforce and in school."
  SYRL_workers_coops_desc:0 "Worker representatives enter factory management committees, and peasant cooperatives get their own bank accounts and purchasing rights. Party cadres are at first unused to \"being questioned by workers\", but when output rises and absenteeism falls, the grumbling quiets. For the first time, \"socialism\" has a concrete meaning on the shop floor."
+ SYRL_ext_nationalization:0 "Anger over nationalisation"
+ SYRL_ext_kurd_trust:0 "Goodwill towards the Kurds"
+ SYRL_ext_turkey_kurd:0 "Unease over Kurdish policy"
+ SYRL_ext_pan_arab:0 "Pan-Arab solidarity"

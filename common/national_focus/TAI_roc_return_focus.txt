@@ -2292,7 +2292,7 @@ focus_tree = {
 	focus = {
 		id = TAI_armed_forces_modernization
 		icon = TAI_forces
-		x = 37
+		x = 38
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY FOCUS_FILTER_MILITARY_LAWS }
@@ -2337,7 +2337,7 @@ focus_tree = {
 	focus = {
 		id = TAI_navy_modernization
 		icon = TAI_navy_forces
-		x = 37
+		x = 38
 		y = 1
 		cost = 4
 		prerequisite = { focus = TAI_armed_forces_modernization }
@@ -2360,7 +2360,7 @@ focus_tree = {
 	focus = {
 		id = TAI_air_force_modernization
 		icon = TAI_air_forces
-		x = 41
+		x = 43
 		y = 1
 		cost = 4
 		prerequisite = { focus = TAI_armed_forces_modernization }
@@ -2578,7 +2578,7 @@ focus_tree = {
 	focus = {
 		id = TAI_hsiung_feng_missiles
 		icon = Peoples_Liberation_Rocket_Force
-		x = 36
+		x = 37
 		y = 2
 		cost = 5
 		prerequisite = { focus = TAI_navy_modernization }
@@ -2600,7 +2600,7 @@ focus_tree = {
 	focus = {
 		id = TAI_kidd_destroyers
 		icon = destroyers
-		x = 38
+		x = 39
 		y = 2
 		cost = 5
 		prerequisite = { focus = TAI_navy_modernization }
@@ -2626,7 +2626,7 @@ focus_tree = {
 	focus = {
 		id = TAI_indigenous_submarine
 		icon = Generic_Submarine1
-		x = 36
+		x = 37
 		y = 3
 		cost = 7
 		prerequisite = { focus = TAI_hsiung_feng_missiles }
@@ -2657,7 +2657,7 @@ focus_tree = {
 	focus = {
 		id = TAI_stealth_corvettes
 		icon = frigates
-		x = 38
+		x = 39
 		y = 3
 		cost = 5
 		prerequisite = { focus = TAI_kidd_destroyers }
@@ -2680,7 +2680,7 @@ focus_tree = {
 	focus = {
 		id = TAI_coast_guard_administration
 		icon = border_patrol_increase
-		x = 37
+		x = 38
 		y = 4
 		cost = 4
 		prerequisite = { focus = TAI_indigenous_submarine focus = TAI_stealth_corvettes }
@@ -2704,7 +2704,7 @@ focus_tree = {
 	focus = {
 		id = TAI_sea_control_doctrine
 		icon = naval_doctrine
-		x = 37
+		x = 38
 		y = 5
 		cost = 7
 		prerequisite = { focus = TAI_coast_guard_administration }
@@ -2729,7 +2729,7 @@ focus_tree = {
 	focus = {
 		id = TAI_idf_upgrade
 		icon = taiwan_plane_upg
-		x = 40
+		x = 42
 		y = 2
 		cost = 5
 		prerequisite = { focus = TAI_air_force_modernization }
@@ -2753,7 +2753,7 @@ focus_tree = {
 	focus = {
 		id = TAI_f16_upgrade
 		icon = F16
-		x = 42
+		x = 44
 		y = 2
 		cost = 5
 		prerequisite = { focus = TAI_air_force_modernization }
@@ -2779,7 +2779,7 @@ focus_tree = {
 	focus = {
 		id = TAI_tien_kung_air_defense
 		icon = TAI_air_forces
-		x = 39
+		x = 41
 		y = 3
 		cost = 5
 		prerequisite = { focus = TAI_idf_upgrade }
@@ -2808,7 +2808,7 @@ focus_tree = {
 	focus = {
 		id = TAI_air_base_hardening
 		icon = airforce_base_1
-		x = 41
+		x = 43
 		y = 3
 		cost = 4
 		prerequisite = { focus = TAI_idf_upgrade focus = TAI_f16_upgrade }
@@ -2831,7 +2831,7 @@ focus_tree = {
 	focus = {
 		id = TAI_drone_program
 		icon = drone
-		x = 43
+		x = 45
 		y = 3
 		cost = 4
 		prerequisite = { focus = TAI_f16_upgrade }
@@ -2855,7 +2855,7 @@ focus_tree = {
 	focus = {
 		id = TAI_air_superiority_doctrine
 		icon = air_superiority
-		x = 41
+		x = 43
 		y = 4
 		cost = 7
 		prerequisite = { focus = TAI_tien_kung_air_defense focus = TAI_air_base_hardening focus = TAI_drone_program }
@@ -2879,7 +2879,7 @@ focus_tree = {
 	focus = {
 		id = TAI_long_range_strike
 		icon = guided_missile
-		x = 40
+		x = 42
 		y = 5
 		cost = 5
 		prerequisite = { focus = TAI_air_superiority_doctrine }
@@ -2896,7 +2896,7 @@ focus_tree = {
 	focus = {
 		id = TAI_joint_operations
 		icon = TAI_forces
-		x = 37
+		x = 38
 		y = 6
 		cost = 7
 		prerequisite = { focus = TAI_mobile_defense_doctrine }
@@ -2959,7 +2959,7 @@ focus_tree = {
 	focus = {
 		id = TAI_defense_autonomy
 		icon = industry_military
-		x = 39
+		x = 41
 		y = 7
 		cost = 7
 		prerequisite = { focus = TAI_joint_operations }
@@ -3010,7 +3010,7 @@ focus_tree = {
 	focus = {
 		id = TAI_csist_expansion
 		icon = research
-		x = 39
+		x = 41
 		y = 8
 		cost = 5
 		prerequisite = { focus = TAI_defense_autonomy }
@@ -3029,7 +3029,7 @@ focus_tree = {
 	focus = {
 		id = TAI_pragmatic_diplomacy
 		icon = diplomacy
-		x = 49
+		x = 51
 		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_FOREIGN_POLICY }
@@ -3049,7 +3049,7 @@ focus_tree = {
 	focus = {
 		id = TAI_us_arms_sales
 		icon = trade_with_taiwan
-		x = 46
+		x = 48
 		y = 1
 		cost = 5
 		prerequisite = { focus = TAI_pragmatic_diplomacy }
@@ -3079,7 +3079,7 @@ focus_tree = {
 	focus = {
 		id = TAI_japan_partnership
 		icon = align_to_japan
-		x = 49
+		x = 51
 		y = 1
 		cost = 4
 		prerequisite = { focus = TAI_pragmatic_diplomacy }
@@ -3098,7 +3098,7 @@ focus_tree = {
 	focus = {
 		id = TAI_secure_allies
 		icon = major_alliance
-		x = 52
+		x = 54
 		y = 1
 		cost = 5
 		prerequisite = { focus = TAI_pragmatic_diplomacy }
@@ -3118,7 +3118,7 @@ focus_tree = {
 	focus = {
 		id = TAI_taiwan_relations_act
 		icon = align_to_america
-		x = 45
+		x = 47
 		y = 2
 		cost = 4
 		prerequisite = { focus = TAI_us_arms_sales }
@@ -3136,7 +3136,7 @@ focus_tree = {
 	focus = {
 		id = TAI_us_trade_talks
 		icon = trade_with_america
-		x = 47
+		x = 49
 		y = 2
 		cost = 4
 		prerequisite = { focus = TAI_us_arms_sales }
@@ -3155,7 +3155,7 @@ focus_tree = {
 	focus = {
 		id = TAI_japan_tech
 		icon = goal_JAP_protect_science
-		x = 49
+		x = 51
 		y = 2
 		cost = 4
 		prerequisite = { focus = TAI_japan_partnership }
@@ -3173,7 +3173,7 @@ focus_tree = {
 	focus = {
 		id = TAI_central_america_aid
 		icon = befriend_central_america
-		x = 51
+		x = 53
 		y = 2
 		cost = 4
 		prerequisite = { focus = TAI_secure_allies }
@@ -3193,7 +3193,7 @@ focus_tree = {
 	focus = {
 		id = TAI_pacific_allies
 		icon = pacific_islands_focus
-		x = 53
+		x = 55
 		y = 2
 		cost = 4
 		prerequisite = { focus = TAI_secure_allies }
@@ -3212,7 +3212,7 @@ focus_tree = {
 	focus = {
 		id = TAI_us_military_exchange
 		icon = military_deal
-		x = 46
+		x = 48
 		y = 3
 		cost = 5
 		prerequisite = { focus = TAI_taiwan_relations_act focus = TAI_us_trade_talks }
@@ -3238,7 +3238,7 @@ focus_tree = {
 	focus = {
 		id = TAI_overseas_chinese_affairs
 		icon = chinese_nationalism
-		x = 48
+		x = 50
 		y = 3
 		cost = 5
 		prerequisite = { focus = TAI_us_trade_talks focus = TAI_japan_tech }
@@ -3257,7 +3257,7 @@ focus_tree = {
 	focus = {
 		id = TAI_europe_relations
 		icon = trade_with_europe
-		x = 50
+		x = 52
 		y = 3
 		cost = 4
 		prerequisite = { focus = TAI_japan_tech focus = TAI_central_america_aid }
@@ -3274,7 +3274,7 @@ focus_tree = {
 	focus = {
 		id = TAI_africa_allies
 		icon = africa
-		x = 52
+		x = 54
 		y = 3
 		cost = 4
 		prerequisite = { focus = TAI_central_america_aid focus = TAI_pacific_allies }
@@ -3291,7 +3291,7 @@ focus_tree = {
 	focus = {
 		id = TAI_wto_accession
 		icon = wto
-		x = 47
+		x = 49
 		y = 4
 		cost = 5
 		prerequisite = { focus = TAI_us_military_exchange focus = TAI_overseas_chinese_affairs }
@@ -3313,7 +3313,7 @@ focus_tree = {
 	focus = {
 		id = TAI_international_space
 		icon = focus_CHI_the_greater_game
-		x = 49
+		x = 51
 		y = 4
 		cost = 5
 		prerequisite = { focus = TAI_overseas_chinese_affairs focus = TAI_europe_relations }
@@ -3333,7 +3333,7 @@ focus_tree = {
 	focus = {
 		id = TAI_who_bid
 		icon = united_nations
-		x = 51
+		x = 53
 		y = 4
 		cost = 4
 		prerequisite = { focus = TAI_europe_relations focus = TAI_africa_allies }
@@ -3355,7 +3355,7 @@ focus_tree = {
 	focus = {
 		id = TAI_de_facto_alliance
 		icon = alliance_USA_CHI
-		x = 47
+		x = 49
 		y = 5
 		cost = 7
 		prerequisite = { focus = TAI_wto_accession }
@@ -3377,7 +3377,7 @@ focus_tree = {
 	focus = {
 		id = TAI_global_partner
 		icon = global_community
-		x = 51
+		x = 53
 		y = 5
 		cost = 7
 		prerequisite = { focus = TAI_international_space focus = TAI_who_bid }
